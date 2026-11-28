@@ -2112,6 +2112,21 @@
       "category": "latest"
     },
     {
+      "id": "love-unseen-beneath-the-clear-sky",
+      "title": "Love Unseen Beneath The Clear Sky",
+      "slug": "love-unseen-beneath-the-clear-sky",
+      "poster": "https://image.tmdb.org/t/p/w780/orV0LKMAjKZzY1NJVEIwUFjLvWq.jpg",
+      "synopsis": "",
+      "genre": "",
+      "rating": "8.2",
+      "year": null,
+      "episode_count": 0,
+      "subDub": "hindi_dub",
+      "addedAt": 1795875888023,
+      "source": "AnimeVerse",
+      "category": "latest"
+    },
+    {
       "id": "love-unseen-beneath-the-clear-night-sky",
       "title": "Love Unseen Beneath the Clear Night Sky",
       "slug": "love-unseen-beneath-the-clear-night-sky",
@@ -5719,6 +5734,16 @@
       "source": "AnimeVerse"
     },
     {
+      "id": "love-unseen-beneath-the-clear-sky",
+      "title": "Love Unseen Beneath The Clear Sky",
+      "poster": "https://image.tmdb.org/t/p/w780/orV0LKMAjKZzY1NJVEIwUFjLvWq.jpg",
+      "category": "latest",
+      "language": "hindi_dub",
+      "rating": "8.2",
+      "timestamp": 1795875888023,
+      "source": "AnimeVerse"
+    },
+    {
       "id": "love-unseen-beneath-the-clear-night-sky",
       "title": "Love Unseen Beneath the Clear Night Sky",
       "poster": "https://image.tmdb.org/t/p/w780/orV0LKMAjKZzY1NJVEIwUFjLvWq.jpg",
@@ -8230,6 +8255,35 @@
                 "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26027/a-wild-last-boss-appeared-S2-E6-720p.mp4?code=ad4101bee9b7850c03517c30&dl=1",
                 "server": "Player",
                 "timestamp": 1795269076
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 7,
+          "episode_key": "E7",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26199/a-wild-last-boss-appeared-S2-E7-1080p.mkv?code=86f0bd7df5cfb129683f94d5",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26199/a-wild-last-boss-appeared-S2-E7-1080p.mkv?code=86f0bd7df5cfb129683f94d5&dl=1",
+                "server": "Player",
+                "timestamp": 1795873197
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26197/a-wild-last-boss-appeared-S2-E7-480p.mkv?code=70fbab8b610bfc948c1385be",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26197/a-wild-last-boss-appeared-S2-E7-480p.mkv?code=70fbab8b610bfc948c1385be&dl=1",
+                "server": "Player",
+                "timestamp": 1795873196
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26198/a-wild-last-boss-appeared-S2-E7-720p.mkv?code=adf6ec5b83b19bbf4ae23335",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26198/a-wild-last-boss-appeared-S2-E7-720p.mkv?code=adf6ec5b83b19bbf4ae23335&dl=1",
+                "server": "Player",
+                "timestamp": 1795873196
               }
             },
             "server2": {}
@@ -104023,6 +104077,44 @@
       ]
     },
     {
+      "anime_id": "love-unseen-beneath-the-clear-sky",
+      "anime_title": "Love Unseen Beneath The Clear Sky",
+      "anime_slug": "love-unseen-beneath-the-clear-sky",
+      "season": 1,
+      "season_key": "S1",
+      "episodes": [
+        {
+          "episode": 1,
+          "episode_key": "E1",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26202/love-unseen-beneath-the-clear-sky-S1-E1-1080p.mp4?code=63ecd5d03a9d43a267549bd0",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26202/love-unseen-beneath-the-clear-sky-S1-E1-1080p.mp4?code=63ecd5d03a9d43a267549bd0&dl=1",
+                "server": "Player",
+                "timestamp": 1795875941
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26200/love-unseen-beneath-the-clear-sky-S1-E1-480p.mp4?code=8d76d1461c671f1a9fe89ea4",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26200/love-unseen-beneath-the-clear-sky-S1-E1-480p.mp4?code=8d76d1461c671f1a9fe89ea4&dl=1",
+                "server": "Player",
+                "timestamp": 1795875941
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26201/love-unseen-beneath-the-clear-sky-S1-E1-720p.mp4?code=6b1fa16245327693d0d7657d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26201/love-unseen-beneath-the-clear-sky-S1-E1-720p.mp4?code=6b1fa16245327693d0d7657d&dl=1",
+                "server": "Player",
+                "timestamp": 1795875941
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        }
+      ]
+    },
+    {
       "anime_id": "magical-explorer-reborn-as-a-side-character-in-a-fantasy-dating-sim",
       "anime_title": "Magical Explorer Reborn as a Side Character in a Fantasy Dating Sim",
       "anime_slug": "magical-explorer-reborn-as-a-side-character-in-a-fantasy-dating-sim",
@@ -148353,6 +148445,35 @@
           },
           "audio": {},
           "subtitles": {}
+        },
+        {
+          "episode": 9,
+          "episode_key": "E9",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26211/ranma-S3-E9-1080p.mp4?code=a77e2ff5c37c25b0bc201c63",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26211/ranma-S3-E9-1080p.mp4?code=a77e2ff5c37c25b0bc201c63&dl=1",
+                "server": "Player",
+                "timestamp": 1795888429
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26209/ranma-S3-E9-480p.mp4?code=0b1d523f7ee4730aa3c7b1a2",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26209/ranma-S3-E9-480p.mp4?code=0b1d523f7ee4730aa3c7b1a2&dl=1",
+                "server": "Player",
+                "timestamp": 1795888428
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26210/ranma-S3-E9-720p.mp4?code=0dc7d95895e3aa4d1a6c3cd6",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26210/ranma-S3-E9-720p.mp4?code=0dc7d95895e3aa4d1a6c3cd6&dl=1",
+                "server": "Player",
+                "timestamp": 1795888429
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
         }
       ]
     },
@@ -185199,22 +185320,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/25811/the-seven-knights-of-the-marronnier-kingdom-S1-E7-1080p.mp4?code=ddaedb11c2611b57ef13772c",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/25811/the-seven-knights-of-the-marronnier-kingdom-S1-E7-1080p.mp4?code=ddaedb11c2611b57ef13772c&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26205/the-seven-knights-of-the-marronnier-kingdom-S1-E7-1080p.mkv?code=fc20b7a37dc7a7a85207f57e",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26205/the-seven-knights-of-the-marronnier-kingdom-S1-E7-1080p.mkv?code=fc20b7a37dc7a7a85207f57e&dl=1",
                 "server": "Player",
-                "timestamp": 1794669452
+                "timestamp": 1795880391
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/25809/the-seven-knights-of-the-marronnier-kingdom-S1-E7-480p.mp4?code=4c8b1ecf901c5b36d6d0c2ef",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/25809/the-seven-knights-of-the-marronnier-kingdom-S1-E7-480p.mp4?code=4c8b1ecf901c5b36d6d0c2ef&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26204/the-seven-knights-of-the-marronnier-kingdom-S1-E7-480p.mkv?code=2f42d2fc72e7fdbf6a000140",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26204/the-seven-knights-of-the-marronnier-kingdom-S1-E7-480p.mkv?code=2f42d2fc72e7fdbf6a000140&dl=1",
                 "server": "Player",
-                "timestamp": 1794669452
+                "timestamp": 1795880391
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/25810/the-seven-knights-of-the-marronnier-kingdom-S1-E7-720p.mp4?code=48136e286f37cb94c518e4f5",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/25810/the-seven-knights-of-the-marronnier-kingdom-S1-E7-720p.mp4?code=48136e286f37cb94c518e4f5&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26203/the-seven-knights-of-the-marronnier-kingdom-S1-E7-720p.mkv?code=1c561dae0c1a85105121b495",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26203/the-seven-knights-of-the-marronnier-kingdom-S1-E7-720p.mkv?code=1c561dae0c1a85105121b495&dl=1",
                 "server": "Player",
-                "timestamp": 1794669452
+                "timestamp": 1795880391
               }
             },
             "server2": {
@@ -185263,6 +185384,35 @@
                 "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26030/the-seven-knights-of-the-marronnier-kingdom-S1-E8-720p.mp4?code=954651bef4abf4749ba318b7&dl=1",
                 "server": "Player",
                 "timestamp": 1795279938
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 9,
+          "episode_key": "E9",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26208/the-seven-knights-of-the-marronnier-kingdom-S1-E9-1080p.mp4?code=cceb43dd185ce3e083f2ea74",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26208/the-seven-knights-of-the-marronnier-kingdom-S1-E9-1080p.mp4?code=cceb43dd185ce3e083f2ea74&dl=1",
+                "server": "Player",
+                "timestamp": 1795880579
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26206/the-seven-knights-of-the-marronnier-kingdom-S1-E9-480p.mp4?code=ed9f10f7a788e0e4a731b310",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26206/the-seven-knights-of-the-marronnier-kingdom-S1-E9-480p.mp4?code=ed9f10f7a788e0e4a731b310&dl=1",
+                "server": "Player",
+                "timestamp": 1795880579
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26207/the-seven-knights-of-the-marronnier-kingdom-S1-E9-720p.mp4?code=a4d5be2cfb7f7352c52e28bb",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26207/the-seven-knights-of-the-marronnier-kingdom-S1-E9-720p.mp4?code=a4d5be2cfb7f7352c52e28bb&dl=1",
+                "server": "Player",
+                "timestamp": 1795880579
               }
             },
             "server2": {}
@@ -203712,6 +203862,15 @@
   ],
   "sync_history": [
     {
+      "id": 1795900205871,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 318,
+      "movies": 244,
+      "episodeGroups": 375,
+      "timestamp": "2026-11-28T21:10:05.871Z"
+    },
+    {
       "id": 1795872273254,
       "source": "AnimeVerse",
       "status": "success",
@@ -203901,5 +204060,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-11-28T13:24:33.254Z"
+  "updated_at": "2026-11-28T21:10:05.871Z"
 }
