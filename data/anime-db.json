@@ -13022,6 +13022,64 @@
           },
           "audio": {},
           "subtitles": {}
+        },
+        {
+          "episode": 9,
+          "episode_key": "E9",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26229/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world-S3-E9-1080p.mkv?code=1a6c0c57fd077ce179e2c54f",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26229/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world-S3-E9-1080p.mkv?code=1a6c0c57fd077ce179e2c54f&dl=1",
+                "server": "Player",
+                "timestamp": 1795966670
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26227/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world-S3-E9-480p.mkv?code=a2af9bed52aa3be258c5edc4",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26227/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world-S3-E9-480p.mkv?code=a2af9bed52aa3be258c5edc4&dl=1",
+                "server": "Player",
+                "timestamp": 1795966670
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26228/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world-S3-E9-720p.mkv?code=26bbac77dd72369b91d22072",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26228/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world-S3-E9-720p.mkv?code=26bbac77dd72369b91d22072&dl=1",
+                "server": "Player",
+                "timestamp": 1795966670
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 10,
+          "episode_key": "E10",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26226/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world-S3-E10-1080p.mp4?code=eda781743331250a4787c640",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26226/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world-S3-E10-1080p.mp4?code=eda781743331250a4787c640&dl=1",
+                "server": "Player",
+                "timestamp": 1795966615
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26224/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world-S3-E10-480p.mp4?code=6923d55ba4d485347012a2b2",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26224/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world-S3-E10-480p.mp4?code=6923d55ba4d485347012a2b2&dl=1",
+                "server": "Player",
+                "timestamp": 1795966615
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26225/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world-S3-E10-720p.mp4?code=9accd240eaada105bf17e25f",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26225/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world-S3-E10-720p.mp4?code=9accd240eaada105bf17e25f&dl=1",
+                "server": "Player",
+                "timestamp": 1795966615
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
         }
       ]
     },
@@ -33969,22 +34027,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26214/blue-box-S2-E8-1080p.mp4?code=fdb71e7bb6ae9264ab24d5fa",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26214/blue-box-S2-E8-1080p.mp4?code=fdb71e7bb6ae9264ab24d5fa&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26217/blue-box-S2-E8-1080p.mp4?code=fe9f6e610f1b2473398f8194",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26217/blue-box-S2-E8-1080p.mp4?code=fe9f6e610f1b2473398f8194&dl=1",
                 "server": "Player",
-                "timestamp": 1795947125
+                "timestamp": 1795954691
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26212/blue-box-S2-E8-480p.mp4?code=ddcc6d19b3ef1100c5c6af9c",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26212/blue-box-S2-E8-480p.mp4?code=ddcc6d19b3ef1100c5c6af9c&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26215/blue-box-S2-E8-480p.mp4?code=82c5587ff78302547e117c5e",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26215/blue-box-S2-E8-480p.mp4?code=82c5587ff78302547e117c5e&dl=1",
                 "server": "Player",
-                "timestamp": 1795947125
+                "timestamp": 1795954691
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26213/blue-box-S2-E8-720p.mp4?code=3c609ec990a3be6426097d02",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26213/blue-box-S2-E8-720p.mp4?code=3c609ec990a3be6426097d02&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26216/blue-box-S2-E8-720p.mp4?code=5a2e4f78c0694d6dd4e3e7ac",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26216/blue-box-S2-E8-720p.mp4?code=5a2e4f78c0694d6dd4e3e7ac&dl=1",
                 "server": "Player",
-                "timestamp": 1795947125
+                "timestamp": 1795954691
               }
             },
             "server2": {}
@@ -64637,6 +64695,35 @@
                 "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26051/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance-S1-E5-720p.mp4?code=82502e614cede6aa2a1eb7cd&dl=1",
                 "server": "Player",
                 "timestamp": 1795428074
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 6,
+          "episode_key": "E6",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26223/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance-S1-E6-1080p.mp4?code=ee173648fd68dc8d6523a320",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26223/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance-S1-E6-1080p.mp4?code=ee173648fd68dc8d6523a320&dl=1",
+                "server": "Player",
+                "timestamp": 1795964317
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26221/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance-S1-E6-480p.mp4?code=1887238885baeabaea493d7d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26221/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance-S1-E6-480p.mp4?code=1887238885baeabaea493d7d&dl=1",
+                "server": "Player",
+                "timestamp": 1795964317
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26222/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance-S1-E6-720p.mp4?code=6de9f86725e00dd283fd1427",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26222/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance-S1-E6-720p.mp4?code=6de9f86725e00dd283fd1427&dl=1",
+                "server": "Player",
+                "timestamp": 1795964317
               }
             },
             "server2": {}
@@ -143071,6 +143158,73 @@
           },
           "audio": {},
           "subtitles": {}
+        },
+        {
+          "episode": 10,
+          "episode_key": "E10",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26220/overgeared-S1-E10-1080p.mp4?code=32aa59228fd601c767832183",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26220/overgeared-S1-E10-1080p.mp4?code=32aa59228fd601c767832183&dl=1",
+                "server": "Player",
+                "timestamp": 1795964131
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26218/overgeared-S1-E10-480p.mp4?code=4961d58eee42604e48f65015",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26218/overgeared-S1-E10-480p.mp4?code=4961d58eee42604e48f65015&dl=1",
+                "server": "Player",
+                "timestamp": 1795964131
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26219/overgeared-S1-E10-720p.mp4?code=4c576b592fa7bc9ed0cb7443",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26219/overgeared-S1-E10-720p.mp4?code=4c576b592fa7bc9ed0cb7443&dl=1",
+                "server": "Player",
+                "timestamp": 1795964131
+              }
+            },
+            "server2": {}
+          },
+          "audio": {
+            "1080p": {
+              "tracks": [
+                {
+                  "audio_link": "https://github.com/animeverse-web/Encoder/releases/download/audio-2026-11/overgeared_S1E10_t1_hin.ogg",
+                  "default": true,
+                  "lang": "hi",
+                  "name": "Hindi"
+                }
+              ]
+            },
+            "480p": {
+              "tracks": [
+                {
+                  "audio_link": "https://github.com/animeverse-web/Encoder/releases/download/audio-2026-11/overgeared_S1E10_t1_hin.ogg",
+                  "default": true,
+                  "lang": "hi",
+                  "name": "Hindi"
+                }
+              ]
+            },
+            "720p": {
+              "tracks": [
+                {
+                  "audio_link": "https://github.com/animeverse-web/Encoder/releases/download/audio-2026-11/overgeared_S1E10_t1_hin.ogg",
+                  "default": true,
+                  "lang": "hi",
+                  "name": "Hindi"
+                }
+              ]
+            }
+          },
+          "subtitles": {
+            "und": {
+              "format": "vtt",
+              "label": "Anime_Central_0",
+              "lang": "und",
+              "url": "https://raw.githubusercontent.com/animeverse-web/Encoder/main/subs/overgeared/S1E10_und.vtt"
+            }
+          }
         }
       ]
     },
@@ -203855,6 +204009,15 @@
   ],
   "sync_history": [
     {
+      "id": 1795978710437,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 318,
+      "movies": 244,
+      "episodeGroups": 375,
+      "timestamp": "2026-11-29T18:58:30.437Z"
+    },
+    {
       "id": 1795949262644,
       "source": "AnimeVerse",
       "status": "success",
@@ -204062,5 +204225,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-11-29T10:47:42.644Z"
+  "updated_at": "2026-11-29T18:58:30.437Z"
 }
