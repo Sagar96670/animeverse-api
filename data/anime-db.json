@@ -7980,25 +7980,13 @@
             "1080p": {
               "tracks": [
                 {
-                  "audio_link": "https://github.com/animeverse-web/Encoder/releases/download/audio-2026-10/a-wild-last-boss-appeared_S2E1_t1_hin.ogg",
+                  "audio_link": "https://github.com/animeverse-web/Encoder/releases/download/audio-2026-11/a-wild-last-boss-appeared_S2E1_t1_hin.ogg",
                   "default": true,
                   "lang": "hi",
                   "name": "Hindi"
                 },
                 {
-                  "audio_link": "https://github.com/animeverse-web/Encoder/releases/download/audio-2026-10/a-wild-last-boss-appeared_S2E1_t2_tam.opus",
-                  "default": false,
-                  "lang": "ta",
-                  "name": "Tamil"
-                },
-                {
-                  "audio_link": "https://github.com/animeverse-web/Encoder/releases/download/audio-2026-10/a-wild-last-boss-appeared_S2E1_t3_tel.opus",
-                  "default": false,
-                  "lang": "te",
-                  "name": "Telugu"
-                },
-                {
-                  "audio_link": "https://github.com/animeverse-web/Encoder/releases/download/audio-2026-10/a-wild-last-boss-appeared_S2E1_t4_jpn.opus",
+                  "audio_link": "https://github.com/animeverse-web/Encoder/releases/download/audio-2026-11/a-wild-last-boss-appeared_S2E1_t2_jpn.opus",
                   "default": false,
                   "lang": "ja",
                   "name": "Japanese"
@@ -8008,25 +7996,13 @@
             "480p": {
               "tracks": [
                 {
-                  "audio_link": "https://github.com/animeverse-web/Encoder/releases/download/audio-2026-10/a-wild-last-boss-appeared_S2E1_t1_hin.ogg",
+                  "audio_link": "https://github.com/animeverse-web/Encoder/releases/download/audio-2026-11/a-wild-last-boss-appeared_S2E1_t1_hin.ogg",
                   "default": true,
                   "lang": "hi",
                   "name": "Hindi"
                 },
                 {
-                  "audio_link": "https://github.com/animeverse-web/Encoder/releases/download/audio-2026-10/a-wild-last-boss-appeared_S2E1_t2_tam.opus",
-                  "default": false,
-                  "lang": "ta",
-                  "name": "Tamil"
-                },
-                {
-                  "audio_link": "https://github.com/animeverse-web/Encoder/releases/download/audio-2026-10/a-wild-last-boss-appeared_S2E1_t3_tel.opus",
-                  "default": false,
-                  "lang": "te",
-                  "name": "Telugu"
-                },
-                {
-                  "audio_link": "https://github.com/animeverse-web/Encoder/releases/download/audio-2026-10/a-wild-last-boss-appeared_S2E1_t4_jpn.opus",
+                  "audio_link": "https://github.com/animeverse-web/Encoder/releases/download/audio-2026-11/a-wild-last-boss-appeared_S2E1_t2_jpn.opus",
                   "default": false,
                   "lang": "ja",
                   "name": "Japanese"
@@ -8036,25 +8012,13 @@
             "720p": {
               "tracks": [
                 {
-                  "audio_link": "https://github.com/animeverse-web/Encoder/releases/download/audio-2026-10/a-wild-last-boss-appeared_S2E1_t1_hin.ogg",
+                  "audio_link": "https://github.com/animeverse-web/Encoder/releases/download/audio-2026-11/a-wild-last-boss-appeared_S2E1_t1_hin.ogg",
                   "default": true,
                   "lang": "hi",
                   "name": "Hindi"
                 },
                 {
-                  "audio_link": "https://github.com/animeverse-web/Encoder/releases/download/audio-2026-10/a-wild-last-boss-appeared_S2E1_t2_tam.opus",
-                  "default": false,
-                  "lang": "ta",
-                  "name": "Tamil"
-                },
-                {
-                  "audio_link": "https://github.com/animeverse-web/Encoder/releases/download/audio-2026-10/a-wild-last-boss-appeared_S2E1_t3_tel.opus",
-                  "default": false,
-                  "lang": "te",
-                  "name": "Telugu"
-                },
-                {
-                  "audio_link": "https://github.com/animeverse-web/Encoder/releases/download/audio-2026-10/a-wild-last-boss-appeared_S2E1_t4_jpn.opus",
+                  "audio_link": "https://github.com/animeverse-web/Encoder/releases/download/audio-2026-11/a-wild-last-boss-appeared_S2E1_t2_jpn.opus",
                   "default": false,
                   "lang": "ja",
                   "name": "Japanese"
@@ -33992,6 +33956,35 @@
                 "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26045/blue-box-S2-E7-720p.mp4?code=55f5351117defefbed3156bf&dl=1",
                 "server": "Player",
                 "timestamp": 1795427986
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 8,
+          "episode_key": "E8",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26214/blue-box-S2-E8-1080p.mp4?code=fdb71e7bb6ae9264ab24d5fa",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26214/blue-box-S2-E8-1080p.mp4?code=fdb71e7bb6ae9264ab24d5fa&dl=1",
+                "server": "Player",
+                "timestamp": 1795947125
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26212/blue-box-S2-E8-480p.mp4?code=ddcc6d19b3ef1100c5c6af9c",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26212/blue-box-S2-E8-480p.mp4?code=ddcc6d19b3ef1100c5c6af9c&dl=1",
+                "server": "Player",
+                "timestamp": 1795947125
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26213/blue-box-S2-E8-720p.mp4?code=3c609ec990a3be6426097d02",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26213/blue-box-S2-E8-720p.mp4?code=3c609ec990a3be6426097d02&dl=1",
+                "server": "Player",
+                "timestamp": 1795947125
               }
             },
             "server2": {}
@@ -203862,6 +203855,15 @@
   ],
   "sync_history": [
     {
+      "id": 1795949262644,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 318,
+      "movies": 244,
+      "episodeGroups": 375,
+      "timestamp": "2026-11-29T10:47:42.644Z"
+    },
+    {
       "id": 1795900205871,
       "source": "AnimeVerse",
       "status": "success",
@@ -204060,5 +204062,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-11-28T21:10:05.871Z"
+  "updated_at": "2026-11-29T10:47:42.644Z"
 }
