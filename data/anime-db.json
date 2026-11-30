@@ -2772,6 +2772,21 @@
       "category": "latest"
     },
     {
+      "id": "steins-gate",
+      "title": "Steins Gate",
+      "slug": "steins-gate",
+      "poster": "https://image.tmdb.org/t/p/w780/96R4bV7dB8ramaWceNKsxvJgCUd.jpg",
+      "synopsis": "",
+      "genre": "",
+      "rating": "8.5",
+      "year": null,
+      "episode_count": 0,
+      "subDub": "fandub",
+      "addedAt": 1796002068214,
+      "source": "AnimeVerse",
+      "category": "latest"
+    },
+    {
       "id": "swapped",
       "title": "Swapped",
       "slug": "swapped",
@@ -6241,6 +6256,16 @@
       "language": null,
       "rating": "N/A",
       "timestamp": 1790328520698,
+      "source": "AnimeVerse"
+    },
+    {
+      "id": "steins-gate",
+      "title": "Steins Gate",
+      "poster": "https://image.tmdb.org/t/p/w780/96R4bV7dB8ramaWceNKsxvJgCUd.jpg",
+      "category": "latest",
+      "language": "fandub",
+      "rating": "8.5",
+      "timestamp": 1796002068214,
       "source": "AnimeVerse"
     },
     {
@@ -161707,6 +161732,102 @@
       ]
     },
     {
+      "anime_id": "steins-gate",
+      "anime_title": "Steins Gate",
+      "anime_slug": "steins-gate",
+      "season": 1,
+      "season_key": "S1",
+      "episodes": [
+        {
+          "episode": 1,
+          "episode_key": "E1",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26232/steins-gate-S1-E1-1080p.mp4?code=587717c3b3b8567a5927a3bb",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26232/steins-gate-S1-E1-1080p.mp4?code=587717c3b3b8567a5927a3bb&dl=1",
+                "server": "Player",
+                "timestamp": 1796001962
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26230/steins-gate-S1-E1-480p.mp4?code=a5f3016674bb071ec12045cd",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26230/steins-gate-S1-E1-480p.mp4?code=a5f3016674bb071ec12045cd&dl=1",
+                "server": "Player",
+                "timestamp": 1796001962
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26231/steins-gate-S1-E1-720p.mp4?code=96ca34d8d70e0a34605c18bd",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26231/steins-gate-S1-E1-720p.mp4?code=96ca34d8d70e0a34605c18bd&dl=1",
+                "server": "Player",
+                "timestamp": 1796001962
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 2,
+          "episode_key": "E2",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26235/steins-gate-S1-E2-1080p.mp4?code=62f1c8e450af4842bacca3a5",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26235/steins-gate-S1-E2-1080p.mp4?code=62f1c8e450af4842bacca3a5&dl=1",
+                "server": "Player",
+                "timestamp": 1796002143
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26233/steins-gate-S1-E2-480p.mp4?code=c6b470e68163bc715e387187",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26233/steins-gate-S1-E2-480p.mp4?code=c6b470e68163bc715e387187&dl=1",
+                "server": "Player",
+                "timestamp": 1796002143
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26234/steins-gate-S1-E2-720p.mp4?code=6b2cfb2bc6a70787a9a2ea76",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26234/steins-gate-S1-E2-720p.mp4?code=6b2cfb2bc6a70787a9a2ea76&dl=1",
+                "server": "Player",
+                "timestamp": 1796002143
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 3,
+          "episode_key": "E3",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26238/steins-gate-S1-E3-1080p.mp4?code=f531c76f0da716c9470739c0",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26238/steins-gate-S1-E3-1080p.mp4?code=f531c76f0da716c9470739c0&dl=1",
+                "server": "Player",
+                "timestamp": 1796002328
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26236/steins-gate-S1-E3-480p.mp4?code=2ebbd678331082e74d54961f",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26236/steins-gate-S1-E3-480p.mp4?code=2ebbd678331082e74d54961f&dl=1",
+                "server": "Player",
+                "timestamp": 1796002328
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26237/steins-gate-S1-E3-720p.mp4?code=7b5fa9256393a8db38aa23fa",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26237/steins-gate-S1-E3-720p.mp4?code=7b5fa9256393a8db38aa23fa&dl=1",
+                "server": "Player",
+                "timestamp": 1796002328
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        }
+      ]
+    },
+    {
       "anime_id": "-P13bqU7J3nNgVPHmgSd",
       "anime_title": "Suzume",
       "anime_slug": "suzume",
@@ -204009,6 +204130,15 @@
   ],
   "sync_history": [
     {
+      "id": 1796033458088,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 319,
+      "movies": 245,
+      "episodeGroups": 376,
+      "timestamp": "2026-11-30T10:10:58.087Z"
+    },
+    {
       "id": 1795978710437,
       "source": "AnimeVerse",
       "status": "success",
@@ -204225,5 +204355,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-11-29T18:58:30.437Z"
+  "updated_at": "2026-11-30T10:10:58.087Z"
 }
