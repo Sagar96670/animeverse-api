@@ -42156,716 +42156,25 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20199/classroom-of-the-elite-S4-E1-1080p.mp4?code=21f1a11bdfa60b44ccbf5c11",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20199/classroom-of-the-elite-S4-E1-1080p.mp4?code=21f1a11bdfa60b44ccbf5c11&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26286/classroom-of-the-elite-S4-E1-1080p.mp4?code=61356d1bf12ac0c373658d0a",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26286/classroom-of-the-elite-S4-E1-1080p.mp4?code=61356d1bf12ac0c373658d0a&dl=1",
                 "server": "Player",
-                "timestamp": 1790219527
+                "timestamp": 1796139454
               },
               "480p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20197/classroom-of-the-elite-S4-E1-480p.mp4?code=191a41a70b2324d3e5fa5c9f",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20197/classroom-of-the-elite-S4-E1-480p.mp4?code=191a41a70b2324d3e5fa5c9f&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26284/classroom-of-the-elite-S4-E1-480p.mp4?code=ef9c4348a6ba3e6ae276a081",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26284/classroom-of-the-elite-S4-E1-480p.mp4?code=ef9c4348a6ba3e6ae276a081&dl=1",
                 "server": "Player",
-                "timestamp": 1790219526
+                "timestamp": 1796139454
               },
               "720p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20198/classroom-of-the-elite-S4-E1-720p.mp4?code=6a8a7d30aefeca1808deb88e",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20198/classroom-of-the-elite-S4-E1-720p.mp4?code=6a8a7d30aefeca1808deb88e&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26285/classroom-of-the-elite-S4-E1-720p.mp4?code=63a96e6f99af4c630396c97d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26285/classroom-of-the-elite-S4-E1-720p.mp4?code=63a96e6f99af4c630396c97d&dl=1",
                 "server": "Player",
-                "timestamp": 1790219527
+                "timestamp": 1796139454
               }
             },
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e01-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e01-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789466158
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e01-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e01-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789466122
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e01-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e01-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789466141
-              }
-            }
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 2,
-          "episode_key": "E2",
-          "sources": {
-            "server1": {
-              "1080p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20202/classroom-of-the-elite-S4-E2-1080p.mp4?code=f2f35809b52069445b54edc6",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20202/classroom-of-the-elite-S4-E2-1080p.mp4?code=f2f35809b52069445b54edc6&dl=1",
-                "server": "Player",
-                "timestamp": 1790219531
-              },
-              "480p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20200/classroom-of-the-elite-S4-E2-480p.mp4?code=4512c25fa51ed7c10c354272",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20200/classroom-of-the-elite-S4-E2-480p.mp4?code=4512c25fa51ed7c10c354272&dl=1",
-                "server": "Player",
-                "timestamp": 1790219531
-              },
-              "720p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20201/classroom-of-the-elite-S4-E2-720p.mp4?code=e673649b835c8dbf9aab0c60",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20201/classroom-of-the-elite-S4-E2-720p.mp4?code=e673649b835c8dbf9aab0c60&dl=1",
-                "server": "Player",
-                "timestamp": 1790219531
-              }
-            },
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e02-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e02-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789466548
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e02-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e02-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789466522
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e02-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e02-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789466534
-              }
-            }
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 3,
-          "episode_key": "E3",
-          "sources": {
-            "server1": {
-              "1080p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20205/classroom-of-the-elite-S4-E3-1080p.mp4?code=72e23509d78e646da3c77c32",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20205/classroom-of-the-elite-S4-E3-1080p.mp4?code=72e23509d78e646da3c77c32&dl=1",
-                "server": "Player",
-                "timestamp": 1790219536
-              },
-              "480p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20203/classroom-of-the-elite-S4-E3-480p.mp4?code=e761f1009814db481f42515c",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20203/classroom-of-the-elite-S4-E3-480p.mp4?code=e761f1009814db481f42515c&dl=1",
-                "server": "Player",
-                "timestamp": 1790219535
-              },
-              "720p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20204/classroom-of-the-elite-S4-E3-720p.mp4?code=04f04e89e5cb09f14e2d8b33",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20204/classroom-of-the-elite-S4-E3-720p.mp4?code=04f04e89e5cb09f14e2d8b33&dl=1",
-                "server": "Player",
-                "timestamp": 1790219536
-              }
-            },
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e03-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e03-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789466807
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e03-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e03-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789466783
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e03-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e03-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789466793
-              }
-            }
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 4,
-          "episode_key": "E4",
-          "sources": {
-            "server1": {
-              "1080p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20172/classroom-of-the-elite-S4-E4-1080p.mp4?code=9876cdc27de669e227846775",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20172/classroom-of-the-elite-S4-E4-1080p.mp4?code=9876cdc27de669e227846775&dl=1",
-                "server": "Player",
-                "timestamp": 1790219538
-              },
-              "480p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20171/classroom-of-the-elite-S4-E4-480p.mp4?code=7721f683a01d8d3248950d35",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20171/classroom-of-the-elite-S4-E4-480p.mp4?code=7721f683a01d8d3248950d35&dl=1",
-                "server": "Player",
-                "timestamp": 1790219538
-              },
-              "720p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20206/classroom-of-the-elite-S4-E4-720p.mp4?code=a032dcf513f7c7d557d4ed55",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20206/classroom-of-the-elite-S4-E4-720p.mp4?code=a032dcf513f7c7d557d4ed55&dl=1",
-                "server": "Player",
-                "timestamp": 1790219538
-              }
-            },
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e04-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e04-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789467524
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e04-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e04-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789467492
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e04-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e04-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789467504
-              }
-            }
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 5,
-          "episode_key": "E5",
-          "sources": {
-            "server1": {
-              "1080p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20175/classroom-of-the-elite-S4-E5-1080p.mp4?code=270e17c23a4207de16a6d3ac",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20175/classroom-of-the-elite-S4-E5-1080p.mp4?code=270e17c23a4207de16a6d3ac&dl=1",
-                "server": "Player",
-                "timestamp": 1790219542
-              },
-              "480p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20174/classroom-of-the-elite-S4-E5-480p.mp4?code=30c57742d20c2611ea50ce8c",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20174/classroom-of-the-elite-S4-E5-480p.mp4?code=30c57742d20c2611ea50ce8c&dl=1",
-                "server": "Player",
-                "timestamp": 1790219542
-              },
-              "720p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20209/classroom-of-the-elite-S4-E5-720p.mp4?code=d9c78eb430d6d595ba9ffcab",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20209/classroom-of-the-elite-S4-E5-720p.mp4?code=d9c78eb430d6d595ba9ffcab&dl=1",
-                "server": "Player",
-                "timestamp": 1790219543
-              }
-            },
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e05-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e05-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789467703
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e05-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e05-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789467684
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e05-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e05-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789467692
-              }
-            }
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 6,
-          "episode_key": "E6",
-          "sources": {
-            "server1": {
-              "1080p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20191/classroom-of-the-elite-S4-E6-1080p.mp4?code=268952d35563d888b115d5dc",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20191/classroom-of-the-elite-S4-E6-1080p.mp4?code=268952d35563d888b115d5dc&dl=1",
-                "server": "Player",
-                "timestamp": 1790219548
-              },
-              "480p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20212/classroom-of-the-elite-S4-E6-480p.mp4?code=392ddb855ddc2fd3ca9d6a76",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20212/classroom-of-the-elite-S4-E6-480p.mp4?code=392ddb855ddc2fd3ca9d6a76&dl=1",
-                "server": "Player",
-                "timestamp": 1790219548
-              },
-              "720p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20213/classroom-of-the-elite-S4-E6-720p.mp4?code=c1492bf39aa739999d1de58d",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20213/classroom-of-the-elite-S4-E6-720p.mp4?code=c1492bf39aa739999d1de58d&dl=1",
-                "server": "Player",
-                "timestamp": 1790219548
-              }
-            },
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e06-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e06-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789467872
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e06-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e06-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789467854
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e06-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e06-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789467861
-              }
-            }
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 7,
-          "episode_key": "E7",
-          "sources": {
-            "server1": {
-              "1080p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20193/classroom-of-the-elite-S4-E7-1080p.mp4?code=cde9737076caf8097cacd49b",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20193/classroom-of-the-elite-S4-E7-1080p.mp4?code=cde9737076caf8097cacd49b&dl=1",
-                "server": "Player",
-                "timestamp": 1790219551
-              },
-              "480p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20192/classroom-of-the-elite-S4-E7-480p.mp4?code=fdf83447ef1aa2b47de7d4bd",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20192/classroom-of-the-elite-S4-E7-480p.mp4?code=fdf83447ef1aa2b47de7d4bd&dl=1",
-                "server": "Player",
-                "timestamp": 1790219551
-              },
-              "720p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20215/classroom-of-the-elite-S4-E7-720p.mp4?code=8e24d3701618bc58a416f9a3",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20215/classroom-of-the-elite-S4-E7-720p.mp4?code=8e24d3701618bc58a416f9a3&dl=1",
-                "server": "Player",
-                "timestamp": 1790219552
-              }
-            },
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e07-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e07-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789468056
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e07-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e07-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789468038
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e07-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e07-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789468045
-              }
-            }
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 8,
-          "episode_key": "E8",
-          "sources": {
-            "server1": {
-              "1080p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20220/classroom-of-the-elite-S4-E8-1080p.mp4?code=bd703693603fe9e805203789",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20220/classroom-of-the-elite-S4-E8-1080p.mp4?code=bd703693603fe9e805203789&dl=1",
-                "server": "Player",
-                "timestamp": 1790219588
-              },
-              "480p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20218/classroom-of-the-elite-S4-E8-480p.mp4?code=fa81e8a5172cb31d538f2c6e",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20218/classroom-of-the-elite-S4-E8-480p.mp4?code=fa81e8a5172cb31d538f2c6e&dl=1",
-                "server": "Player",
-                "timestamp": 1790219588
-              },
-              "720p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20219/classroom-of-the-elite-S4-E8-720p.mp4?code=dd4f5690492f7e0412ff0a0e",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20219/classroom-of-the-elite-S4-E8-720p.mp4?code=dd4f5690492f7e0412ff0a0e&dl=1",
-                "server": "Player",
-                "timestamp": 1790219588
-              }
-            },
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e08-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e08-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789476191
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e08-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e08-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789476177
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e08-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e08-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789476184
-              }
-            }
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 9,
-          "episode_key": "E9",
-          "sources": {
-            "server1": {
-              "1080p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20223/classroom-of-the-elite-S4-E9-1080p.mp4?code=3469f75beda65b74e7a10382",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20223/classroom-of-the-elite-S4-E9-1080p.mp4?code=3469f75beda65b74e7a10382&dl=1",
-                "server": "Player",
-                "timestamp": 1790219593
-              },
-              "480p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20221/classroom-of-the-elite-S4-E9-480p.mp4?code=cdd5af8f5e13119fb89a4a7e",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20221/classroom-of-the-elite-S4-E9-480p.mp4?code=cdd5af8f5e13119fb89a4a7e&dl=1",
-                "server": "Player",
-                "timestamp": 1790219592
-              },
-              "720p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20222/classroom-of-the-elite-S4-E9-720p.mp4?code=081b6d7e7ecf0d67605a9c20",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20222/classroom-of-the-elite-S4-E9-720p.mp4?code=081b6d7e7ecf0d67605a9c20&dl=1",
-                "server": "Player",
-                "timestamp": 1790219593
-              }
-            },
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e09-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e09-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789476359
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e09-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e09-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789476343
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e09-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e09-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789476349
-              }
-            }
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 10,
-          "episode_key": "E10",
-          "sources": {
-            "server1": {
-              "1080p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20226/classroom-of-the-elite-S4-E10-1080p.mp4?code=184e5056ec6b488ddf02bf4c",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20226/classroom-of-the-elite-S4-E10-1080p.mp4?code=184e5056ec6b488ddf02bf4c&dl=1",
-                "server": "Player",
-                "timestamp": 1790219597
-              },
-              "480p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20224/classroom-of-the-elite-S4-E10-480p.mp4?code=e376b2372cd2b4e75182319c",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20224/classroom-of-the-elite-S4-E10-480p.mp4?code=e376b2372cd2b4e75182319c&dl=1",
-                "server": "Player",
-                "timestamp": 1790219597
-              },
-              "720p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20225/classroom-of-the-elite-S4-E10-720p.mp4?code=11aad2e2d6ae9c779ce02523",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20225/classroom-of-the-elite-S4-E10-720p.mp4?code=11aad2e2d6ae9c779ce02523&dl=1",
-                "server": "Player",
-                "timestamp": 1790219597
-              }
-            },
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e10-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e10-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789476483
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e10-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e10-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789476468
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e10-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e10-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789476473
-              }
-            }
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 11,
-          "episode_key": "E11",
-          "sources": {
-            "server1": {
-              "1080p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20229/classroom-of-the-elite-S4-E11-1080p.mp4?code=a61b766371948f915fdbdb6b",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20229/classroom-of-the-elite-S4-E11-1080p.mp4?code=a61b766371948f915fdbdb6b&dl=1",
-                "server": "Player",
-                "timestamp": 1790219602
-              },
-              "480p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20227/classroom-of-the-elite-S4-E11-480p.mp4?code=d742db55dd877fb868055102",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20227/classroom-of-the-elite-S4-E11-480p.mp4?code=d742db55dd877fb868055102&dl=1",
-                "server": "Player",
-                "timestamp": 1790219601
-              },
-              "720p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20228/classroom-of-the-elite-S4-E11-720p.mp4?code=6197e66f155299d5d918d83d",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20228/classroom-of-the-elite-S4-E11-720p.mp4?code=6197e66f155299d5d918d83d&dl=1",
-                "server": "Player",
-                "timestamp": 1790219602
-              }
-            },
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e11-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e11-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789476608
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e11-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e11-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789476593
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e11-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e11-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789476598
-              }
-            }
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 12,
-          "episode_key": "E12",
-          "sources": {
-            "server1": {
-              "1080p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20232/classroom-of-the-elite-S4-E12-1080p.mp4?code=51e1ad610ac7366377baf7f0",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20232/classroom-of-the-elite-S4-E12-1080p.mp4?code=51e1ad610ac7366377baf7f0&dl=1",
-                "server": "Player",
-                "timestamp": 1790219606
-              },
-              "480p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20230/classroom-of-the-elite-S4-E12-480p.mp4?code=d2a4d61a2a6adb94608d83cc",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20230/classroom-of-the-elite-S4-E12-480p.mp4?code=d2a4d61a2a6adb94608d83cc&dl=1",
-                "server": "Player",
-                "timestamp": 1790219606
-              },
-              "720p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20231/classroom-of-the-elite-S4-E12-720p.mp4?code=dd4dcee54d3d841a31e79893",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20231/classroom-of-the-elite-S4-E12-720p.mp4?code=dd4dcee54d3d841a31e79893&dl=1",
-                "server": "Player",
-                "timestamp": 1790219606
-              }
-            },
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e12-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e12-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789476714
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e12-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e12-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789476700
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e12-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e12-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789476705
-              }
-            }
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 13,
-          "episode_key": "E13",
-          "sources": {
-            "server1": {
-              "1080p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20235/classroom-of-the-elite-S4-E13-1080p.mp4?code=6b9b2be8f0378298ddee3d29",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20235/classroom-of-the-elite-S4-E13-1080p.mp4?code=6b9b2be8f0378298ddee3d29&dl=1",
-                "server": "Player",
-                "timestamp": 1790219611
-              },
-              "480p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20233/classroom-of-the-elite-S4-E13-480p.mp4?code=7dda24d1688b08ece23b86a9",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20233/classroom-of-the-elite-S4-E13-480p.mp4?code=7dda24d1688b08ece23b86a9&dl=1",
-                "server": "Player",
-                "timestamp": 1790219610
-              },
-              "720p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20234/classroom-of-the-elite-S4-E13-720p.mp4?code=aaacbb11c206b4d89c772919",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20234/classroom-of-the-elite-S4-E13-720p.mp4?code=aaacbb11c206b4d89c772919&dl=1",
-                "server": "Player",
-                "timestamp": 1790219611
-              }
-            },
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e13-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e13-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789476836
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e13-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e13-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789476820
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e13-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e13-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789476825
-              }
-            }
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 14,
-          "episode_key": "E14",
-          "sources": {
-            "server1": {
-              "1080p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20238/classroom-of-the-elite-S4-E14-1080p.mp4?code=dc3379d0ee9b43c7742f912c",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20238/classroom-of-the-elite-S4-E14-1080p.mp4?code=dc3379d0ee9b43c7742f912c&dl=1",
-                "server": "Player",
-                "timestamp": 1790219648
-              },
-              "480p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20236/classroom-of-the-elite-S4-E14-480p.mp4?code=a025222940641dbe70c80f29",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20236/classroom-of-the-elite-S4-E14-480p.mp4?code=a025222940641dbe70c80f29&dl=1",
-                "server": "Player",
-                "timestamp": 1790219647
-              },
-              "720p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20237/classroom-of-the-elite-S4-E14-720p.mp4?code=6cd32aa43e33b0c9ed24d4b8",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20237/classroom-of-the-elite-S4-E14-720p.mp4?code=6cd32aa43e33b0c9ed24d4b8&dl=1",
-                "server": "Player",
-                "timestamp": 1790219647
-              }
-            },
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e14-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e14-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789476996
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e14-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e14-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789476978
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e14-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e14-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789476984
-              }
-            }
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 15,
-          "episode_key": "E15",
-          "sources": {
-            "server1": {
-              "1080p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20241/classroom-of-the-elite-S4-E15-1080p.mp4?code=a9af6dd0c8ca8c4963911c8d",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20241/classroom-of-the-elite-S4-E15-1080p.mp4?code=a9af6dd0c8ca8c4963911c8d&dl=1",
-                "server": "Player",
-                "timestamp": 1790219652
-              },
-              "480p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20239/classroom-of-the-elite-S4-E15-480p.mp4?code=673c5d6a330aa1aca03c5627",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20239/classroom-of-the-elite-S4-E15-480p.mp4?code=673c5d6a330aa1aca03c5627&dl=1",
-                "server": "Player",
-                "timestamp": 1790219652
-              },
-              "720p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20240/classroom-of-the-elite-S4-E15-720p.mp4?code=eeaf3577a556ceb642083df4",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/20240/classroom-of-the-elite-S4-E15-720p.mp4?code=eeaf3577a556ceb642083df4&dl=1",
-                "server": "Player",
-                "timestamp": 1790219652
-              }
-            },
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e15-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e15-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789478970
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e15-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e15-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789478954
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e15-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/watch/classroom-of-the-elite-s04e15-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1789478959
-              }
-            }
+            "server2": {}
           },
           "audio": {},
           "subtitles": {}
@@ -143518,6 +142827,35 @@
           },
           "audio": {},
           "subtitles": {}
+        },
+        {
+          "episode": 5,
+          "episode_key": "E5",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26277/psyren-S1-E5-1080p.mkv?code=6ebd50ff01845c8a928eff9d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26277/psyren-S1-E5-1080p.mkv?code=6ebd50ff01845c8a928eff9d&dl=1",
+                "server": "Player",
+                "timestamp": 1796137260
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26275/psyren-S1-E5-480p.mkv?code=bcccc13a2b950e0137a88bd9",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26275/psyren-S1-E5-480p.mkv?code=bcccc13a2b950e0137a88bd9&dl=1",
+                "server": "Player",
+                "timestamp": 1796137260
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26276/psyren-S1-E5-720p.mkv?code=318f9572df7d02f6a5cd5fe3",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26276/psyren-S1-E5-720p.mkv?code=318f9572df7d02f6a5cd5fe3&dl=1",
+                "server": "Player",
+                "timestamp": 1796137260
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
         }
       ]
     },
@@ -173195,6 +172533,383 @@
           },
           "audio": {},
           "subtitles": {}
+        },
+        {
+          "episode": 12,
+          "episode_key": "E12",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26292/the-drops-of-god-S1-E12-1080p.mp4?code=a846ab6ab732750f20474262",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26292/the-drops-of-god-S1-E12-1080p.mp4?code=a846ab6ab732750f20474262&dl=1",
+                "server": "Player",
+                "timestamp": 1796179937
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26290/the-drops-of-god-S1-E12-480p.mp4?code=a8ad302715abea4bc2a523e7",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26290/the-drops-of-god-S1-E12-480p.mp4?code=a8ad302715abea4bc2a523e7&dl=1",
+                "server": "Player",
+                "timestamp": 1796179937
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26291/the-drops-of-god-S1-E12-720p.mp4?code=1c7a2c0eb1558314f769926c",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26291/the-drops-of-god-S1-E12-720p.mp4?code=1c7a2c0eb1558314f769926c&dl=1",
+                "server": "Player",
+                "timestamp": 1796179937
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 13,
+          "episode_key": "E13",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26295/the-drops-of-god-S1-E13-1080p.mp4?code=e0964459f223c250abc0b821",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26295/the-drops-of-god-S1-E13-1080p.mp4?code=e0964459f223c250abc0b821&dl=1",
+                "server": "Player",
+                "timestamp": 1796179951
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26293/the-drops-of-god-S1-E13-480p.mp4?code=82affd943d3f59634be77e93",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26293/the-drops-of-god-S1-E13-480p.mp4?code=82affd943d3f59634be77e93&dl=1",
+                "server": "Player",
+                "timestamp": 1796179951
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26294/the-drops-of-god-S1-E13-720p.mp4?code=0eddea36adb7d049e115b654",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26294/the-drops-of-god-S1-E13-720p.mp4?code=0eddea36adb7d049e115b654&dl=1",
+                "server": "Player",
+                "timestamp": 1796179951
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 14,
+          "episode_key": "E14",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26298/the-drops-of-god-S1-E14-1080p.mp4?code=10f2f483dbf2183b28c18e0d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26298/the-drops-of-god-S1-E14-1080p.mp4?code=10f2f483dbf2183b28c18e0d&dl=1",
+                "server": "Player",
+                "timestamp": 1796179986
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26296/the-drops-of-god-S1-E14-480p.mp4?code=9aec9bd5c2206d5748fa1256",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26296/the-drops-of-god-S1-E14-480p.mp4?code=9aec9bd5c2206d5748fa1256&dl=1",
+                "server": "Player",
+                "timestamp": 1796179986
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26297/the-drops-of-god-S1-E14-720p.mp4?code=0dac34c2197e2ecc6ad0df47",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26297/the-drops-of-god-S1-E14-720p.mp4?code=0dac34c2197e2ecc6ad0df47&dl=1",
+                "server": "Player",
+                "timestamp": 1796179986
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 15,
+          "episode_key": "E15",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26301/the-drops-of-god-S1-E15-1080p.mp4?code=fb2013617c03c85673813986",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26301/the-drops-of-god-S1-E15-1080p.mp4?code=fb2013617c03c85673813986&dl=1",
+                "server": "Player",
+                "timestamp": 1796180022
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26299/the-drops-of-god-S1-E15-480p.mp4?code=ae3f8549a5ca3169e72a32a9",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26299/the-drops-of-god-S1-E15-480p.mp4?code=ae3f8549a5ca3169e72a32a9&dl=1",
+                "server": "Player",
+                "timestamp": 1796180021
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26300/the-drops-of-god-S1-E15-720p.mp4?code=de1f908cb0ec79d997c5be35",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26300/the-drops-of-god-S1-E15-720p.mp4?code=de1f908cb0ec79d997c5be35&dl=1",
+                "server": "Player",
+                "timestamp": 1796180021
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 16,
+          "episode_key": "E16",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26304/the-drops-of-god-S1-E16-1080p.mp4?code=7cd3d489eff1b169158dc5fd",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26304/the-drops-of-god-S1-E16-1080p.mp4?code=7cd3d489eff1b169158dc5fd&dl=1",
+                "server": "Player",
+                "timestamp": 1796180057
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26302/the-drops-of-god-S1-E16-480p.mp4?code=83e0495d261b2985b29ff839",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26302/the-drops-of-god-S1-E16-480p.mp4?code=83e0495d261b2985b29ff839&dl=1",
+                "server": "Player",
+                "timestamp": 1796180056
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26303/the-drops-of-god-S1-E16-720p.mp4?code=c61481433380c9965110c877",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26303/the-drops-of-god-S1-E16-720p.mp4?code=c61481433380c9965110c877&dl=1",
+                "server": "Player",
+                "timestamp": 1796180057
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 17,
+          "episode_key": "E17",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26307/the-drops-of-god-S1-E17-1080p.mp4?code=93904b821709f9c211b5d37d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26307/the-drops-of-god-S1-E17-1080p.mp4?code=93904b821709f9c211b5d37d&dl=1",
+                "server": "Player",
+                "timestamp": 1796180114
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26305/the-drops-of-god-S1-E17-480p.mp4?code=d9a1929827bd5b9e6ff85b01",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26305/the-drops-of-god-S1-E17-480p.mp4?code=d9a1929827bd5b9e6ff85b01&dl=1",
+                "server": "Player",
+                "timestamp": 1796180113
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26306/the-drops-of-god-S1-E17-720p.mp4?code=635ddd5263304709ad29a263",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26306/the-drops-of-god-S1-E17-720p.mp4?code=635ddd5263304709ad29a263&dl=1",
+                "server": "Player",
+                "timestamp": 1796180113
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 18,
+          "episode_key": "E18",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26310/the-drops-of-god-S1-E18-1080p.mp4?code=126d32b3618da9fe61e53057",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26310/the-drops-of-god-S1-E18-1080p.mp4?code=126d32b3618da9fe61e53057&dl=1",
+                "server": "Player",
+                "timestamp": 1796180129
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26308/the-drops-of-god-S1-E18-480p.mp4?code=5a36ef9be1e02da91cd7d53d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26308/the-drops-of-god-S1-E18-480p.mp4?code=5a36ef9be1e02da91cd7d53d&dl=1",
+                "server": "Player",
+                "timestamp": 1796180129
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26309/the-drops-of-god-S1-E18-720p.mp4?code=891ba503e2c603e599edb001",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26309/the-drops-of-god-S1-E18-720p.mp4?code=891ba503e2c603e599edb001&dl=1",
+                "server": "Player",
+                "timestamp": 1796180129
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 19,
+          "episode_key": "E19",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26313/the-drops-of-god-S1-E19-1080p.mp4?code=cfa031ef35fcb4a7958fec81",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26313/the-drops-of-god-S1-E19-1080p.mp4?code=cfa031ef35fcb4a7958fec81&dl=1",
+                "server": "Player",
+                "timestamp": 1796180144
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26311/the-drops-of-god-S1-E19-480p.mp4?code=5f19fec48320b2792b83fd43",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26311/the-drops-of-god-S1-E19-480p.mp4?code=5f19fec48320b2792b83fd43&dl=1",
+                "server": "Player",
+                "timestamp": 1796180143
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26312/the-drops-of-god-S1-E19-720p.mp4?code=a4aabb738bd6d420a64aed87",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26312/the-drops-of-god-S1-E19-720p.mp4?code=a4aabb738bd6d420a64aed87&dl=1",
+                "server": "Player",
+                "timestamp": 1796180144
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 20,
+          "episode_key": "E20",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26316/the-drops-of-god-S1-E20-1080p.mp4?code=4127c177e90569e4dbd20911",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26316/the-drops-of-god-S1-E20-1080p.mp4?code=4127c177e90569e4dbd20911&dl=1",
+                "server": "Player",
+                "timestamp": 1796180159
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26314/the-drops-of-god-S1-E20-480p.mp4?code=652d39107cc54290e06a736c",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26314/the-drops-of-god-S1-E20-480p.mp4?code=652d39107cc54290e06a736c&dl=1",
+                "server": "Player",
+                "timestamp": 1796180159
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26315/the-drops-of-god-S1-E20-720p.mp4?code=621d37983fea0fd09c6a08b0",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26315/the-drops-of-god-S1-E20-720p.mp4?code=621d37983fea0fd09c6a08b0&dl=1",
+                "server": "Player",
+                "timestamp": 1796180159
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 21,
+          "episode_key": "E21",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26319/the-drops-of-god-S1-E21-1080p.mp4?code=19dc42a89177065d6ff1235b",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26319/the-drops-of-god-S1-E21-1080p.mp4?code=19dc42a89177065d6ff1235b&dl=1",
+                "server": "Player",
+                "timestamp": 1796180175
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26317/the-drops-of-god-S1-E21-480p.mp4?code=c38603acecc876569e27357a",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26317/the-drops-of-god-S1-E21-480p.mp4?code=c38603acecc876569e27357a&dl=1",
+                "server": "Player",
+                "timestamp": 1796180175
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26318/the-drops-of-god-S1-E21-720p.mp4?code=c9696fac64fea3d6cc65aeb8",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26318/the-drops-of-god-S1-E21-720p.mp4?code=c9696fac64fea3d6cc65aeb8&dl=1",
+                "server": "Player",
+                "timestamp": 1796180175
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 22,
+          "episode_key": "E22",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26322/the-drops-of-god-S1-E22-1080p.mp4?code=38388300e30e70e3040eada9",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26322/the-drops-of-god-S1-E22-1080p.mp4?code=38388300e30e70e3040eada9&dl=1",
+                "server": "Player",
+                "timestamp": 1796180189
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26320/the-drops-of-god-S1-E22-480p.mp4?code=81ad262a2f18c4c6ffd8ca4d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26320/the-drops-of-god-S1-E22-480p.mp4?code=81ad262a2f18c4c6ffd8ca4d&dl=1",
+                "server": "Player",
+                "timestamp": 1796180189
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26321/the-drops-of-god-S1-E22-720p.mp4?code=80d5d76d61b49798de06f726",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26321/the-drops-of-god-S1-E22-720p.mp4?code=80d5d76d61b49798de06f726&dl=1",
+                "server": "Player",
+                "timestamp": 1796180189
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 23,
+          "episode_key": "E23",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26325/the-drops-of-god-S1-E23-1080p.mp4?code=267c9259095320e8ebf5df74",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26325/the-drops-of-god-S1-E23-1080p.mp4?code=267c9259095320e8ebf5df74&dl=1",
+                "server": "Player",
+                "timestamp": 1796180205
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26323/the-drops-of-god-S1-E23-480p.mp4?code=d6f27afe068ab3ea2d14fb4a",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26323/the-drops-of-god-S1-E23-480p.mp4?code=d6f27afe068ab3ea2d14fb4a&dl=1",
+                "server": "Player",
+                "timestamp": 1796180205
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26324/the-drops-of-god-S1-E23-720p.mp4?code=e64d2542617b164f893e95d7",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26324/the-drops-of-god-S1-E23-720p.mp4?code=e64d2542617b164f893e95d7&dl=1",
+                "server": "Player",
+                "timestamp": 1796180205
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 24,
+          "episode_key": "E24",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26328/the-drops-of-god-S1-E24-1080p.mp4?code=ec66c083a61de014444ed292",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26328/the-drops-of-god-S1-E24-1080p.mp4?code=ec66c083a61de014444ed292&dl=1",
+                "server": "Player",
+                "timestamp": 1796180221
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26326/the-drops-of-god-S1-E24-480p.mp4?code=b75ae3742c953f4e72f7ec86",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26326/the-drops-of-god-S1-E24-480p.mp4?code=b75ae3742c953f4e72f7ec86&dl=1",
+                "server": "Player",
+                "timestamp": 1796180220
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26327/the-drops-of-god-S1-E24-720p.mp4?code=ac9f1b0f6a93741f00d6f8a2",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26327/the-drops-of-god-S1-E24-720p.mp4?code=ac9f1b0f6a93741f00d6f8a2&dl=1",
+                "server": "Player",
+                "timestamp": 1796180220
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
         }
       ]
     },
@@ -181373,6 +181088,35 @@
               "url": "https://raw.githubusercontent.com/animeverse-web/Encoder/main/subs/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life/S1E8_te.vtt"
             }
           }
+        },
+        {
+          "episode": 9,
+          "episode_key": "E9",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26289/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-S1-E9-1080p.mp4?code=6d342fb1419fda9a89958cfd",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26289/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-S1-E9-1080p.mp4?code=6d342fb1419fda9a89958cfd&dl=1",
+                "server": "Player",
+                "timestamp": 1796147040
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26287/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-S1-E9-480p.mp4?code=c9c804c079886792ebf99854",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26287/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-S1-E9-480p.mp4?code=c9c804c079886792ebf99854&dl=1",
+                "server": "Player",
+                "timestamp": 1796147040
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26288/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-S1-E9-720p.mp4?code=201f88550c396d0a0fdd8fc4",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26288/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-S1-E9-720p.mp4?code=201f88550c396d0a0fdd8fc4&dl=1",
+                "server": "Player",
+                "timestamp": 1796147040
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
         }
       ]
     },
@@ -204130,6 +203874,15 @@
   ],
   "sync_history": [
     {
+      "id": 1796213524074,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 319,
+      "movies": 245,
+      "episodeGroups": 376,
+      "timestamp": "2026-12-02T12:12:04.074Z"
+    },
+    {
       "id": 1796132869826,
       "source": "AnimeVerse",
       "status": "success",
@@ -204364,5 +204117,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-12-01T13:47:49.826Z"
+  "updated_at": "2026-12-02T12:12:04.074Z"
 }
