@@ -42178,6 +42178,35 @@
           },
           "audio": {},
           "subtitles": {}
+        },
+        {
+          "episode": 2,
+          "episode_key": "E2",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26334/classroom-of-the-elite-S4-E2-1080p.mp4?code=25aeb9fdf9b0b94c6326c68e",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26334/classroom-of-the-elite-S4-E2-1080p.mp4?code=25aeb9fdf9b0b94c6326c68e&dl=1",
+                "server": "Player",
+                "timestamp": 1796230709
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26332/classroom-of-the-elite-S4-E2-480p.mp4?code=9b6c64d7062be263710ea4c2",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26332/classroom-of-the-elite-S4-E2-480p.mp4?code=9b6c64d7062be263710ea4c2&dl=1",
+                "server": "Player",
+                "timestamp": 1796230708
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26333/classroom-of-the-elite-S4-E2-720p.mp4?code=70609a9eebed7e40e530ea77",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26333/classroom-of-the-elite-S4-E2-720p.mp4?code=70609a9eebed7e40e530ea77&dl=1",
+                "server": "Player",
+                "timestamp": 1796230709
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
         }
       ]
     },
@@ -118990,6 +119019,769 @@
       "anime_id": "-P13e5aK5UHPI8Uuo5e8",
       "anime_title": "Naruto",
       "anime_slug": "naruto",
+      "season": 4,
+      "season_key": "S4",
+      "episodes": [
+        {
+          "episode": 1,
+          "episode_key": "E1",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26387/naruto-S4-E1-1080p.mkv?code=937f27b4b09249d42af9af4d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26387/naruto-S4-E1-1080p.mkv?code=937f27b4b09249d42af9af4d&dl=1",
+                "server": "Player",
+                "timestamp": 1796282022
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26335/naruto-S4-E1-480p.mkv?code=9216368e268b61375c3e3397",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26335/naruto-S4-E1-480p.mkv?code=9216368e268b61375c3e3397&dl=1",
+                "server": "Player",
+                "timestamp": 1796282021
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26361/naruto-S4-E1-720p.mkv?code=da2f7be16c405ab97daa3d53",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26361/naruto-S4-E1-720p.mkv?code=da2f7be16c405ab97daa3d53&dl=1",
+                "server": "Player",
+                "timestamp": 1796282022
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 2,
+          "episode_key": "E2",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26388/naruto-S4-E2-1080p.mkv?code=e24e908a77f653c22f610693",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26388/naruto-S4-E2-1080p.mkv?code=e24e908a77f653c22f610693&dl=1",
+                "server": "Player",
+                "timestamp": 1796282027
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26336/naruto-S4-E2-480p.mkv?code=4952da056461d98a869f708f",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26336/naruto-S4-E2-480p.mkv?code=4952da056461d98a869f708f&dl=1",
+                "server": "Player",
+                "timestamp": 1796282027
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26362/naruto-S4-E2-720p.mkv?code=28cd82764ef6929cb11926d8",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26362/naruto-S4-E2-720p.mkv?code=28cd82764ef6929cb11926d8&dl=1",
+                "server": "Player",
+                "timestamp": 1796282027
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 3,
+          "episode_key": "E3",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26389/naruto-S4-E3-1080p.mkv?code=aafa03ddcdb7f9edb9365e90",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26389/naruto-S4-E3-1080p.mkv?code=aafa03ddcdb7f9edb9365e90&dl=1",
+                "server": "Player",
+                "timestamp": 1796282034
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26337/naruto-S4-E3-480p.mkv?code=6b0dee3a14e52aa2565124aa",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26337/naruto-S4-E3-480p.mkv?code=6b0dee3a14e52aa2565124aa&dl=1",
+                "server": "Player",
+                "timestamp": 1796282034
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26363/naruto-S4-E3-720p.mkv?code=bf549185985ed82d069072e3",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26363/naruto-S4-E3-720p.mkv?code=bf549185985ed82d069072e3&dl=1",
+                "server": "Player",
+                "timestamp": 1796282034
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 4,
+          "episode_key": "E4",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26390/naruto-S4-E4-1080p.mkv?code=a126dbd55f7ba9ec32811d25",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26390/naruto-S4-E4-1080p.mkv?code=a126dbd55f7ba9ec32811d25&dl=1",
+                "server": "Player",
+                "timestamp": 1796282041
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26338/naruto-S4-E4-480p.mkv?code=33feb31f78cf9ffbe8cba5dd",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26338/naruto-S4-E4-480p.mkv?code=33feb31f78cf9ffbe8cba5dd&dl=1",
+                "server": "Player",
+                "timestamp": 1796282041
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26364/naruto-S4-E4-720p.mkv?code=2d3ec13bf262781d5f660e05",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26364/naruto-S4-E4-720p.mkv?code=2d3ec13bf262781d5f660e05&dl=1",
+                "server": "Player",
+                "timestamp": 1796282041
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 5,
+          "episode_key": "E5",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26391/naruto-S4-E5-1080p.mkv?code=22182ccaffc3e86edcfa6903",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26391/naruto-S4-E5-1080p.mkv?code=22182ccaffc3e86edcfa6903&dl=1",
+                "server": "Player",
+                "timestamp": 1796282047
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26339/naruto-S4-E5-480p.mkv?code=2d7ceb08b9b08777a76227b6",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26339/naruto-S4-E5-480p.mkv?code=2d7ceb08b9b08777a76227b6&dl=1",
+                "server": "Player",
+                "timestamp": 1796282047
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26365/naruto-S4-E5-720p.mkv?code=d6de2f073cbf7939384527d7",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26365/naruto-S4-E5-720p.mkv?code=d6de2f073cbf7939384527d7&dl=1",
+                "server": "Player",
+                "timestamp": 1796282047
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 6,
+          "episode_key": "E6",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26392/naruto-S4-E6-1080p.mkv?code=e8d980dcb83f20a3ad43d87d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26392/naruto-S4-E6-1080p.mkv?code=e8d980dcb83f20a3ad43d87d&dl=1",
+                "server": "Player",
+                "timestamp": 1796282054
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26340/naruto-S4-E6-480p.mkv?code=0bb5a844a7c0eabe7a0aef14",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26340/naruto-S4-E6-480p.mkv?code=0bb5a844a7c0eabe7a0aef14&dl=1",
+                "server": "Player",
+                "timestamp": 1796282054
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26366/naruto-S4-E6-720p.mkv?code=324ba807d12c3356f63ce1f7",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26366/naruto-S4-E6-720p.mkv?code=324ba807d12c3356f63ce1f7&dl=1",
+                "server": "Player",
+                "timestamp": 1796282054
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 7,
+          "episode_key": "E7",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26393/naruto-S4-E7-1080p.mkv?code=698f189c4175af936aa03064",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26393/naruto-S4-E7-1080p.mkv?code=698f189c4175af936aa03064&dl=1",
+                "server": "Player",
+                "timestamp": 1796282061
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26341/naruto-S4-E7-480p.mkv?code=06786163b10d6518fe5d75cb",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26341/naruto-S4-E7-480p.mkv?code=06786163b10d6518fe5d75cb&dl=1",
+                "server": "Player",
+                "timestamp": 1796282060
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26367/naruto-S4-E7-720p.mkv?code=cb49ff32b3a275ae2d5e76de",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26367/naruto-S4-E7-720p.mkv?code=cb49ff32b3a275ae2d5e76de&dl=1",
+                "server": "Player",
+                "timestamp": 1796282061
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 8,
+          "episode_key": "E8",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26394/naruto-S4-E8-1080p.mkv?code=523fb5c15c8892483d87f354",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26394/naruto-S4-E8-1080p.mkv?code=523fb5c15c8892483d87f354&dl=1",
+                "server": "Player",
+                "timestamp": 1796282067
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26342/naruto-S4-E8-480p.mkv?code=45c382088ddec2a896b48973",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26342/naruto-S4-E8-480p.mkv?code=45c382088ddec2a896b48973&dl=1",
+                "server": "Player",
+                "timestamp": 1796282067
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26368/naruto-S4-E8-720p.mkv?code=da8f17094e3e952a0a80feb8",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26368/naruto-S4-E8-720p.mkv?code=da8f17094e3e952a0a80feb8&dl=1",
+                "server": "Player",
+                "timestamp": 1796282067
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 9,
+          "episode_key": "E9",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26395/naruto-S4-E9-1080p.mkv?code=20c21f886cb3b3aa14eb3bb3",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26395/naruto-S4-E9-1080p.mkv?code=20c21f886cb3b3aa14eb3bb3&dl=1",
+                "server": "Player",
+                "timestamp": 1796282094
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26343/naruto-S4-E9-480p.mkv?code=b067b1cf36824be441e42054",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26343/naruto-S4-E9-480p.mkv?code=b067b1cf36824be441e42054&dl=1",
+                "server": "Player",
+                "timestamp": 1796282094
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26369/naruto-S4-E9-720p.mkv?code=d38d4ba102d9dc323af876b9",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26369/naruto-S4-E9-720p.mkv?code=d38d4ba102d9dc323af876b9&dl=1",
+                "server": "Player",
+                "timestamp": 1796282094
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 10,
+          "episode_key": "E10",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26396/naruto-S4-E10-1080p.mkv?code=178b23091d1ebf9bd612a29c",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26396/naruto-S4-E10-1080p.mkv?code=178b23091d1ebf9bd612a29c&dl=1",
+                "server": "Player",
+                "timestamp": 1796282122
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26344/naruto-S4-E10-480p.mkv?code=111e2be6eaf73a809864f2fa",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26344/naruto-S4-E10-480p.mkv?code=111e2be6eaf73a809864f2fa&dl=1",
+                "server": "Player",
+                "timestamp": 1796282121
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26370/naruto-S4-E10-720p.mkv?code=29002591e6aae65dfae8b9b3",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26370/naruto-S4-E10-720p.mkv?code=29002591e6aae65dfae8b9b3&dl=1",
+                "server": "Player",
+                "timestamp": 1796282121
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 11,
+          "episode_key": "E11",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26397/naruto-S4-E11-1080p.mkv?code=344a6ebb08bb02030060ed51",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26397/naruto-S4-E11-1080p.mkv?code=344a6ebb08bb02030060ed51&dl=1",
+                "server": "Player",
+                "timestamp": 1796282128
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26345/naruto-S4-E11-480p.mkv?code=9e692017e32df2a03bfb98a2",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26345/naruto-S4-E11-480p.mkv?code=9e692017e32df2a03bfb98a2&dl=1",
+                "server": "Player",
+                "timestamp": 1796282128
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26371/naruto-S4-E11-720p.mkv?code=1dcf5f2d93b90c9f2d06fbe9",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26371/naruto-S4-E11-720p.mkv?code=1dcf5f2d93b90c9f2d06fbe9&dl=1",
+                "server": "Player",
+                "timestamp": 1796282128
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 12,
+          "episode_key": "E12",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26398/naruto-S4-E12-1080p.mkv?code=00ed96e8cc28dd32e144e4d5",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26398/naruto-S4-E12-1080p.mkv?code=00ed96e8cc28dd32e144e4d5&dl=1",
+                "server": "Player",
+                "timestamp": 1796282133
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26346/naruto-S4-E12-480p.mkv?code=359a5f7c59093afd21a9c163",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26346/naruto-S4-E12-480p.mkv?code=359a5f7c59093afd21a9c163&dl=1",
+                "server": "Player",
+                "timestamp": 1796282133
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26372/naruto-S4-E12-720p.mkv?code=c1f36900164b9d857e29d843",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26372/naruto-S4-E12-720p.mkv?code=c1f36900164b9d857e29d843&dl=1",
+                "server": "Player",
+                "timestamp": 1796282133
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 13,
+          "episode_key": "E13",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26399/naruto-S4-E13-1080p.mkv?code=ab962114afcc4800225ebd76",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26399/naruto-S4-E13-1080p.mkv?code=ab962114afcc4800225ebd76&dl=1",
+                "server": "Player",
+                "timestamp": 1796282140
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26347/naruto-S4-E13-480p.mkv?code=b4d9a3548206e7e2619c78cd",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26347/naruto-S4-E13-480p.mkv?code=b4d9a3548206e7e2619c78cd&dl=1",
+                "server": "Player",
+                "timestamp": 1796282140
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26373/naruto-S4-E13-720p.mkv?code=cb0387959a182f166edb739d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26373/naruto-S4-E13-720p.mkv?code=cb0387959a182f166edb739d&dl=1",
+                "server": "Player",
+                "timestamp": 1796282140
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 14,
+          "episode_key": "E14",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26400/naruto-S4-E14-1080p.mkv?code=55e2193bbfab9f16bc0870c0",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26400/naruto-S4-E14-1080p.mkv?code=55e2193bbfab9f16bc0870c0&dl=1",
+                "server": "Player",
+                "timestamp": 1796282146
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26348/naruto-S4-E14-480p.mkv?code=eb152f64ab37ba8af096dbf2",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26348/naruto-S4-E14-480p.mkv?code=eb152f64ab37ba8af096dbf2&dl=1",
+                "server": "Player",
+                "timestamp": 1796282146
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26374/naruto-S4-E14-720p.mkv?code=7e90bcccf08f6ba9e645f26e",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26374/naruto-S4-E14-720p.mkv?code=7e90bcccf08f6ba9e645f26e&dl=1",
+                "server": "Player",
+                "timestamp": 1796282146
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 15,
+          "episode_key": "E15",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26401/naruto-S4-E15-1080p.mkv?code=84e437817dd6d39e7d5b66b4",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26401/naruto-S4-E15-1080p.mkv?code=84e437817dd6d39e7d5b66b4&dl=1",
+                "server": "Player",
+                "timestamp": 1796282153
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26349/naruto-S4-E15-480p.mkv?code=0bf50fbaf550dc688d4c1113",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26349/naruto-S4-E15-480p.mkv?code=0bf50fbaf550dc688d4c1113&dl=1",
+                "server": "Player",
+                "timestamp": 1796282153
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26375/naruto-S4-E15-720p.mkv?code=eca100f58acb1a1a20e737c2",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26375/naruto-S4-E15-720p.mkv?code=eca100f58acb1a1a20e737c2&dl=1",
+                "server": "Player",
+                "timestamp": 1796282153
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 16,
+          "episode_key": "E16",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26402/naruto-S4-E16-1080p.mkv?code=274f542704f667fb8e436c73",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26402/naruto-S4-E16-1080p.mkv?code=274f542704f667fb8e436c73&dl=1",
+                "server": "Player",
+                "timestamp": 1796282158
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26350/naruto-S4-E16-480p.mkv?code=c5aad934ab28c7dcb32c34bc",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26350/naruto-S4-E16-480p.mkv?code=c5aad934ab28c7dcb32c34bc&dl=1",
+                "server": "Player",
+                "timestamp": 1796282158
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26376/naruto-S4-E16-720p.mkv?code=a7d0549198a5e2fcc28b0fac",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26376/naruto-S4-E16-720p.mkv?code=a7d0549198a5e2fcc28b0fac&dl=1",
+                "server": "Player",
+                "timestamp": 1796282158
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 17,
+          "episode_key": "E17",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26403/naruto-S4-E17-1080p.mkv?code=8ef2542572058baadf717efa",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26403/naruto-S4-E17-1080p.mkv?code=8ef2542572058baadf717efa&dl=1",
+                "server": "Player",
+                "timestamp": 1796282166
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26351/naruto-S4-E17-480p.mkv?code=0fbbdd4072e0c54402480548",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26351/naruto-S4-E17-480p.mkv?code=0fbbdd4072e0c54402480548&dl=1",
+                "server": "Player",
+                "timestamp": 1796282164
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26377/naruto-S4-E17-720p.mkv?code=49213365c7703dfcba6c5c93",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26377/naruto-S4-E17-720p.mkv?code=49213365c7703dfcba6c5c93&dl=1",
+                "server": "Player",
+                "timestamp": 1796282166
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 18,
+          "episode_key": "E18",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26404/naruto-S4-E18-1080p.mkv?code=ebc50aa594b20ab4a0fc34e4",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26404/naruto-S4-E18-1080p.mkv?code=ebc50aa594b20ab4a0fc34e4&dl=1",
+                "server": "Player",
+                "timestamp": 1796282172
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26352/naruto-S4-E18-480p.mkv?code=f499ca9723a98c9663101b44",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26352/naruto-S4-E18-480p.mkv?code=f499ca9723a98c9663101b44&dl=1",
+                "server": "Player",
+                "timestamp": 1796282172
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26378/naruto-S4-E18-720p.mkv?code=41a3b22488a9d85373320c80",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26378/naruto-S4-E18-720p.mkv?code=41a3b22488a9d85373320c80&dl=1",
+                "server": "Player",
+                "timestamp": 1796282172
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 19,
+          "episode_key": "E19",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26405/naruto-S4-E19-1080p.mkv?code=67f254e9db69666cb212ed07",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26405/naruto-S4-E19-1080p.mkv?code=67f254e9db69666cb212ed07&dl=1",
+                "server": "Player",
+                "timestamp": 1796282179
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26353/naruto-S4-E19-480p.mkv?code=34d5362b37c9ef49d709a25f",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26353/naruto-S4-E19-480p.mkv?code=34d5362b37c9ef49d709a25f&dl=1",
+                "server": "Player",
+                "timestamp": 1796282179
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26379/naruto-S4-E19-720p.mkv?code=beef42f78ca911e9e8913798",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26379/naruto-S4-E19-720p.mkv?code=beef42f78ca911e9e8913798&dl=1",
+                "server": "Player",
+                "timestamp": 1796282179
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 20,
+          "episode_key": "E20",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26406/naruto-S4-E20-1080p.mkv?code=543aba24bf5521e239e97de6",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26406/naruto-S4-E20-1080p.mkv?code=543aba24bf5521e239e97de6&dl=1",
+                "server": "Player",
+                "timestamp": 1796282185
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26354/naruto-S4-E20-480p.mkv?code=38134c7c5b53b6eb717df716",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26354/naruto-S4-E20-480p.mkv?code=38134c7c5b53b6eb717df716&dl=1",
+                "server": "Player",
+                "timestamp": 1796282185
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26380/naruto-S4-E20-720p.mkv?code=4cff19e1c2f34bd02c80ac1d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26380/naruto-S4-E20-720p.mkv?code=4cff19e1c2f34bd02c80ac1d&dl=1",
+                "server": "Player",
+                "timestamp": 1796282185
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 21,
+          "episode_key": "E21",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26407/naruto-S4-E21-1080p.mkv?code=20ddde690989e7aa0f09b960",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26407/naruto-S4-E21-1080p.mkv?code=20ddde690989e7aa0f09b960&dl=1",
+                "server": "Player",
+                "timestamp": 1796282190
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26355/naruto-S4-E21-480p.mkv?code=4add89cdbf963367240c05ab",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26355/naruto-S4-E21-480p.mkv?code=4add89cdbf963367240c05ab&dl=1",
+                "server": "Player",
+                "timestamp": 1796282190
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26381/naruto-S4-E21-720p.mkv?code=70d761a53119461936ba98dc",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26381/naruto-S4-E21-720p.mkv?code=70d761a53119461936ba98dc&dl=1",
+                "server": "Player",
+                "timestamp": 1796282190
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 22,
+          "episode_key": "E22",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26408/naruto-S4-E22-1080p.mkv?code=27c4b509031951c6d50cc5de",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26408/naruto-S4-E22-1080p.mkv?code=27c4b509031951c6d50cc5de&dl=1",
+                "server": "Player",
+                "timestamp": 1796282197
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26356/naruto-S4-E22-480p.mkv?code=00e038b2307093c651cfe5ac",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26356/naruto-S4-E22-480p.mkv?code=00e038b2307093c651cfe5ac&dl=1",
+                "server": "Player",
+                "timestamp": 1796282197
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26382/naruto-S4-E22-720p.mkv?code=1a0ff9bd40b31d5d3b161aa8",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26382/naruto-S4-E22-720p.mkv?code=1a0ff9bd40b31d5d3b161aa8&dl=1",
+                "server": "Player",
+                "timestamp": 1796282197
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 23,
+          "episode_key": "E23",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26409/naruto-S4-E23-1080p.mkv?code=e2fa07635168a43e5249aac5",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26409/naruto-S4-E23-1080p.mkv?code=e2fa07635168a43e5249aac5&dl=1",
+                "server": "Player",
+                "timestamp": 1796282203
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26357/naruto-S4-E23-480p.mkv?code=04240fcf5673e1c43e276393",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26357/naruto-S4-E23-480p.mkv?code=04240fcf5673e1c43e276393&dl=1",
+                "server": "Player",
+                "timestamp": 1796282203
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26383/naruto-S4-E23-720p.mkv?code=12047d682fd2386454e36b18",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26383/naruto-S4-E23-720p.mkv?code=12047d682fd2386454e36b18&dl=1",
+                "server": "Player",
+                "timestamp": 1796282203
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 24,
+          "episode_key": "E24",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26410/naruto-S4-E24-1080p.mkv?code=8a2ebb2ad1dd3e2fedfefedb",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26410/naruto-S4-E24-1080p.mkv?code=8a2ebb2ad1dd3e2fedfefedb&dl=1",
+                "server": "Player",
+                "timestamp": 1796282209
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26358/naruto-S4-E24-480p.mkv?code=e4d55ab9a28fa72347d45e9a",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26358/naruto-S4-E24-480p.mkv?code=e4d55ab9a28fa72347d45e9a&dl=1",
+                "server": "Player",
+                "timestamp": 1796282209
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26384/naruto-S4-E24-720p.mkv?code=af8785bc36fa562e64aba3b7",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26384/naruto-S4-E24-720p.mkv?code=af8785bc36fa562e64aba3b7&dl=1",
+                "server": "Player",
+                "timestamp": 1796282209
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 25,
+          "episode_key": "E25",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26411/naruto-S4-E25-1080p.mkv?code=fbeaf54a574d8a0ee6fd7eb3",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26411/naruto-S4-E25-1080p.mkv?code=fbeaf54a574d8a0ee6fd7eb3&dl=1",
+                "server": "Player",
+                "timestamp": 1796282217
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26359/naruto-S4-E25-480p.mkv?code=43d3db95079e78c768e8be81",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26359/naruto-S4-E25-480p.mkv?code=43d3db95079e78c768e8be81&dl=1",
+                "server": "Player",
+                "timestamp": 1796282217
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26385/naruto-S4-E25-720p.mkv?code=4c2c063c39377c4c5088b454",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26385/naruto-S4-E25-720p.mkv?code=4c2c063c39377c4c5088b454&dl=1",
+                "server": "Player",
+                "timestamp": 1796282217
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 26,
+          "episode_key": "E26",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26412/naruto-S4-E26-1080p.mkv?code=51b19fc731818c7b8572be59",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26412/naruto-S4-E26-1080p.mkv?code=51b19fc731818c7b8572be59&dl=1",
+                "server": "Player",
+                "timestamp": 1796282226
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26360/naruto-S4-E26-480p.mkv?code=1ea1a54a140eed54fc3438e9",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26360/naruto-S4-E26-480p.mkv?code=1ea1a54a140eed54fc3438e9&dl=1",
+                "server": "Player",
+                "timestamp": 1796282226
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26386/naruto-S4-E26-720p.mkv?code=10de4289fb4c22c526749fea",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26386/naruto-S4-E26-720p.mkv?code=10de4289fb4c22c526749fea&dl=1",
+                "server": "Player",
+                "timestamp": 1796282226
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        }
+      ]
+    },
+    {
+      "anime_id": "-P13e5aK5UHPI8Uuo5e8",
+      "anime_title": "Naruto",
+      "anime_slug": "naruto",
       "season": 1,
       "season_key": "S1",
       "episodes": [
@@ -171639,6 +172431,35 @@
               "url": "https://raw.githubusercontent.com/animeverse-web/Encoder/main/subs/the-detective-is-already-dead/S2E5_hi.vtt"
             }
           }
+        },
+        {
+          "episode": 6,
+          "episode_key": "E6",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26329/the-detective-is-already-dead-S2-E6-1080p.mkv?code=9b5ce14accf440729fab8953",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26329/the-detective-is-already-dead-S2-E6-1080p.mkv?code=9b5ce14accf440729fab8953&dl=1",
+                "server": "Player",
+                "timestamp": 1796222468
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26330/the-detective-is-already-dead-S2-E6-480p.mkv?code=166dd4c0b9918a1d974905ca",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26330/the-detective-is-already-dead-S2-E6-480p.mkv?code=166dd4c0b9918a1d974905ca&dl=1",
+                "server": "Player",
+                "timestamp": 1796222468
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26331/the-detective-is-already-dead-S2-E6-720p.mkv?code=f53bdb0e0324321019131106",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26331/the-detective-is-already-dead-S2-E6-720p.mkv?code=f53bdb0e0324321019131106&dl=1",
+                "server": "Player",
+                "timestamp": 1796222468
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
         }
       ]
     },
@@ -177853,6 +178674,35 @@
                 "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26060/the-frontier-lord-begins-with-zero-subjects-S1-E11-720p.mp4?code=a087b1242efa03d29f87bd84&dl=1",
                 "server": "Player",
                 "timestamp": 1795681112
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 12,
+          "episode_key": "E12",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26415/the-frontier-lord-begins-with-zero-subjects-S1-E12-1080p.mkv?code=5e1bbfdd5636f8b43a090739",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26415/the-frontier-lord-begins-with-zero-subjects-S1-E12-1080p.mkv?code=5e1bbfdd5636f8b43a090739&dl=1",
+                "server": "Player",
+                "timestamp": 1796293491
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26413/the-frontier-lord-begins-with-zero-subjects-S1-E12-480p.mkv?code=e1b289437b2ad3737fb1030f",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26413/the-frontier-lord-begins-with-zero-subjects-S1-E12-480p.mkv?code=e1b289437b2ad3737fb1030f&dl=1",
+                "server": "Player",
+                "timestamp": 1796293490
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26414/the-frontier-lord-begins-with-zero-subjects-S1-E12-720p.mkv?code=3e6acfb822e98d8b1d120c86",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26414/the-frontier-lord-begins-with-zero-subjects-S1-E12-720p.mkv?code=3e6acfb822e98d8b1d120c86&dl=1",
+                "server": "Player",
+                "timestamp": 1796293490
               }
             },
             "server2": {}
@@ -203874,6 +204724,15 @@
   ],
   "sync_history": [
     {
+      "id": 1796310767300,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 319,
+      "movies": 245,
+      "episodeGroups": 377,
+      "timestamp": "2026-12-03T15:12:47.300Z"
+    },
+    {
       "id": 1796213524074,
       "source": "AnimeVerse",
       "status": "success",
@@ -204117,5 +204976,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-12-02T12:12:04.074Z"
+  "updated_at": "2026-12-03T15:12:47.300Z"
 }
