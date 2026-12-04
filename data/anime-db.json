@@ -42207,6 +42207,35 @@
           },
           "audio": {},
           "subtitles": {}
+        },
+        {
+          "episode": 3,
+          "episode_key": "E3",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26424/classroom-of-the-elite-S4-E3-1080p.mp4?code=a94c0480948150aae3e689c0",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26424/classroom-of-the-elite-S4-E3-1080p.mp4?code=a94c0480948150aae3e689c0&dl=1",
+                "server": "Player",
+                "timestamp": 1796317999
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26422/classroom-of-the-elite-S4-E3-480p.mp4?code=5b318e6229f0b279435d9d2f",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26422/classroom-of-the-elite-S4-E3-480p.mp4?code=5b318e6229f0b279435d9d2f&dl=1",
+                "server": "Player",
+                "timestamp": 1796317998
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26423/classroom-of-the-elite-S4-E3-720p.mp4?code=68da72f621647c59b4b038d1",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26423/classroom-of-the-elite-S4-E3-720p.mp4?code=68da72f621647c59b4b038d1&dl=1",
+                "server": "Player",
+                "timestamp": 1796317999
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
         }
       ]
     },
@@ -60721,7 +60750,26 @@
           "episode": 4,
           "episode_key": "E4",
           "sources": {
-            "server1": {},
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26421/dragon-ball-super-beerus-remake-S1-E4-1080p.mkv?code=ad362a67d36139490777d1c7",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26421/dragon-ball-super-beerus-remake-S1-E4-1080p.mkv?code=ad362a67d36139490777d1c7&dl=1",
+                "server": "Player",
+                "timestamp": 1796311557
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26419/dragon-ball-super-beerus-remake-S1-E4-480p.mkv?code=e50cab5f0f14ce17404972e9",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26419/dragon-ball-super-beerus-remake-S1-E4-480p.mkv?code=e50cab5f0f14ce17404972e9&dl=1",
+                "server": "Player",
+                "timestamp": 1796311556
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26420/dragon-ball-super-beerus-remake-S1-E4-720p.mkv?code=0aa1279d4ec31cbb117237ee",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26420/dragon-ball-super-beerus-remake-S1-E4-720p.mkv?code=0aa1279d4ec31cbb117237ee&dl=1",
+                "server": "Player",
+                "timestamp": 1796311557
+              }
+            },
             "server2": {
               "1080p": {
                 "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e04-1080p.mp4",
@@ -147828,6 +147876,35 @@
           },
           "audio": {},
           "subtitles": {}
+        },
+        {
+          "episode": 10,
+          "episode_key": "E10",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26431/ramparts-of-ice-S2-E10-1080p.mkv?code=68c9ad0765be71afed69d4ae",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26431/ramparts-of-ice-S2-E10-1080p.mkv?code=68c9ad0765be71afed69d4ae&dl=1",
+                "server": "Player",
+                "timestamp": 1796318360
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26429/ramparts-of-ice-S2-E10-480p.mkv?code=13d527e0363a3d2bc12d2f71",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26429/ramparts-of-ice-S2-E10-480p.mkv?code=13d527e0363a3d2bc12d2f71&dl=1",
+                "server": "Player",
+                "timestamp": 1796318360
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26430/ramparts-of-ice-S2-E10-720p.mkv?code=080caaca37da4ea786f11ba4",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26430/ramparts-of-ice-S2-E10-720p.mkv?code=080caaca37da4ea786f11ba4&dl=1",
+                "server": "Player",
+                "timestamp": 1796318360
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
         }
       ]
     },
@@ -176010,6 +176087,35 @@
           },
           "audio": {},
           "subtitles": {}
+        },
+        {
+          "episode": 20,
+          "episode_key": "E20",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26417/the-exiled-heavy-knight-knows-how-to-game-the-system-S1-E20-1080p.mp4?code=5fcfe6a188a28d1ca8d532bd",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26417/the-exiled-heavy-knight-knows-how-to-game-the-system-S1-E20-1080p.mp4?code=5fcfe6a188a28d1ca8d532bd&dl=1",
+                "server": "Player",
+                "timestamp": 1796311097
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26416/the-exiled-heavy-knight-knows-how-to-game-the-system-S1-E20-480p.mp4?code=9888c90a8e4ebf037465b76d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26416/the-exiled-heavy-knight-knows-how-to-game-the-system-S1-E20-480p.mp4?code=9888c90a8e4ebf037465b76d&dl=1",
+                "server": "Player",
+                "timestamp": 1796311097
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26418/the-exiled-heavy-knight-knows-how-to-game-the-system-S1-E20-720p.mp4?code=eb70a5917b4a0b57d58c27f8",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26418/the-exiled-heavy-knight-knows-how-to-game-the-system-S1-E20-720p.mp4?code=eb70a5917b4a0b57d58c27f8&dl=1",
+                "server": "Player",
+                "timestamp": 1796311097
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
         }
       ]
     },
@@ -180707,6 +180813,35 @@
               "url": "https://raw.githubusercontent.com/animeverse-web/Encoder/main/subs/the-iceblade-sorcerer-shall-rule-the-world/S2E5_hi.vtt"
             }
           }
+        },
+        {
+          "episode": 6,
+          "episode_key": "E6",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26426/the-iceblade-sorcerer-shall-rule-the-world-S2-E6-1080p.mkv?code=4178b989ba620146190c67d1",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26426/the-iceblade-sorcerer-shall-rule-the-world-S2-E6-1080p.mkv?code=4178b989ba620146190c67d1&dl=1",
+                "server": "Player",
+                "timestamp": 1796318187
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26425/the-iceblade-sorcerer-shall-rule-the-world-S2-E6-480p.mkv?code=fdec47059cc3df2732d8c72a",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26425/the-iceblade-sorcerer-shall-rule-the-world-S2-E6-480p.mkv?code=fdec47059cc3df2732d8c72a&dl=1",
+                "server": "Player",
+                "timestamp": 1796318187
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26427/the-iceblade-sorcerer-shall-rule-the-world-S2-E6-720p.mkv?code=96fb6297f04f742112c55b72",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26427/the-iceblade-sorcerer-shall-rule-the-world-S2-E6-720p.mkv?code=96fb6297f04f742112c55b72&dl=1",
+                "server": "Player",
+                "timestamp": 1796318187
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
         }
       ]
     },
@@ -204724,6 +204859,15 @@
   ],
   "sync_history": [
     {
+      "id": 1796373959517,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 319,
+      "movies": 245,
+      "episodeGroups": 377,
+      "timestamp": "2026-12-04T08:45:59.517Z"
+    },
+    {
       "id": 1796310767300,
       "source": "AnimeVerse",
       "status": "success",
@@ -204976,5 +205120,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-12-03T15:12:47.300Z"
+  "updated_at": "2026-12-04T08:45:59.517Z"
 }
