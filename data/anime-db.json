@@ -51859,6 +51859,35 @@
           },
           "audio": {},
           "subtitles": {}
+        },
+        {
+          "episode": 6,
+          "episode_key": "E6",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26434/devils-crest-S1-E6-1080p.mp4?code=ad6cd462c984108c36e00d0a",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26434/devils-crest-S1-E6-1080p.mp4?code=ad6cd462c984108c36e00d0a&dl=1",
+                "server": "Player",
+                "timestamp": 1796388521
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26432/devils-crest-S1-E6-480p.mp4?code=89f28d4f9fc7687fecc0e995",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26432/devils-crest-S1-E6-480p.mp4?code=89f28d4f9fc7687fecc0e995&dl=1",
+                "server": "Player",
+                "timestamp": 1796388521
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26433/devils-crest-S1-E6-720p.mp4?code=853b73e55ef06066aadffb93",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26433/devils-crest-S1-E6-720p.mp4?code=853b73e55ef06066aadffb93&dl=1",
+                "server": "Player",
+                "timestamp": 1796388521
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
         }
       ]
     },
@@ -161935,6 +161964,35 @@
           },
           "audio": {},
           "subtitles": {}
+        },
+        {
+          "episode": 12,
+          "episode_key": "E12",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26437/steel-ball-run-jojos-bizarre-adventure-S6-E12-1080p.mkv?code=31b84a5ea2a6a47bc3e20997",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26437/steel-ball-run-jojos-bizarre-adventure-S6-E12-1080p.mkv?code=31b84a5ea2a6a47bc3e20997&dl=1",
+                "server": "Player",
+                "timestamp": 1796388695
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26435/steel-ball-run-jojos-bizarre-adventure-S6-E12-480p.mp4?code=b4007d90a2e30d21905d4133",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26435/steel-ball-run-jojos-bizarre-adventure-S6-E12-480p.mp4?code=b4007d90a2e30d21905d4133&dl=1",
+                "server": "Player",
+                "timestamp": 1796388695
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26436/steel-ball-run-jojos-bizarre-adventure-S6-E12-720p.mp4?code=0f8ffda682a5ec2503280eb2",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26436/steel-ball-run-jojos-bizarre-adventure-S6-E12-720p.mp4?code=0f8ffda682a5ec2503280eb2&dl=1",
+                "server": "Player",
+                "timestamp": 1796388695
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
         }
       ]
     },
@@ -168711,6 +168769,35 @@
                 "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26168/the-apothecary-daires-S3-E6-720p.mp4?code=8dc2bc0e96a2039e188beb48&dl=1",
                 "server": "Player",
                 "timestamp": 1795793010
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 7,
+          "episode_key": "E7",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26440/the-apothecary-daires-S3-E7-1080p.mkv?code=4e4cca4a0d4f9c3143c17b49",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26440/the-apothecary-daires-S3-E7-1080p.mkv?code=4e4cca4a0d4f9c3143c17b49&dl=1",
+                "server": "Player",
+                "timestamp": 1796395326
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26438/the-apothecary-daires-S3-E7-480p.mkv?code=a15fe50591baba530d1aae15",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26438/the-apothecary-daires-S3-E7-480p.mkv?code=a15fe50591baba530d1aae15&dl=1",
+                "server": "Player",
+                "timestamp": 1796395325
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26439/the-apothecary-daires-S3-E7-720p.mkv?code=63dc9d97f58ed08a9dbf0372",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26439/the-apothecary-daires-S3-E7-720p.mkv?code=63dc9d97f58ed08a9dbf0372&dl=1",
+                "server": "Player",
+                "timestamp": 1796395326
               }
             },
             "server2": {}
@@ -204859,6 +204946,15 @@
   ],
   "sync_history": [
     {
+      "id": 1796406007602,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 319,
+      "movies": 245,
+      "episodeGroups": 377,
+      "timestamp": "2026-12-04T17:40:07.602Z"
+    },
+    {
       "id": 1796373959517,
       "source": "AnimeVerse",
       "status": "success",
@@ -205120,5 +205216,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-12-04T08:45:59.517Z"
+  "updated_at": "2026-12-04T17:40:07.602Z"
 }
