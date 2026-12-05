@@ -42236,6 +42236,35 @@
           },
           "audio": {},
           "subtitles": {}
+        },
+        {
+          "episode": 4,
+          "episode_key": "E4",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26442/classroom-of-the-elite-S4-E4-1080p.mp4?code=621c2b6ea67eb58b15a20021",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26442/classroom-of-the-elite-S4-E4-1080p.mp4?code=621c2b6ea67eb58b15a20021&dl=1",
+                "server": "Player",
+                "timestamp": 1796406693
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26441/classroom-of-the-elite-S4-E4-480p.mp4?code=a4019770e5b3a99b798bd1ef",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26441/classroom-of-the-elite-S4-E4-480p.mp4?code=a4019770e5b3a99b798bd1ef&dl=1",
+                "server": "Player",
+                "timestamp": 1796406693
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26443/classroom-of-the-elite-S4-E4-720p.mp4?code=2a297cab0015d9b2eb2b0d18",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26443/classroom-of-the-elite-S4-E4-720p.mp4?code=2a297cab0015d9b2eb2b0d18&dl=1",
+                "server": "Player",
+                "timestamp": 1796406693
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
         }
       ]
     },
@@ -65773,6 +65802,35 @@
               "url": "https://raw.githubusercontent.com/animeverse-web/Encoder/main/subs/firefly-wedding/S1E5_und.vtt"
             }
           }
+        },
+        {
+          "episode": 6,
+          "episode_key": "E6",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26448/firefly-wedding-S1-E6-1080p.mp4?code=123fa33c24a2403f83781c88",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26448/firefly-wedding-S1-E6-1080p.mp4?code=123fa33c24a2403f83781c88&dl=1",
+                "server": "Player",
+                "timestamp": 1796406763
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26446/firefly-wedding-S1-E6-480p.mp4?code=25cfb7dde57b90f273d273d6",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26446/firefly-wedding-S1-E6-480p.mp4?code=25cfb7dde57b90f273d273d6&dl=1",
+                "server": "Player",
+                "timestamp": 1796406763
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26447/firefly-wedding-S1-E6-720p.mp4?code=6b4d5be34eb4e57ae31e383c",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26447/firefly-wedding-S1-E6-720p.mp4?code=6b4d5be34eb4e57ae31e383c&dl=1",
+                "server": "Player",
+                "timestamp": 1796406763
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
         }
       ]
     },
@@ -204946,6 +205004,15 @@
   ],
   "sync_history": [
     {
+      "id": 1796430715026,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 319,
+      "movies": 245,
+      "episodeGroups": 377,
+      "timestamp": "2026-12-05T00:31:55.026Z"
+    },
+    {
       "id": 1796406007602,
       "source": "AnimeVerse",
       "status": "success",
@@ -205216,5 +205283,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-12-04T17:40:07.602Z"
+  "updated_at": "2026-12-05T00:31:55.026Z"
 }
