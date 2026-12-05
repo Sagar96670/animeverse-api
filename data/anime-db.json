@@ -8279,6 +8279,35 @@
           },
           "audio": {},
           "subtitles": {}
+        },
+        {
+          "episode": 8,
+          "episode_key": "E8",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26454/a-wild-last-boss-appeared-S2-E8-1080p.mkv?code=8049caaa6614ecb621a6dfc3",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26454/a-wild-last-boss-appeared-S2-E8-1080p.mkv?code=8049caaa6614ecb621a6dfc3&dl=1",
+                "server": "Player",
+                "timestamp": 1796484832
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26452/a-wild-last-boss-appeared-S2-E8-480p.mkv?code=2c4689d4b0ce7c369a7f1f23",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26452/a-wild-last-boss-appeared-S2-E8-480p.mkv?code=2c4689d4b0ce7c369a7f1f23&dl=1",
+                "server": "Player",
+                "timestamp": 1796484832
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26453/a-wild-last-boss-appeared-S2-E8-720p.mkv?code=e1c1ff5ef13180551814f930",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26453/a-wild-last-boss-appeared-S2-E8-720p.mkv?code=e1c1ff5ef13180551814f930&dl=1",
+                "server": "Player",
+                "timestamp": 1796484832
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
         }
       ]
     },
@@ -42259,6 +42288,35 @@
                 "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26443/classroom-of-the-elite-S4-E4-720p.mp4?code=2a297cab0015d9b2eb2b0d18&dl=1",
                 "server": "Player",
                 "timestamp": 1796406693
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 5,
+          "episode_key": "E5",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26460/classroom-of-the-elite-S4-E5-1080p.mp4?code=d01849b0cf04df4a186417ba",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26460/classroom-of-the-elite-S4-E5-1080p.mp4?code=d01849b0cf04df4a186417ba&dl=1",
+                "server": "Player",
+                "timestamp": 1796487500
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26458/classroom-of-the-elite-S4-E5-480p.mp4?code=a5329c38269678b588d227bf",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26458/classroom-of-the-elite-S4-E5-480p.mp4?code=a5329c38269678b588d227bf&dl=1",
+                "server": "Player",
+                "timestamp": 1796487499
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26459/classroom-of-the-elite-S4-E5-720p.mp4?code=a81c9de5cf36ecc9a315c175",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26459/classroom-of-the-elite-S4-E5-720p.mp4?code=a81c9de5cf36ecc9a315c175&dl=1",
+                "server": "Player",
+                "timestamp": 1796487499
               }
             },
             "server2": {}
@@ -92648,22 +92706,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/24738/jojos-bizarre-adventure-S4-E12-1080p.mkv?code=61edd75331bdf6b0ca03136f",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/24738/jojos-bizarre-adventure-S4-E12-1080p.mkv?code=61edd75331bdf6b0ca03136f&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26451/jojos-bizarre-adventure-S4-E12-1080p.mp4?code=563f744dde5f68d95e99fc74",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26451/jojos-bizarre-adventure-S4-E12-1080p.mp4?code=563f744dde5f68d95e99fc74&dl=1",
                 "server": "Player",
-                "timestamp": 1792858656
+                "timestamp": 1796484712
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/24737/jojos-bizarre-adventure-S4-E12-480p.mp4?code=f26d0400f313967fa0034d7f",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/24737/jojos-bizarre-adventure-S4-E12-480p.mp4?code=f26d0400f313967fa0034d7f&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26449/jojos-bizarre-adventure-S4-E12-480p.mp4?code=4883a3110db5a93062e5854d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26449/jojos-bizarre-adventure-S4-E12-480p.mp4?code=4883a3110db5a93062e5854d&dl=1",
                 "server": "Player",
-                "timestamp": 1792858656
+                "timestamp": 1796484712
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/24739/jojos-bizarre-adventure-S4-E12-720p.mp4?code=e16f06f37292ae0d4f2518af",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/24739/jojos-bizarre-adventure-S4-E12-720p.mp4?code=e16f06f37292ae0d4f2518af&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26450/jojos-bizarre-adventure-S4-E12-720p.mp4?code=8b038530f61478c0d2f247ff",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26450/jojos-bizarre-adventure-S4-E12-720p.mp4?code=8b038530f61478c0d2f247ff&dl=1",
                 "server": "Player",
-                "timestamp": 1792858656
+                "timestamp": 1796484712
               }
             },
             "server2": {
@@ -103683,6 +103741,35 @@
                 "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26201/love-unseen-beneath-the-clear-sky-S1-E1-720p.mp4?code=6b1fa16245327693d0d7657d&dl=1",
                 "server": "Player",
                 "timestamp": 1795875941
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 2,
+          "episode_key": "E2",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26457/love-unseen-beneath-the-clear-sky-S1-E2-1080p.mp4?code=660dabcd20f164e0ac9ae3b7",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26457/love-unseen-beneath-the-clear-sky-S1-E2-1080p.mp4?code=660dabcd20f164e0ac9ae3b7&dl=1",
+                "server": "Player",
+                "timestamp": 1796485018
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26455/love-unseen-beneath-the-clear-sky-S1-E2-480p.mp4?code=f81046b4922e18f5fc4dda9c",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26455/love-unseen-beneath-the-clear-sky-S1-E2-480p.mp4?code=f81046b4922e18f5fc4dda9c&dl=1",
+                "server": "Player",
+                "timestamp": 1796485018
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26456/love-unseen-beneath-the-clear-sky-S1-E2-720p.mp4?code=d3e20353faf7caf9b685d2d3",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26456/love-unseen-beneath-the-clear-sky-S1-E2-720p.mp4?code=d3e20353faf7caf9b685d2d3&dl=1",
+                "server": "Player",
+                "timestamp": 1796485018
               }
             },
             "server2": {}
@@ -205004,6 +205091,15 @@
   ],
   "sync_history": [
     {
+      "id": 1796492474803,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 319,
+      "movies": 245,
+      "episodeGroups": 377,
+      "timestamp": "2026-12-05T17:41:14.803Z"
+    },
+    {
       "id": 1796430715026,
       "source": "AnimeVerse",
       "status": "success",
@@ -205283,5 +205379,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-12-05T00:31:55.026Z"
+  "updated_at": "2026-12-05T17:41:14.803Z"
 }
