@@ -42301,22 +42301,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26460/classroom-of-the-elite-S4-E5-1080p.mp4?code=d01849b0cf04df4a186417ba",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26460/classroom-of-the-elite-S4-E5-1080p.mp4?code=d01849b0cf04df4a186417ba&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26466/classroom-of-the-elite-S4-E5-1080p.mp4?code=8f6bae9bcafb8f9d960910d0",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26466/classroom-of-the-elite-S4-E5-1080p.mp4?code=8f6bae9bcafb8f9d960910d0&dl=1",
                 "server": "Player",
-                "timestamp": 1796487500
+                "timestamp": 1796526765
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26458/classroom-of-the-elite-S4-E5-480p.mp4?code=a5329c38269678b588d227bf",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26458/classroom-of-the-elite-S4-E5-480p.mp4?code=a5329c38269678b588d227bf&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26464/classroom-of-the-elite-S4-E5-480p.mp4?code=a7c91783382abc04ccb462c7",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26464/classroom-of-the-elite-S4-E5-480p.mp4?code=a7c91783382abc04ccb462c7&dl=1",
                 "server": "Player",
-                "timestamp": 1796487499
+                "timestamp": 1796526765
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26459/classroom-of-the-elite-S4-E5-720p.mp4?code=a81c9de5cf36ecc9a315c175",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26459/classroom-of-the-elite-S4-E5-720p.mp4?code=a81c9de5cf36ecc9a315c175&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26465/classroom-of-the-elite-S4-E5-720p.mp4?code=62a30da5a0ee4302326eb41f",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26465/classroom-of-the-elite-S4-E5-720p.mp4?code=62a30da5a0ee4302326eb41f&dl=1",
                 "server": "Player",
-                "timestamp": 1796487499
+                "timestamp": 1796526765
               }
             },
             "server2": {}
@@ -149027,6 +149027,35 @@
           },
           "audio": {},
           "subtitles": {}
+        },
+        {
+          "episode": 10,
+          "episode_key": "E10",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26463/ranma-S3-E10-1080p.mp4?code=b4b0764a19a2e4b1bdf1d756",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26463/ranma-S3-E10-1080p.mp4?code=b4b0764a19a2e4b1bdf1d756&dl=1",
+                "server": "Player",
+                "timestamp": 1796521437
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26461/ranma-S3-E10-480p.mp4?code=144440c07ad7f425081f6dcd",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26461/ranma-S3-E10-480p.mp4?code=144440c07ad7f425081f6dcd&dl=1",
+                "server": "Player",
+                "timestamp": 1796521437
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26462/ranma-S3-E10-720p.mp4?code=8ae3ef9d10da3475351a1eaf",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26462/ranma-S3-E10-720p.mp4?code=8ae3ef9d10da3475351a1eaf&dl=1",
+                "server": "Player",
+                "timestamp": 1796521437
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
         }
       ]
     },
@@ -205091,6 +205120,15 @@
   ],
   "sync_history": [
     {
+      "id": 1796534737084,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 319,
+      "movies": 245,
+      "episodeGroups": 377,
+      "timestamp": "2026-12-06T05:25:37.084Z"
+    },
+    {
       "id": 1796492474803,
       "source": "AnimeVerse",
       "status": "success",
@@ -205379,5 +205417,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-12-05T17:41:14.803Z"
+  "updated_at": "2026-12-06T05:25:37.084Z"
 }
