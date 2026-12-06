@@ -34110,22 +34110,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26469/blue-box-S2-E9-1080p.mp4?code=4e79ab24e37c5de295fb10c2",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26469/blue-box-S2-E9-1080p.mp4?code=4e79ab24e37c5de295fb10c2&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26475/blue-box-S2-E9-1080p.mp4?code=cf8c6aa04132b7213c8bde32",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26475/blue-box-S2-E9-1080p.mp4?code=cf8c6aa04132b7213c8bde32&dl=1",
                 "server": "Player",
-                "timestamp": 1796559209
+                "timestamp": 1796572326
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26467/blue-box-S2-E9-480p.mp4?code=17d93a59bb7333b2a4e2f520",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26467/blue-box-S2-E9-480p.mp4?code=17d93a59bb7333b2a4e2f520&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26473/blue-box-S2-E9-480p.mp4?code=8e058ee42f1ddbc252b3e598",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26473/blue-box-S2-E9-480p.mp4?code=8e058ee42f1ddbc252b3e598&dl=1",
                 "server": "Player",
-                "timestamp": 1796559209
+                "timestamp": 1796572326
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26468/blue-box-S2-E9-720p.mp4?code=a69cd766a84aa68b88ab67b5",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26468/blue-box-S2-E9-720p.mp4?code=a69cd766a84aa68b88ab67b5&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26474/blue-box-S2-E9-720p.mp4?code=b0e3c2582a8a25be9639a484",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26474/blue-box-S2-E9-720p.mp4?code=b0e3c2582a8a25be9639a484&dl=1",
                 "server": "Player",
-                "timestamp": 1796559209
+                "timestamp": 1796572326
               }
             },
             "server2": {}
@@ -42346,6 +42346,35 @@
                 "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26465/classroom-of-the-elite-S4-E5-720p.mp4?code=62a30da5a0ee4302326eb41f&dl=1",
                 "server": "Player",
                 "timestamp": 1796526765
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 6,
+          "episode_key": "E6",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26472/classroom-of-the-elite-S4-E6-1080p.mp4?code=dc61041d2f0f8cdb8dc46868",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26472/classroom-of-the-elite-S4-E6-1080p.mp4?code=dc61041d2f0f8cdb8dc46868&dl=1",
+                "server": "Player",
+                "timestamp": 1796572139
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26470/classroom-of-the-elite-S4-E6-480p.mp4?code=a0a57244b57b6e7e13e30937",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26470/classroom-of-the-elite-S4-E6-480p.mp4?code=a0a57244b57b6e7e13e30937&dl=1",
+                "server": "Player",
+                "timestamp": 1796572139
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26471/classroom-of-the-elite-S4-E6-720p.mp4?code=902677e04f69230d5abd4867",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26471/classroom-of-the-elite-S4-E6-720p.mp4?code=902677e04f69230d5abd4867&dl=1",
+                "server": "Player",
+                "timestamp": 1796572139
               }
             },
             "server2": {}
@@ -64280,6 +64309,35 @@
                 "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26222/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance-S1-E6-720p.mp4?code=6de9f86725e00dd283fd1427&dl=1",
                 "server": "Player",
                 "timestamp": 1795964317
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 7,
+          "episode_key": "E7",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26478/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance-S1-E7-1080p.mp4?code=33a8bedf636d17c6df36384a",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26478/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance-S1-E7-1080p.mp4?code=33a8bedf636d17c6df36384a&dl=1",
+                "server": "Player",
+                "timestamp": 1796572513
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26476/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance-S1-E7-480p.mp4?code=b8e0d3d4ff93c3dcaed54faa",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26476/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance-S1-E7-480p.mp4?code=b8e0d3d4ff93c3dcaed54faa&dl=1",
+                "server": "Player",
+                "timestamp": 1796572513
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26477/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance-S1-E7-720p.mp4?code=8eeef00a053850c28f65649e",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26477/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance-S1-E7-720p.mp4?code=8eeef00a053850c28f65649e&dl=1",
+                "server": "Player",
+                "timestamp": 1796572513
               }
             },
             "server2": {}
@@ -143602,6 +143660,35 @@
               "url": "https://raw.githubusercontent.com/animeverse-web/Encoder/main/subs/overgeared/S1E10_und.vtt"
             }
           }
+        },
+        {
+          "episode": 11,
+          "episode_key": "E11",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26484/overgeared-S1-E11-1080p.mp4?code=b54a990fa8472705e9d0129a",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26484/overgeared-S1-E11-1080p.mp4?code=b54a990fa8472705e9d0129a&dl=1",
+                "server": "Player",
+                "timestamp": 1796575379
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26482/overgeared-S1-E11-480p.mp4?code=1b7a7166dd7ce51295760d72",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26482/overgeared-S1-E11-480p.mp4?code=1b7a7166dd7ce51295760d72&dl=1",
+                "server": "Player",
+                "timestamp": 1796575378
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26483/overgeared-S1-E11-720p.mp4?code=2657d80370a0f0eb1385852c",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26483/overgeared-S1-E11-720p.mp4?code=2657d80370a0f0eb1385852c&dl=1",
+                "server": "Player",
+                "timestamp": 1796575378
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
         }
       ]
     },
@@ -205149,6 +205236,15 @@
   ],
   "sync_history": [
     {
+      "id": 1796595186740,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 319,
+      "movies": 245,
+      "episodeGroups": 377,
+      "timestamp": "2026-12-06T22:13:06.739Z"
+    },
+    {
       "id": 1796567824807,
       "source": "AnimeVerse",
       "status": "success",
@@ -205455,5 +205551,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-12-06T14:37:04.806Z"
+  "updated_at": "2026-12-06T22:13:06.739Z"
 }
