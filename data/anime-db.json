@@ -2397,6 +2397,21 @@
       "category": "latest"
     },
     {
+      "id": "orb-on-the-movement-of-earth",
+      "title": "Orb On The Movement Of Earth",
+      "slug": "orb-on-the-movement-of-earth",
+      "poster": "https://image.tmdb.org/t/p/w780/crV1eBtpI5F4nlMwzrBrh4zZuFV.jpg",
+      "synopsis": "",
+      "genre": "",
+      "rating": "8.0",
+      "year": null,
+      "episode_count": 0,
+      "subDub": "eng_sub",
+      "addedAt": 1796706221974,
+      "source": "AnimeVerse",
+      "category": "completed"
+    },
+    {
       "id": "oshi-no-ko",
       "title": "Oshi No Ko",
       "slug": "oshi-no-ko",
@@ -5986,6 +6001,16 @@
       "language": null,
       "rating": "8.4",
       "timestamp": 1789791350345,
+      "source": "AnimeVerse"
+    },
+    {
+      "id": "orb-on-the-movement-of-earth",
+      "title": "Orb On The Movement Of Earth",
+      "poster": "https://image.tmdb.org/t/p/w780/crV1eBtpI5F4nlMwzrBrh4zZuFV.jpg",
+      "category": "completed",
+      "language": "eng_sub",
+      "rating": "8.0",
+      "timestamp": 1796706221974,
       "source": "AnimeVerse"
     },
     {
@@ -31853,22 +31878,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11628/blue-box-S1-E1-1080p.mp4?code=0a48b3122a56cdf7dc15bda4",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11628/blue-box-S1-E1-1080p.mp4?code=0a48b3122a56cdf7dc15bda4&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26739/blue-box-S1-E1-1080p.mp4?code=f04cbf95b7d4fb8bad65ad94",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26739/blue-box-S1-E1-1080p.mp4?code=f04cbf95b7d4fb8bad65ad94&dl=1",
                 "server": "Player",
-                "timestamp": 1782796525
+                "timestamp": 1796731308
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11626/blue-box-S1-E1-480p.mp4?code=4d0c809735d5733e6bb62a0b",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11626/blue-box-S1-E1-480p.mp4?code=4d0c809735d5733e6bb62a0b&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26737/blue-box-S1-E1-480p.mp4?code=04555d3d6cb4b36f78056529",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26737/blue-box-S1-E1-480p.mp4?code=04555d3d6cb4b36f78056529&dl=1",
                 "server": "Player",
-                "timestamp": 1782796524
+                "timestamp": 1796731308
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11627/blue-box-S1-E1-720p.mp4?code=9e133aee9fd1d71648c994a5",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11627/blue-box-S1-E1-720p.mp4?code=9e133aee9fd1d71648c994a5&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26738/blue-box-S1-E1-720p.mp4?code=43d87c8389e50f4108dfcf51",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26738/blue-box-S1-E1-720p.mp4?code=43d87c8389e50f4108dfcf51&dl=1",
                 "server": "Player",
-                "timestamp": 1782796524
+                "timestamp": 1796731308
               }
             },
             "server2": {
@@ -31901,22 +31926,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11631/blue-box-S1-E2-1080p.mp4?code=0560263fa3e2c2dafc27586a",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11631/blue-box-S1-E2-1080p.mp4?code=0560263fa3e2c2dafc27586a&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26742/blue-box-S1-E2-1080p.mp4?code=a75e512dda01fe576b848978",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26742/blue-box-S1-E2-1080p.mp4?code=a75e512dda01fe576b848978&dl=1",
                 "server": "Player",
-                "timestamp": 1782796530
+                "timestamp": 1796731374
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11629/blue-box-S1-E2-480p.mp4?code=6bb9e4978225bd34a3093f39",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11629/blue-box-S1-E2-480p.mp4?code=6bb9e4978225bd34a3093f39&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26740/blue-box-S1-E2-480p.mp4?code=1dd441fa1282b0b8bdac224d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26740/blue-box-S1-E2-480p.mp4?code=1dd441fa1282b0b8bdac224d&dl=1",
                 "server": "Player",
-                "timestamp": 1782796530
+                "timestamp": 1796731374
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11630/blue-box-S1-E2-720p.mp4?code=b1c1bea92de696b7a0eacb1d",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11630/blue-box-S1-E2-720p.mp4?code=b1c1bea92de696b7a0eacb1d&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26741/blue-box-S1-E2-720p.mp4?code=de2b899b898665d442fd767e",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26741/blue-box-S1-E2-720p.mp4?code=de2b899b898665d442fd767e&dl=1",
                 "server": "Player",
-                "timestamp": 1782796530
+                "timestamp": 1796731374
               }
             },
             "server2": {
@@ -31949,22 +31974,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11700/blue-box-S1-E3-1080p.mp4?code=95fdca06bb496c004eaa6aec",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11700/blue-box-S1-E3-1080p.mp4?code=95fdca06bb496c004eaa6aec&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26745/blue-box-S1-E3-1080p.mp4?code=8300dfe8d5534550ebbb0bd0",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26745/blue-box-S1-E3-1080p.mp4?code=8300dfe8d5534550ebbb0bd0&dl=1",
                 "server": "Player",
-                "timestamp": 1782796735
+                "timestamp": 1796731379
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11632/blue-box-S1-E3-480p.mp4?code=9ddfe4c139dd7b6051593bbe",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11632/blue-box-S1-E3-480p.mp4?code=9ddfe4c139dd7b6051593bbe&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26743/blue-box-S1-E3-480p.mp4?code=42c739c2f3d138824727db77",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26743/blue-box-S1-E3-480p.mp4?code=42c739c2f3d138824727db77&dl=1",
                 "server": "Player",
-                "timestamp": 1782796735
+                "timestamp": 1796731379
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11633/blue-box-S1-E3-720p.mp4?code=97fda366b838a0913f8c739a",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11633/blue-box-S1-E3-720p.mp4?code=97fda366b838a0913f8c739a&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26744/blue-box-S1-E3-720p.mp4?code=a5b1e4ffcb393509c17f7c81",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26744/blue-box-S1-E3-720p.mp4?code=a5b1e4ffcb393509c17f7c81&dl=1",
                 "server": "Player",
-                "timestamp": 1782796735
+                "timestamp": 1796731379
               }
             },
             "server2": {
@@ -31997,22 +32022,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11636/blue-box-S1-E4-1080p.mp4?code=c8ef783e7b5625ad411dc17c",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11636/blue-box-S1-E4-1080p.mp4?code=c8ef783e7b5625ad411dc17c&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26748/blue-box-S1-E4-1080p.mp4?code=c66352ce4ba008b6a80a10d0",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26748/blue-box-S1-E4-1080p.mp4?code=c66352ce4ba008b6a80a10d0&dl=1",
                 "server": "Player",
-                "timestamp": 1782796539
+                "timestamp": 1796731385
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11634/blue-box-S1-E4-480p.mp4?code=139da9f82f13aa20883df335",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11634/blue-box-S1-E4-480p.mp4?code=139da9f82f13aa20883df335&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26746/blue-box-S1-E4-480p.mp4?code=93a1ddeefad6848825f122d7",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26746/blue-box-S1-E4-480p.mp4?code=93a1ddeefad6848825f122d7&dl=1",
                 "server": "Player",
-                "timestamp": 1782796539
+                "timestamp": 1796731384
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11635/blue-box-S1-E4-720p.mp4?code=66ad9274734374f92e8f015c",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11635/blue-box-S1-E4-720p.mp4?code=66ad9274734374f92e8f015c&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26747/blue-box-S1-E4-720p.mp4?code=d6c7006d9fd832ed0412d741",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26747/blue-box-S1-E4-720p.mp4?code=d6c7006d9fd832ed0412d741&dl=1",
                 "server": "Player",
-                "timestamp": 1782796539
+                "timestamp": 1796731384
               }
             },
             "server2": {
@@ -32045,22 +32070,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11639/blue-box-S1-E5-1080p.mp4?code=0c52c7a327cadea9ab93465b",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11639/blue-box-S1-E5-1080p.mp4?code=0c52c7a327cadea9ab93465b&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26751/blue-box-S1-E5-1080p.mp4?code=a420f73ec80639e56b7e23e8",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26751/blue-box-S1-E5-1080p.mp4?code=a420f73ec80639e56b7e23e8&dl=1",
                 "server": "Player",
-                "timestamp": 1782796545
+                "timestamp": 1796731390
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11637/blue-box-S1-E5-480p.mp4?code=3672d7c5afbf7435d973ab53",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11637/blue-box-S1-E5-480p.mp4?code=3672d7c5afbf7435d973ab53&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26749/blue-box-S1-E5-480p.mp4?code=e3b93028e10b7458d9dc20a2",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26749/blue-box-S1-E5-480p.mp4?code=e3b93028e10b7458d9dc20a2&dl=1",
                 "server": "Player",
-                "timestamp": 1782796544
+                "timestamp": 1796731389
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11638/blue-box-S1-E5-720p.mp4?code=c8b405d37797624c6a543fd9",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11638/blue-box-S1-E5-720p.mp4?code=c8b405d37797624c6a543fd9&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26750/blue-box-S1-E5-720p.mp4?code=6625123cd76f6118b9f29529",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26750/blue-box-S1-E5-720p.mp4?code=6625123cd76f6118b9f29529&dl=1",
                 "server": "Player",
-                "timestamp": 1782796545
+                "timestamp": 1796731390
               }
             },
             "server2": {
@@ -32093,22 +32118,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11642/blue-box-S1-E6-1080p.mp4?code=c8d16e9de544e54bab075eea",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11642/blue-box-S1-E6-1080p.mp4?code=c8d16e9de544e54bab075eea&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26754/blue-box-S1-E6-1080p.mp4?code=922008afe7f4bead41b989b9",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26754/blue-box-S1-E6-1080p.mp4?code=922008afe7f4bead41b989b9&dl=1",
                 "server": "Player",
-                "timestamp": 1782796550
+                "timestamp": 1796731395
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11640/blue-box-S1-E6-480p.mp4?code=b2e3e18cc1d9510d652ccf04",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11640/blue-box-S1-E6-480p.mp4?code=b2e3e18cc1d9510d652ccf04&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26752/blue-box-S1-E6-480p.mp4?code=71908b1ea6614c79d85f5a6b",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26752/blue-box-S1-E6-480p.mp4?code=71908b1ea6614c79d85f5a6b&dl=1",
                 "server": "Player",
-                "timestamp": 1782796550
+                "timestamp": 1796731394
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11641/blue-box-S1-E6-720p.mp4?code=19bacd02602b0a697c4ce8d3",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11641/blue-box-S1-E6-720p.mp4?code=19bacd02602b0a697c4ce8d3&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26753/blue-box-S1-E6-720p.mp4?code=ef1169d45238482f80d8a31f",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26753/blue-box-S1-E6-720p.mp4?code=ef1169d45238482f80d8a31f&dl=1",
                 "server": "Player",
-                "timestamp": 1782796550
+                "timestamp": 1796731395
               }
             },
             "server2": {
@@ -32141,22 +32166,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11645/blue-box-S1-E7-1080p.mp4?code=409aebdfb5d39c7e320f4ba0",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11645/blue-box-S1-E7-1080p.mp4?code=409aebdfb5d39c7e320f4ba0&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26757/blue-box-S1-E7-1080p.mp4?code=3e0a1f98da4e010059d68195",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26757/blue-box-S1-E7-1080p.mp4?code=3e0a1f98da4e010059d68195&dl=1",
                 "server": "Player",
-                "timestamp": 1782796556
+                "timestamp": 1796731400
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11643/blue-box-S1-E7-480p.mp4?code=c0288c97caabf1b8e6861a9b",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11643/blue-box-S1-E7-480p.mp4?code=c0288c97caabf1b8e6861a9b&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26755/blue-box-S1-E7-480p.mp4?code=c01716a7a2a7c46b14644ccf",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26755/blue-box-S1-E7-480p.mp4?code=c01716a7a2a7c46b14644ccf&dl=1",
                 "server": "Player",
-                "timestamp": 1782796556
+                "timestamp": 1796731400
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11644/blue-box-S1-E7-720p.mp4?code=a2d1e0e750e00649c48ef36c",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11644/blue-box-S1-E7-720p.mp4?code=a2d1e0e750e00649c48ef36c&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26756/blue-box-S1-E7-720p.mp4?code=8399721df64f62a675a69f18",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26756/blue-box-S1-E7-720p.mp4?code=8399721df64f62a675a69f18&dl=1",
                 "server": "Player",
-                "timestamp": 1782796556
+                "timestamp": 1796731400
               }
             },
             "server2": {
@@ -32189,22 +32214,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11648/blue-box-S1-E8-1080p.mp4?code=0423a93b96373678509e791b",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11648/blue-box-S1-E8-1080p.mp4?code=0423a93b96373678509e791b&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26760/blue-box-S1-E8-1080p.mp4?code=03a618be43f619954cb32e77",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26760/blue-box-S1-E8-1080p.mp4?code=03a618be43f619954cb32e77&dl=1",
                 "server": "Player",
-                "timestamp": 1782796585
+                "timestamp": 1796731433
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11646/blue-box-S1-E8-480p.mp4?code=96d0ca3bed274bf328328331",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11646/blue-box-S1-E8-480p.mp4?code=96d0ca3bed274bf328328331&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26758/blue-box-S1-E8-480p.mp4?code=de391b8fc8f2e041dc146531",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26758/blue-box-S1-E8-480p.mp4?code=de391b8fc8f2e041dc146531&dl=1",
                 "server": "Player",
-                "timestamp": 1782796585
+                "timestamp": 1796731432
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11647/blue-box-S1-E8-720p.mp4?code=0a9a19b96c7ff5af0ad253d8",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11647/blue-box-S1-E8-720p.mp4?code=0a9a19b96c7ff5af0ad253d8&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26759/blue-box-S1-E8-720p.mp4?code=355acb1e3aeb66885e4a3adb",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26759/blue-box-S1-E8-720p.mp4?code=355acb1e3aeb66885e4a3adb&dl=1",
                 "server": "Player",
-                "timestamp": 1782796585
+                "timestamp": 1796731433
               }
             },
             "server2": {
@@ -32237,22 +32262,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11651/blue-box-S1-E9-1080p.mp4?code=857b7f14e9ea984476b55842",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11651/blue-box-S1-E9-1080p.mp4?code=857b7f14e9ea984476b55842&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26763/blue-box-S1-E9-1080p.mp4?code=86b25468a3024bb81840f78b",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26763/blue-box-S1-E9-1080p.mp4?code=86b25468a3024bb81840f78b&dl=1",
                 "server": "Player",
-                "timestamp": 1782796591
+                "timestamp": 1796731438
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11649/blue-box-S1-E9-480p.mp4?code=b7fae1411bf7d18d56fa5f7c",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11649/blue-box-S1-E9-480p.mp4?code=b7fae1411bf7d18d56fa5f7c&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26761/blue-box-S1-E9-480p.mp4?code=d0c7fb042c8c737c8a76a17e",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26761/blue-box-S1-E9-480p.mp4?code=d0c7fb042c8c737c8a76a17e&dl=1",
                 "server": "Player",
-                "timestamp": 1782796591
+                "timestamp": 1796731438
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11650/blue-box-S1-E9-720p.mp4?code=1e937ec704f5743a37b6aecd",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11650/blue-box-S1-E9-720p.mp4?code=1e937ec704f5743a37b6aecd&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26762/blue-box-S1-E9-720p.mp4?code=53b519ee96aab9a696385bde",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26762/blue-box-S1-E9-720p.mp4?code=53b519ee96aab9a696385bde&dl=1",
                 "server": "Player",
-                "timestamp": 1782796591
+                "timestamp": 1796731438
               }
             },
             "server2": {
@@ -32285,22 +32310,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11654/blue-box-S1-E10-1080p.mp4?code=ade95bed18bf2fb2af91c129",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11654/blue-box-S1-E10-1080p.mp4?code=ade95bed18bf2fb2af91c129&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26766/blue-box-S1-E10-1080p.mp4?code=52cc19e05b7983b416832fd5",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26766/blue-box-S1-E10-1080p.mp4?code=52cc19e05b7983b416832fd5&dl=1",
                 "server": "Player",
-                "timestamp": 1782796597
+                "timestamp": 1796731443
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11652/blue-box-S1-E10-480p.mp4?code=c18eb8df2304865ae5f8d747",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11652/blue-box-S1-E10-480p.mp4?code=c18eb8df2304865ae5f8d747&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26764/blue-box-S1-E10-480p.mp4?code=27bdb71d9a30150bff49124c",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26764/blue-box-S1-E10-480p.mp4?code=27bdb71d9a30150bff49124c&dl=1",
                 "server": "Player",
-                "timestamp": 1782796596
+                "timestamp": 1796731443
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11653/blue-box-S1-E10-720p.mp4?code=79c014bafaa7981b030e7b1e",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11653/blue-box-S1-E10-720p.mp4?code=79c014bafaa7981b030e7b1e&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26765/blue-box-S1-E10-720p.mp4?code=9f11f58566fcca065b686a1f",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26765/blue-box-S1-E10-720p.mp4?code=9f11f58566fcca065b686a1f&dl=1",
                 "server": "Player",
-                "timestamp": 1782796597
+                "timestamp": 1796731443
               }
             },
             "server2": {
@@ -32333,22 +32358,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11657/blue-box-S1-E11-1080p.mp4?code=82c0fd8a350c0e149c47c70c",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11657/blue-box-S1-E11-1080p.mp4?code=82c0fd8a350c0e149c47c70c&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26769/blue-box-S1-E11-1080p.mp4?code=ea8d672632691e2599c03176",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26769/blue-box-S1-E11-1080p.mp4?code=ea8d672632691e2599c03176&dl=1",
                 "server": "Player",
-                "timestamp": 1782796602
+                "timestamp": 1796731449
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11655/blue-box-S1-E11-480p.mp4?code=bdb51531635c6acb1501e048",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11655/blue-box-S1-E11-480p.mp4?code=bdb51531635c6acb1501e048&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26767/blue-box-S1-E11-480p.mp4?code=f1be2bdce27e7fdb05710439",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26767/blue-box-S1-E11-480p.mp4?code=f1be2bdce27e7fdb05710439&dl=1",
                 "server": "Player",
-                "timestamp": 1782796602
+                "timestamp": 1796731448
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11656/blue-box-S1-E11-720p.mp4?code=72b884ad312439eeab28dc4d",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11656/blue-box-S1-E11-720p.mp4?code=72b884ad312439eeab28dc4d&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26768/blue-box-S1-E11-720p.mp4?code=26f6bdaf2d64e2fd7bb0fe14",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26768/blue-box-S1-E11-720p.mp4?code=26f6bdaf2d64e2fd7bb0fe14&dl=1",
                 "server": "Player",
-                "timestamp": 1782796602
+                "timestamp": 1796731448
               }
             },
             "server2": {
@@ -32375,22 +32400,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11660/blue-box-S1-E12-1080p.mp4?code=25bfcc4cc372c429a3d90044",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11660/blue-box-S1-E12-1080p.mp4?code=25bfcc4cc372c429a3d90044&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26772/blue-box-S1-E12-1080p.mp4?code=2637036ff6882623d9ca17b2",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26772/blue-box-S1-E12-1080p.mp4?code=2637036ff6882623d9ca17b2&dl=1",
                 "server": "Player",
-                "timestamp": 1782796609
+                "timestamp": 1796731454
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11658/blue-box-S1-E12-480p.mp4?code=eb766904b269866b10b30ca8",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11658/blue-box-S1-E12-480p.mp4?code=eb766904b269866b10b30ca8&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26770/blue-box-S1-E12-480p.mp4?code=a53c3cfe6d827798cbb716bd",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26770/blue-box-S1-E12-480p.mp4?code=a53c3cfe6d827798cbb716bd&dl=1",
                 "server": "Player",
-                "timestamp": 1782796608
+                "timestamp": 1796731454
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11659/blue-box-S1-E12-720p.mp4?code=04109fee7dd41412b750a1c0",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11659/blue-box-S1-E12-720p.mp4?code=04109fee7dd41412b750a1c0&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26771/blue-box-S1-E12-720p.mp4?code=ea79395818155bb19113c743",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26771/blue-box-S1-E12-720p.mp4?code=ea79395818155bb19113c743&dl=1",
                 "server": "Player",
-                "timestamp": 1782796608
+                "timestamp": 1796731454
               }
             },
             "server2": {
@@ -32423,22 +32448,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11663/blue-box-S1-E13-1080p.mp4?code=b8ae6ffb7b36f01f70c0bc8b",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11663/blue-box-S1-E13-1080p.mp4?code=b8ae6ffb7b36f01f70c0bc8b&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26775/blue-box-S1-E13-1080p.mp4?code=d73576f562a39488f534f4cd",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26775/blue-box-S1-E13-1080p.mp4?code=d73576f562a39488f534f4cd&dl=1",
                 "server": "Player",
-                "timestamp": 1782796614
+                "timestamp": 1796731459
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11661/blue-box-S1-E13-480p.mp4?code=a5760f02983a1e667ff80d51",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11661/blue-box-S1-E13-480p.mp4?code=a5760f02983a1e667ff80d51&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26773/blue-box-S1-E13-480p.mp4?code=77ac79e6fd272356389f0e18",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26773/blue-box-S1-E13-480p.mp4?code=77ac79e6fd272356389f0e18&dl=1",
                 "server": "Player",
-                "timestamp": 1782796614
+                "timestamp": 1796731459
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11662/blue-box-S1-E13-720p.mp4?code=c699e8cf896568990bb985e4",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11662/blue-box-S1-E13-720p.mp4?code=c699e8cf896568990bb985e4&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26774/blue-box-S1-E13-720p.mp4?code=336a3b561c5152172367ea66",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26774/blue-box-S1-E13-720p.mp4?code=336a3b561c5152172367ea66&dl=1",
                 "server": "Player",
-                "timestamp": 1782796614
+                "timestamp": 1796731459
               }
             },
             "server2": {
@@ -32471,22 +32496,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11666/blue-box-S1-E14-1080p.mp4?code=a2208372972d6885f8da4276",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11666/blue-box-S1-E14-1080p.mp4?code=a2208372972d6885f8da4276&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26778/blue-box-S1-E14-1080p.mp4?code=74da880c2085fce975391947",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26778/blue-box-S1-E14-1080p.mp4?code=74da880c2085fce975391947&dl=1",
                 "server": "Player",
-                "timestamp": 1782796643
+                "timestamp": 1796731465
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11664/blue-box-S1-E14-480p.mp4?code=74f58a38cc6264e52278f66f",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11664/blue-box-S1-E14-480p.mp4?code=74f58a38cc6264e52278f66f&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26776/blue-box-S1-E14-480p.mp4?code=00b264a5eb0876f262e9ee97",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26776/blue-box-S1-E14-480p.mp4?code=00b264a5eb0876f262e9ee97&dl=1",
                 "server": "Player",
-                "timestamp": 1782796643
+                "timestamp": 1796731465
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11665/blue-box-S1-E14-720p.mp4?code=80542178f7aa27eb34f74ffe",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11665/blue-box-S1-E14-720p.mp4?code=80542178f7aa27eb34f74ffe&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26777/blue-box-S1-E14-720p.mp4?code=68b411d43284ccc4e2ecc45d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26777/blue-box-S1-E14-720p.mp4?code=68b411d43284ccc4e2ecc45d&dl=1",
                 "server": "Player",
-                "timestamp": 1782796643
+                "timestamp": 1796731465
               }
             },
             "server2": {
@@ -32519,22 +32544,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11669/blue-box-S1-E15-1080p.mp4?code=9701580f14f88079eb608898",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11669/blue-box-S1-E15-1080p.mp4?code=9701580f14f88079eb608898&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26781/blue-box-S1-E15-1080p.mp4?code=9365877bf0c20e97565030e0",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26781/blue-box-S1-E15-1080p.mp4?code=9365877bf0c20e97565030e0&dl=1",
                 "server": "Player",
-                "timestamp": 1782796649
+                "timestamp": 1796731495
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11667/blue-box-S1-E15-480p.mp4?code=6cac0461db5ff998a7666ca8",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11667/blue-box-S1-E15-480p.mp4?code=6cac0461db5ff998a7666ca8&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26779/blue-box-S1-E15-480p.mp4?code=b073878c0f83bbc7174a58af",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26779/blue-box-S1-E15-480p.mp4?code=b073878c0f83bbc7174a58af&dl=1",
                 "server": "Player",
-                "timestamp": 1782796649
+                "timestamp": 1796731495
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11668/blue-box-S1-E15-720p.mp4?code=0b9103b4768a94aa21d1a3dc",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11668/blue-box-S1-E15-720p.mp4?code=0b9103b4768a94aa21d1a3dc&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26780/blue-box-S1-E15-720p.mp4?code=e19399b6bd65edadb8421fe0",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26780/blue-box-S1-E15-720p.mp4?code=e19399b6bd65edadb8421fe0&dl=1",
                 "server": "Player",
-                "timestamp": 1782796649
+                "timestamp": 1796731495
               }
             },
             "server2": {
@@ -32567,22 +32592,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11672/blue-box-S1-E16-1080p.mp4?code=43eb72d2206af5043bc9bc5d",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11672/blue-box-S1-E16-1080p.mp4?code=43eb72d2206af5043bc9bc5d&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26784/blue-box-S1-E16-1080p.mp4?code=44a54f1d3d528ef518e331fd",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26784/blue-box-S1-E16-1080p.mp4?code=44a54f1d3d528ef518e331fd&dl=1",
                 "server": "Player",
-                "timestamp": 1782796655
+                "timestamp": 1796731501
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11670/blue-box-S1-E16-480p.mp4?code=d7fecc4461365c8fe9c5d86d",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11670/blue-box-S1-E16-480p.mp4?code=d7fecc4461365c8fe9c5d86d&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26782/blue-box-S1-E16-480p.mp4?code=eedebcef32305135583663c6",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26782/blue-box-S1-E16-480p.mp4?code=eedebcef32305135583663c6&dl=1",
                 "server": "Player",
-                "timestamp": 1782796655
+                "timestamp": 1796731500
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11671/blue-box-S1-E16-720p.mp4?code=f1c1affd6c76816ea7e1afee",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11671/blue-box-S1-E16-720p.mp4?code=f1c1affd6c76816ea7e1afee&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26783/blue-box-S1-E16-720p.mp4?code=550bb8b0656a10f540573894",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26783/blue-box-S1-E16-720p.mp4?code=550bb8b0656a10f540573894&dl=1",
                 "server": "Player",
-                "timestamp": 1782796655
+                "timestamp": 1796731501
               }
             },
             "server2": {
@@ -32615,22 +32640,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11675/blue-box-S1-E17-1080p.mp4?code=25922f551691238865011da8",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11675/blue-box-S1-E17-1080p.mp4?code=25922f551691238865011da8&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26787/blue-box-S1-E17-1080p.mp4?code=c6793cbb68ce744b8afab249",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26787/blue-box-S1-E17-1080p.mp4?code=c6793cbb68ce744b8afab249&dl=1",
                 "server": "Player",
-                "timestamp": 1782796661
+                "timestamp": 1796731507
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11673/blue-box-S1-E17-480p.mp4?code=5e69d9f632b36c48da5e9742",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11673/blue-box-S1-E17-480p.mp4?code=5e69d9f632b36c48da5e9742&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26785/blue-box-S1-E17-480p.mp4?code=2d10b72c84d048b3c46ebc63",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26785/blue-box-S1-E17-480p.mp4?code=2d10b72c84d048b3c46ebc63&dl=1",
                 "server": "Player",
-                "timestamp": 1782796661
+                "timestamp": 1796731507
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11674/blue-box-S1-E17-720p.mp4?code=6238d3a68c88a53666b63d10",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11674/blue-box-S1-E17-720p.mp4?code=6238d3a68c88a53666b63d10&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26786/blue-box-S1-E17-720p.mp4?code=9cd4ef5f5c68ec13f5b340fb",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26786/blue-box-S1-E17-720p.mp4?code=9cd4ef5f5c68ec13f5b340fb&dl=1",
                 "server": "Player",
-                "timestamp": 1782796661
+                "timestamp": 1796731507
               }
             },
             "server2": {
@@ -32663,22 +32688,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11678/blue-box-S1-E18-1080p.mp4?code=2e8921868114796c1adec5d5",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11678/blue-box-S1-E18-1080p.mp4?code=2e8921868114796c1adec5d5&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26790/blue-box-S1-E18-1080p.mp4?code=ed1909d041253085ff54af22",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26790/blue-box-S1-E18-1080p.mp4?code=ed1909d041253085ff54af22&dl=1",
                 "server": "Player",
-                "timestamp": 1782796667
+                "timestamp": 1796731512
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11676/blue-box-S1-E18-480p.mp4?code=a0ef00cdf519ad35f9611604",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11676/blue-box-S1-E18-480p.mp4?code=a0ef00cdf519ad35f9611604&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26788/blue-box-S1-E18-480p.mp4?code=ea50e389ab180e8d92ef68f4",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26788/blue-box-S1-E18-480p.mp4?code=ea50e389ab180e8d92ef68f4&dl=1",
                 "server": "Player",
-                "timestamp": 1782796667
+                "timestamp": 1796731512
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11677/blue-box-S1-E18-720p.mp4?code=90af2de94b0be89d3e13e7a1",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11677/blue-box-S1-E18-720p.mp4?code=90af2de94b0be89d3e13e7a1&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26789/blue-box-S1-E18-720p.mp4?code=731c63d7a28f383bf09aca56",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26789/blue-box-S1-E18-720p.mp4?code=731c63d7a28f383bf09aca56&dl=1",
                 "server": "Player",
-                "timestamp": 1782796667
+                "timestamp": 1796731512
               }
             },
             "server2": {
@@ -32711,22 +32736,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11681/blue-box-S1-E19-1080p.mp4?code=9d1b951269dd0a7cdfd8602e",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11681/blue-box-S1-E19-1080p.mp4?code=9d1b951269dd0a7cdfd8602e&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26793/blue-box-S1-E19-1080p.mp4?code=e49e5bcc743c5fd8357f25d1",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26793/blue-box-S1-E19-1080p.mp4?code=e49e5bcc743c5fd8357f25d1&dl=1",
                 "server": "Player",
-                "timestamp": 1782796673
+                "timestamp": 1796731518
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11679/blue-box-S1-E19-480p.mp4?code=7e442689abc62c961f8c0b24",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11679/blue-box-S1-E19-480p.mp4?code=7e442689abc62c961f8c0b24&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26791/blue-box-S1-E19-480p.mp4?code=fa128cce2e2e86eb52dc4e3b",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26791/blue-box-S1-E19-480p.mp4?code=fa128cce2e2e86eb52dc4e3b&dl=1",
                 "server": "Player",
-                "timestamp": 1782796672
+                "timestamp": 1796731517
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11680/blue-box-S1-E19-720p.mp4?code=31992526ebb76850956fa85d",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11680/blue-box-S1-E19-720p.mp4?code=31992526ebb76850956fa85d&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26792/blue-box-S1-E19-720p.mp4?code=17737628b5c3d5bfb5d7f16c",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26792/blue-box-S1-E19-720p.mp4?code=17737628b5c3d5bfb5d7f16c&dl=1",
                 "server": "Player",
-                "timestamp": 1782796672
+                "timestamp": 1796731517
               }
             },
             "server2": {
@@ -32759,22 +32784,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11684/blue-box-S1-E20-1080p.mp4?code=3ae4511d062895b23762d86d",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11684/blue-box-S1-E20-1080p.mp4?code=3ae4511d062895b23762d86d&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26796/blue-box-S1-E20-1080p.mp4?code=9393ce2edab468efa4af158f",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26796/blue-box-S1-E20-1080p.mp4?code=9393ce2edab468efa4af158f&dl=1",
                 "server": "Player",
-                "timestamp": 1782796678
+                "timestamp": 1796731523
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11682/blue-box-S1-E20-480p.mp4?code=4cec76dc964e9cfaf4bca2d4",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11682/blue-box-S1-E20-480p.mp4?code=4cec76dc964e9cfaf4bca2d4&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26795/blue-box-S1-E20-480p.mp4?code=48361237425c60e8296c9dbf",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26795/blue-box-S1-E20-480p.mp4?code=48361237425c60e8296c9dbf&dl=1",
                 "server": "Player",
-                "timestamp": 1782796678
+                "timestamp": 1796731523
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11683/blue-box-S1-E20-720p.mp4?code=a9d5f27161641e3a0513e3ac",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11683/blue-box-S1-E20-720p.mp4?code=a9d5f27161641e3a0513e3ac&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26794/blue-box-S1-E20-720p.mp4?code=f4ceb831cfb718e41a68c75a",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26794/blue-box-S1-E20-720p.mp4?code=f4ceb831cfb718e41a68c75a&dl=1",
                 "server": "Player",
-                "timestamp": 1782796678
+                "timestamp": 1796731523
               }
             },
             "server2": {
@@ -32807,22 +32832,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11687/blue-box-S1-E21-1080p.mp4?code=8af75abe378d52ef895ded9d",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11687/blue-box-S1-E21-1080p.mp4?code=8af75abe378d52ef895ded9d&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26799/blue-box-S1-E21-1080p.mp4?code=9326e73963892fbcd3b3c88f",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26799/blue-box-S1-E21-1080p.mp4?code=9326e73963892fbcd3b3c88f&dl=1",
                 "server": "Player",
-                "timestamp": 1782796707
+                "timestamp": 1796731528
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11685/blue-box-S1-E21-480p.mp4?code=ac42b3fd4e6592b5c5bccd44",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11685/blue-box-S1-E21-480p.mp4?code=ac42b3fd4e6592b5c5bccd44&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26797/blue-box-S1-E21-480p.mp4?code=a4564ff0640369b2c2adbd34",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26797/blue-box-S1-E21-480p.mp4?code=a4564ff0640369b2c2adbd34&dl=1",
                 "server": "Player",
-                "timestamp": 1782796707
+                "timestamp": 1796731528
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11686/blue-box-S1-E21-720p.mp4?code=6c60dbb1382a0a32c54e72d0",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11686/blue-box-S1-E21-720p.mp4?code=6c60dbb1382a0a32c54e72d0&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26798/blue-box-S1-E21-720p.mp4?code=5c9009f288225b780dd87b7f",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26798/blue-box-S1-E21-720p.mp4?code=5c9009f288225b780dd87b7f&dl=1",
                 "server": "Player",
-                "timestamp": 1782796707
+                "timestamp": 1796731528
               }
             },
             "server2": {
@@ -32855,22 +32880,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11690/blue-box-S1-E22-1080p.mp4?code=01f2eb5c9c0333d702bd5266",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11690/blue-box-S1-E22-1080p.mp4?code=01f2eb5c9c0333d702bd5266&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26802/blue-box-S1-E22-1080p.mp4?code=559ad68eea657f504262a6b4",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26802/blue-box-S1-E22-1080p.mp4?code=559ad68eea657f504262a6b4&dl=1",
                 "server": "Player",
-                "timestamp": 1782796713
+                "timestamp": 1796731558
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11688/blue-box-S1-E22-480p.mp4?code=2d6f01af771c1a475fb79a1e",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11688/blue-box-S1-E22-480p.mp4?code=2d6f01af771c1a475fb79a1e&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26800/blue-box-S1-E22-480p.mp4?code=4f5fb56146eb46c90dbf9a08",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26800/blue-box-S1-E22-480p.mp4?code=4f5fb56146eb46c90dbf9a08&dl=1",
                 "server": "Player",
-                "timestamp": 1782796713
+                "timestamp": 1796731558
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11689/blue-box-S1-E22-720p.mp4?code=06dd7a53a7360f7d281592c6",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11689/blue-box-S1-E22-720p.mp4?code=06dd7a53a7360f7d281592c6&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26801/blue-box-S1-E22-720p.mp4?code=da376e4c8eb058e9f2a471b3",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26801/blue-box-S1-E22-720p.mp4?code=da376e4c8eb058e9f2a471b3&dl=1",
                 "server": "Player",
-                "timestamp": 1782796713
+                "timestamp": 1796731558
               }
             },
             "server2": {
@@ -32903,22 +32928,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11693/blue-box-S1-E23-1080p.mp4?code=4c5a4f7e927172d253488e74",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11693/blue-box-S1-E23-1080p.mp4?code=4c5a4f7e927172d253488e74&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26805/blue-box-S1-E23-1080p.mp4?code=2f94e1538b9aef150f7be564",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26805/blue-box-S1-E23-1080p.mp4?code=2f94e1538b9aef150f7be564&dl=1",
                 "server": "Player",
-                "timestamp": 1782796719
+                "timestamp": 1796731563
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11691/blue-box-S1-E23-480p.mp4?code=acb3453bea3615e196e4e33b",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11691/blue-box-S1-E23-480p.mp4?code=acb3453bea3615e196e4e33b&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26803/blue-box-S1-E23-480p.mp4?code=1da3623c02f46f187782d9cb",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26803/blue-box-S1-E23-480p.mp4?code=1da3623c02f46f187782d9cb&dl=1",
                 "server": "Player",
-                "timestamp": 1782796719
+                "timestamp": 1796731563
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11692/blue-box-S1-E23-720p.mp4?code=f592f5c54a73e160a91058da",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11692/blue-box-S1-E23-720p.mp4?code=f592f5c54a73e160a91058da&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26804/blue-box-S1-E23-720p.mp4?code=fdbfbc25c8bdef1a03b2b21c",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26804/blue-box-S1-E23-720p.mp4?code=fdbfbc25c8bdef1a03b2b21c&dl=1",
                 "server": "Player",
-                "timestamp": 1782796719
+                "timestamp": 1796731563
               }
             },
             "server2": {
@@ -32951,22 +32976,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11696/blue-box-S1-E24-1080p.mp4?code=456bdd689cfd97f50dc6d25b",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11696/blue-box-S1-E24-1080p.mp4?code=456bdd689cfd97f50dc6d25b&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26808/blue-box-S1-E24-1080p.mp4?code=ec2a7ec0f37ae53098d22527",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26808/blue-box-S1-E24-1080p.mp4?code=ec2a7ec0f37ae53098d22527&dl=1",
                 "server": "Player",
-                "timestamp": 1782796726
+                "timestamp": 1796731570
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11694/blue-box-S1-E24-480p.mp4?code=da73cce0c8bb2c6d79db590a",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11694/blue-box-S1-E24-480p.mp4?code=da73cce0c8bb2c6d79db590a&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26806/blue-box-S1-E24-480p.mp4?code=3045c8a8287a6d8107c1f38d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26806/blue-box-S1-E24-480p.mp4?code=3045c8a8287a6d8107c1f38d&dl=1",
                 "server": "Player",
-                "timestamp": 1782796725
+                "timestamp": 1796731570
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11695/blue-box-S1-E24-720p.mp4?code=5aa8ac93aa3088916f46345b",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11695/blue-box-S1-E24-720p.mp4?code=5aa8ac93aa3088916f46345b&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26807/blue-box-S1-E24-720p.mp4?code=e219d3d8c4c35ea58d7c7c12",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26807/blue-box-S1-E24-720p.mp4?code=e219d3d8c4c35ea58d7c7c12&dl=1",
                 "server": "Player",
-                "timestamp": 1782796725
+                "timestamp": 1796731570
               }
             },
             "server2": {
@@ -32999,22 +33024,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11699/blue-box-S1-E25-1080p.mp4?code=fa8c1f00661546c946c51fdd",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11699/blue-box-S1-E25-1080p.mp4?code=fa8c1f00661546c946c51fdd&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26811/blue-box-S1-E25-1080p.mp4?code=8e92b2bc7f9d2f57e8726c34",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26811/blue-box-S1-E25-1080p.mp4?code=8e92b2bc7f9d2f57e8726c34&dl=1",
                 "server": "Player",
-                "timestamp": 1782796732
+                "timestamp": 1796731575
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11697/blue-box-S1-E25-480p.mp4?code=f5a5c6e0c170aaa2e28e26b6",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11697/blue-box-S1-E25-480p.mp4?code=f5a5c6e0c170aaa2e28e26b6&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26809/blue-box-S1-E25-480p.mp4?code=d1df6d19b51ac2486d3db228",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26809/blue-box-S1-E25-480p.mp4?code=d1df6d19b51ac2486d3db228&dl=1",
                 "server": "Player",
-                "timestamp": 1782796732
+                "timestamp": 1796731575
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11698/blue-box-S1-E25-720p.mp4?code=dab5205f2b4dccfb54eb1315",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/11698/blue-box-S1-E25-720p.mp4?code=dab5205f2b4dccfb54eb1315&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26810/blue-box-S1-E25-720p.mp4?code=eeca41c28550cdd1f9733c6d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26810/blue-box-S1-E25-720p.mp4?code=eeca41c28550cdd1f9733c6d&dl=1",
                 "server": "Player",
-                "timestamp": 1782796732
+                "timestamp": 1796731575
               }
             },
             "server2": {
@@ -33056,22 +33081,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/21659/blue-box-S2-E1-1080p.mkv?code=9cb2cac3ea782559f8f82883",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/21659/blue-box-S2-E1-1080p.mkv?code=9cb2cac3ea782559f8f82883&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26712/blue-box-S2-E1-1080p.mkv?code=0d5dcd138b5252f01957c8e4",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26712/blue-box-S2-E1-1080p.mkv?code=0d5dcd138b5252f01957c8e4&dl=1",
                 "server": "Player",
-                "timestamp": 1791103680
+                "timestamp": 1796730954
               },
               "480p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/21657/blue-box-S2-E1-480p.mkv?code=4f9e92acfff3f8ab6ac6c584",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/21657/blue-box-S2-E1-480p.mkv?code=4f9e92acfff3f8ab6ac6c584&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26710/blue-box-S2-E1-480p.mkv?code=9104e9f6a2f2378270c79480",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26710/blue-box-S2-E1-480p.mkv?code=9104e9f6a2f2378270c79480&dl=1",
                 "server": "Player",
-                "timestamp": 1791103680
+                "timestamp": 1796730954
               },
               "720p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/21658/blue-box-S2-E1-720p.mkv?code=c2e1c12e85f086ce141aa11c",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/21658/blue-box-S2-E1-720p.mkv?code=c2e1c12e85f086ce141aa11c&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26711/blue-box-S2-E1-720p.mkv?code=aa3e55de48430b992dd50a33",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26711/blue-box-S2-E1-720p.mkv?code=aa3e55de48430b992dd50a33&dl=1",
                 "server": "Player",
-                "timestamp": 1791103680
+                "timestamp": 1796730954
               }
             },
             "server2": {
@@ -33250,22 +33275,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/22836/blue-box-S2-E2-1080p.mp4?code=57fc950be847254538ad08d3",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/22836/blue-box-S2-E2-1080p.mp4?code=57fc950be847254538ad08d3&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26713/blue-box-S2-E2-1080p.mkv?code=ac8b6bc696c22fd5a8b0c612",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26713/blue-box-S2-E2-1080p.mkv?code=ac8b6bc696c22fd5a8b0c612&dl=1",
                 "server": "Player",
-                "timestamp": 1791707950
+                "timestamp": 1796730959
               },
               "480p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/22834/blue-box-S2-E2-480p.mp4?code=46afcc6684a2b192d6beb2f1",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/22834/blue-box-S2-E2-480p.mp4?code=46afcc6684a2b192d6beb2f1&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26714/blue-box-S2-E2-480p.mkv?code=95081ae5a01d6d3386ac09f7",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26714/blue-box-S2-E2-480p.mkv?code=95081ae5a01d6d3386ac09f7&dl=1",
                 "server": "Player",
-                "timestamp": 1791707949
+                "timestamp": 1796730960
               },
               "720p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/22835/blue-box-S2-E2-720p.mp4?code=f8452aa6d2211fed98319e42",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/22835/blue-box-S2-E2-720p.mp4?code=f8452aa6d2211fed98319e42&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26715/blue-box-S2-E2-720p.mkv?code=a41966dc1e88d60e6c0d57b6",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26715/blue-box-S2-E2-720p.mkv?code=a41966dc1e88d60e6c0d57b6&dl=1",
                 "server": "Player",
-                "timestamp": 1791707949
+                "timestamp": 1796730960
               }
             },
             "server2": {
@@ -33432,22 +33457,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/24513/blue-box-S2-E3-1080p.mp4?code=df72fc11cbfc5c4fdf08c62b",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/24513/blue-box-S2-E3-1080p.mp4?code=df72fc11cbfc5c4fdf08c62b&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26718/blue-box-S2-E3-1080p.mp4?code=f8a7adc08153ce245fa9fe65",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26718/blue-box-S2-E3-1080p.mp4?code=f8a7adc08153ce245fa9fe65&dl=1",
                 "server": "Player",
-                "timestamp": 1792312614
+                "timestamp": 1796730965
               },
               "480p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/24511/blue-box-S2-E3-480p.mp4?code=2c8d8e8d66f5bee5b94cdd85",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/24511/blue-box-S2-E3-480p.mp4?code=2c8d8e8d66f5bee5b94cdd85&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26716/blue-box-S2-E3-480p.mp4?code=d1946c7cdfdd44f808e97506",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26716/blue-box-S2-E3-480p.mp4?code=d1946c7cdfdd44f808e97506&dl=1",
                 "server": "Player",
-                "timestamp": 1792312613
+                "timestamp": 1796730964
               },
               "720p": {
-                "url": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/24512/blue-box-S2-E3-720p.mp4?code=87fdfda40d4e3c839294af96",
-                "download": "https://a65234-cb6f.h.onjrnm.link/animeverse/dl/24512/blue-box-S2-E3-720p.mp4?code=87fdfda40d4e3c839294af96&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26717/blue-box-S2-E3-720p.mp4?code=f47f9f67cecbf311c49a447d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26717/blue-box-S2-E3-720p.mp4?code=f47f9f67cecbf311c49a447d&dl=1",
                 "server": "Player",
-                "timestamp": 1792312613
+                "timestamp": 1796730965
               }
             },
             "server2": {
@@ -33480,22 +33505,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/24751/blue-box-S2-E4-1080p.mp4?code=84e4b43634cb250ca8ccdfef",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/24751/blue-box-S2-E4-1080p.mp4?code=84e4b43634cb250ca8ccdfef&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26721/blue-box-S2-E4-1080p.mp4?code=f1869129719d4913848d75e8",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26721/blue-box-S2-E4-1080p.mp4?code=f1869129719d4913848d75e8&dl=1",
                 "server": "Player",
-                "timestamp": 1792923229
+                "timestamp": 1796730970
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/24749/blue-box-S2-E4-480p.mp4?code=1538f88509c9647344ab44ec",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/24749/blue-box-S2-E4-480p.mp4?code=1538f88509c9647344ab44ec&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26719/blue-box-S2-E4-480p.mp4?code=557910961fca72ca38e1baf0",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26719/blue-box-S2-E4-480p.mp4?code=557910961fca72ca38e1baf0&dl=1",
                 "server": "Player",
-                "timestamp": 1792923228
+                "timestamp": 1796730970
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/24750/blue-box-S2-E4-720p.mp4?code=1a4c28835f12ffe4a1c78e00",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/24750/blue-box-S2-E4-720p.mp4?code=1a4c28835f12ffe4a1c78e00&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26720/blue-box-S2-E4-720p.mp4?code=c1a17ddef2f2704dbce1eb3d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26720/blue-box-S2-E4-720p.mp4?code=c1a17ddef2f2704dbce1eb3d&dl=1",
                 "server": "Player",
-                "timestamp": 1792923229
+                "timestamp": 1796730970
               }
             },
             "server2": {
@@ -33956,22 +33981,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/25474/blue-box-S2-E5-1080p.mp4?code=1da213b49226260f494eb8a1",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/25474/blue-box-S2-E5-1080p.mp4?code=1da213b49226260f494eb8a1&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26724/blue-box-S2-E5-1080p.mkv?code=c23c57d6f6765a8c23ab7fca",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26724/blue-box-S2-E5-1080p.mkv?code=c23c57d6f6765a8c23ab7fca&dl=1",
                 "server": "Player",
-                "timestamp": 1794128543
+                "timestamp": 1796730975
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/25473/blue-box-S2-E5-480p.mp4?code=3c072cee97d29e3c6464fb83",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/25473/blue-box-S2-E5-480p.mp4?code=3c072cee97d29e3c6464fb83&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26722/blue-box-S2-E5-480p.mkv?code=9db3df20fbddc6bb2cf81da3",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26722/blue-box-S2-E5-480p.mkv?code=9db3df20fbddc6bb2cf81da3&dl=1",
                 "server": "Player",
-                "timestamp": 1794128543
+                "timestamp": 1796730975
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/25475/blue-box-S2-E5-720p.mp4?code=824f13df34fd98cc327e4086",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/25475/blue-box-S2-E5-720p.mp4?code=824f13df34fd98cc327e4086&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26723/blue-box-S2-E5-720p.mkv?code=eefd2b91ed3ec4f2536df2bb",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26723/blue-box-S2-E5-720p.mkv?code=eefd2b91ed3ec4f2536df2bb&dl=1",
                 "server": "Player",
-                "timestamp": 1794128543
+                "timestamp": 1796730975
               }
             },
             "server2": {
@@ -34004,22 +34029,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/25858/blue-box-S2-E6-1080p.mp4?code=b56be1fd2cb069d7f8aa94c8",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/25858/blue-box-S2-E6-1080p.mp4?code=b56be1fd2cb069d7f8aa94c8&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26727/blue-box-S2-E6-1080p.mkv?code=cbb5dde2d53120b07a066ff2",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26727/blue-box-S2-E6-1080p.mkv?code=cbb5dde2d53120b07a066ff2&dl=1",
                 "server": "Player",
-                "timestamp": 1794740003
+                "timestamp": 1796730981
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/25856/blue-box-S2-E6-480p.mp4?code=1f9d8c9c5d28d4501309f9f0",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/25856/blue-box-S2-E6-480p.mp4?code=1f9d8c9c5d28d4501309f9f0&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26725/blue-box-S2-E6-480p.mp4?code=02bae3eef0a69ffeadb5f3e5",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26725/blue-box-S2-E6-480p.mp4?code=02bae3eef0a69ffeadb5f3e5&dl=1",
                 "server": "Player",
-                "timestamp": 1794740003
+                "timestamp": 1796730981
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/25857/blue-box-S2-E6-720p.mp4?code=05af1bb1411fdde1b9e7741b",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/25857/blue-box-S2-E6-720p.mp4?code=05af1bb1411fdde1b9e7741b&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26726/blue-box-S2-E6-720p.mp4?code=303b468b2cf761afaf5d62be",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26726/blue-box-S2-E6-720p.mp4?code=303b468b2cf761afaf5d62be&dl=1",
                 "server": "Player",
-                "timestamp": 1794740003
+                "timestamp": 1796730981
               }
             },
             "server2": {
@@ -34052,22 +34077,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26046/blue-box-S2-E7-1080p.mkv?code=a173fb6fb58a588505708d4b",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26046/blue-box-S2-E7-1080p.mkv?code=a173fb6fb58a588505708d4b&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26730/blue-box-S2-E7-1080p.mkv?code=cde7f0a183a83446a469a419",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26730/blue-box-S2-E7-1080p.mkv?code=cde7f0a183a83446a469a419&dl=1",
                 "server": "Player",
-                "timestamp": 1795427986
+                "timestamp": 1796731013
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26044/blue-box-S2-E7-480p.mp4?code=2ae167c6207aacf698169b2f",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26044/blue-box-S2-E7-480p.mp4?code=2ae167c6207aacf698169b2f&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26728/blue-box-S2-E7-480p.mp4?code=f39ae45308220cb3b2da3731",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26728/blue-box-S2-E7-480p.mp4?code=f39ae45308220cb3b2da3731&dl=1",
                 "server": "Player",
-                "timestamp": 1795427986
+                "timestamp": 1796731013
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26045/blue-box-S2-E7-720p.mp4?code=55f5351117defefbed3156bf",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26045/blue-box-S2-E7-720p.mp4?code=55f5351117defefbed3156bf&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26729/blue-box-S2-E7-720p.mp4?code=ea0cdcbc9ed27570dd12b28f",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26729/blue-box-S2-E7-720p.mp4?code=ea0cdcbc9ed27570dd12b28f&dl=1",
                 "server": "Player",
-                "timestamp": 1795427986
+                "timestamp": 1796731013
               }
             },
             "server2": {}
@@ -34081,22 +34106,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26217/blue-box-S2-E8-1080p.mp4?code=fe9f6e610f1b2473398f8194",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26217/blue-box-S2-E8-1080p.mp4?code=fe9f6e610f1b2473398f8194&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26733/blue-box-S2-E8-1080p.mp4?code=a7f641e585b7eb73aafb6111",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26733/blue-box-S2-E8-1080p.mp4?code=a7f641e585b7eb73aafb6111&dl=1",
                 "server": "Player",
-                "timestamp": 1795954691
+                "timestamp": 1796731018
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26215/blue-box-S2-E8-480p.mp4?code=82c5587ff78302547e117c5e",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26215/blue-box-S2-E8-480p.mp4?code=82c5587ff78302547e117c5e&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26731/blue-box-S2-E8-480p.mp4?code=a9825ed40ee754c293acd92a",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26731/blue-box-S2-E8-480p.mp4?code=a9825ed40ee754c293acd92a&dl=1",
                 "server": "Player",
-                "timestamp": 1795954691
+                "timestamp": 1796731018
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26216/blue-box-S2-E8-720p.mp4?code=5a2e4f78c0694d6dd4e3e7ac",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26216/blue-box-S2-E8-720p.mp4?code=5a2e4f78c0694d6dd4e3e7ac&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26732/blue-box-S2-E8-720p.mp4?code=f148b5d2cfdf5d061be2ed17",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26732/blue-box-S2-E8-720p.mp4?code=f148b5d2cfdf5d061be2ed17&dl=1",
                 "server": "Player",
-                "timestamp": 1795954691
+                "timestamp": 1796731018
               }
             },
             "server2": {}
@@ -34110,22 +34135,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26475/blue-box-S2-E9-1080p.mp4?code=cf8c6aa04132b7213c8bde32",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26475/blue-box-S2-E9-1080p.mp4?code=cf8c6aa04132b7213c8bde32&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26736/blue-box-S2-E9-1080p.mp4?code=9cc53f2e80112ddb482ef5ec",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26736/blue-box-S2-E9-1080p.mp4?code=9cc53f2e80112ddb482ef5ec&dl=1",
                 "server": "Player",
-                "timestamp": 1796572326
+                "timestamp": 1796731023
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26473/blue-box-S2-E9-480p.mp4?code=8e058ee42f1ddbc252b3e598",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26473/blue-box-S2-E9-480p.mp4?code=8e058ee42f1ddbc252b3e598&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26734/blue-box-S2-E9-480p.mp4?code=002a0b643dad729699682bfa",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26734/blue-box-S2-E9-480p.mp4?code=002a0b643dad729699682bfa&dl=1",
                 "server": "Player",
-                "timestamp": 1796572326
+                "timestamp": 1796731023
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26474/blue-box-S2-E9-720p.mp4?code=b0e3c2582a8a25be9639a484",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26474/blue-box-S2-E9-720p.mp4?code=b0e3c2582a8a25be9639a484&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26735/blue-box-S2-E9-720p.mp4?code=c1a011f69737e5e7fabd6a97",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26735/blue-box-S2-E9-720p.mp4?code=c1a011f69737e5e7fabd6a97&dl=1",
                 "server": "Player",
-                "timestamp": 1796572326
+                "timestamp": 1796731023
               }
             },
             "server2": {}
@@ -42214,22 +42239,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26286/classroom-of-the-elite-S4-E1-1080p.mp4?code=61356d1bf12ac0c373658d0a",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26286/classroom-of-the-elite-S4-E1-1080p.mp4?code=61356d1bf12ac0c373658d0a&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26691/classroom-of-the-elite-S4-E1-1080p.mp4?code=5255749eb973aadf8760351e",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26691/classroom-of-the-elite-S4-E1-1080p.mp4?code=5255749eb973aadf8760351e&dl=1",
                 "server": "Player",
-                "timestamp": 1796139454
+                "timestamp": 1796722724
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26284/classroom-of-the-elite-S4-E1-480p.mp4?code=ef9c4348a6ba3e6ae276a081",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26284/classroom-of-the-elite-S4-E1-480p.mp4?code=ef9c4348a6ba3e6ae276a081&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26689/classroom-of-the-elite-S4-E1-480p.mp4?code=510257b5017d0c51740e4a9f",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26689/classroom-of-the-elite-S4-E1-480p.mp4?code=510257b5017d0c51740e4a9f&dl=1",
                 "server": "Player",
-                "timestamp": 1796139454
+                "timestamp": 1796722724
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26285/classroom-of-the-elite-S4-E1-720p.mp4?code=63a96e6f99af4c630396c97d",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26285/classroom-of-the-elite-S4-E1-720p.mp4?code=63a96e6f99af4c630396c97d&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26690/classroom-of-the-elite-S4-E1-720p.mp4?code=eba4338439f3d24e7dd86438",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26690/classroom-of-the-elite-S4-E1-720p.mp4?code=eba4338439f3d24e7dd86438&dl=1",
                 "server": "Player",
-                "timestamp": 1796139454
+                "timestamp": 1796722724
               }
             },
             "server2": {}
@@ -42243,22 +42268,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26334/classroom-of-the-elite-S4-E2-1080p.mp4?code=25aeb9fdf9b0b94c6326c68e",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26334/classroom-of-the-elite-S4-E2-1080p.mp4?code=25aeb9fdf9b0b94c6326c68e&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26694/classroom-of-the-elite-S4-E2-1080p.mp4?code=fedbc432a95ba517ffd43c7f",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26694/classroom-of-the-elite-S4-E2-1080p.mp4?code=fedbc432a95ba517ffd43c7f&dl=1",
                 "server": "Player",
-                "timestamp": 1796230709
+                "timestamp": 1796722728
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26332/classroom-of-the-elite-S4-E2-480p.mp4?code=9b6c64d7062be263710ea4c2",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26332/classroom-of-the-elite-S4-E2-480p.mp4?code=9b6c64d7062be263710ea4c2&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26692/classroom-of-the-elite-S4-E2-480p.mp4?code=ee467acad92833ed8247dc4f",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26692/classroom-of-the-elite-S4-E2-480p.mp4?code=ee467acad92833ed8247dc4f&dl=1",
                 "server": "Player",
-                "timestamp": 1796230708
+                "timestamp": 1796722728
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26333/classroom-of-the-elite-S4-E2-720p.mp4?code=70609a9eebed7e40e530ea77",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26333/classroom-of-the-elite-S4-E2-720p.mp4?code=70609a9eebed7e40e530ea77&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26693/classroom-of-the-elite-S4-E2-720p.mp4?code=6e78e6f723e9933eac666742",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26693/classroom-of-the-elite-S4-E2-720p.mp4?code=6e78e6f723e9933eac666742&dl=1",
                 "server": "Player",
-                "timestamp": 1796230709
+                "timestamp": 1796722728
               }
             },
             "server2": {}
@@ -42272,22 +42297,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26424/classroom-of-the-elite-S4-E3-1080p.mp4?code=a94c0480948150aae3e689c0",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26424/classroom-of-the-elite-S4-E3-1080p.mp4?code=a94c0480948150aae3e689c0&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26697/classroom-of-the-elite-S4-E3-1080p.mp4?code=53e32c073217777a92394a5f",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26697/classroom-of-the-elite-S4-E3-1080p.mp4?code=53e32c073217777a92394a5f&dl=1",
                 "server": "Player",
-                "timestamp": 1796317999
+                "timestamp": 1796722733
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26422/classroom-of-the-elite-S4-E3-480p.mp4?code=5b318e6229f0b279435d9d2f",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26422/classroom-of-the-elite-S4-E3-480p.mp4?code=5b318e6229f0b279435d9d2f&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26695/classroom-of-the-elite-S4-E3-480p.mp4?code=1feb151d0ed15519d2fc365b",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26695/classroom-of-the-elite-S4-E3-480p.mp4?code=1feb151d0ed15519d2fc365b&dl=1",
                 "server": "Player",
-                "timestamp": 1796317998
+                "timestamp": 1796722733
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26423/classroom-of-the-elite-S4-E3-720p.mp4?code=68da72f621647c59b4b038d1",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26423/classroom-of-the-elite-S4-E3-720p.mp4?code=68da72f621647c59b4b038d1&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26696/classroom-of-the-elite-S4-E3-720p.mp4?code=c3bfd50423832d466a670fae",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26696/classroom-of-the-elite-S4-E3-720p.mp4?code=c3bfd50423832d466a670fae&dl=1",
                 "server": "Player",
-                "timestamp": 1796317999
+                "timestamp": 1796722733
               }
             },
             "server2": {}
@@ -42301,22 +42326,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26442/classroom-of-the-elite-S4-E4-1080p.mp4?code=621c2b6ea67eb58b15a20021",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26442/classroom-of-the-elite-S4-E4-1080p.mp4?code=621c2b6ea67eb58b15a20021&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26709/classroom-of-the-elite-S4-E4-1080p.mp4?code=550f734d7a0c54cf165be493",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26709/classroom-of-the-elite-S4-E4-1080p.mp4?code=550f734d7a0c54cf165be493&dl=1",
                 "server": "Player",
-                "timestamp": 1796406693
+                "timestamp": 1796722851
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26441/classroom-of-the-elite-S4-E4-480p.mp4?code=a4019770e5b3a99b798bd1ef",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26441/classroom-of-the-elite-S4-E4-480p.mp4?code=a4019770e5b3a99b798bd1ef&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26698/classroom-of-the-elite-S4-E4-480p.mp4?code=b8d294c3a9997679934e9438",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26698/classroom-of-the-elite-S4-E4-480p.mp4?code=b8d294c3a9997679934e9438&dl=1",
                 "server": "Player",
-                "timestamp": 1796406693
+                "timestamp": 1796722851
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26443/classroom-of-the-elite-S4-E4-720p.mp4?code=2a297cab0015d9b2eb2b0d18",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26443/classroom-of-the-elite-S4-E4-720p.mp4?code=2a297cab0015d9b2eb2b0d18&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26699/classroom-of-the-elite-S4-E4-720p.mp4?code=d0cc65d4f6c5f239c67b7c74",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26699/classroom-of-the-elite-S4-E4-720p.mp4?code=d0cc65d4f6c5f239c67b7c74&dl=1",
                 "server": "Player",
-                "timestamp": 1796406693
+                "timestamp": 1796722851
               }
             },
             "server2": {}
@@ -42330,22 +42355,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26466/classroom-of-the-elite-S4-E5-1080p.mp4?code=8f6bae9bcafb8f9d960910d0",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26466/classroom-of-the-elite-S4-E5-1080p.mp4?code=8f6bae9bcafb8f9d960910d0&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26702/classroom-of-the-elite-S4-E5-1080p.mp4?code=78b690ef03d15a0c50ba6559",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26702/classroom-of-the-elite-S4-E5-1080p.mp4?code=78b690ef03d15a0c50ba6559&dl=1",
                 "server": "Player",
-                "timestamp": 1796526765
+                "timestamp": 1796722740
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26464/classroom-of-the-elite-S4-E5-480p.mp4?code=a7c91783382abc04ccb462c7",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26464/classroom-of-the-elite-S4-E5-480p.mp4?code=a7c91783382abc04ccb462c7&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26700/classroom-of-the-elite-S4-E5-480p.mp4?code=2a89c93acd58036ac162fc51",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26700/classroom-of-the-elite-S4-E5-480p.mp4?code=2a89c93acd58036ac162fc51&dl=1",
                 "server": "Player",
-                "timestamp": 1796526765
+                "timestamp": 1796722740
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26465/classroom-of-the-elite-S4-E5-720p.mp4?code=62a30da5a0ee4302326eb41f",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26465/classroom-of-the-elite-S4-E5-720p.mp4?code=62a30da5a0ee4302326eb41f&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26701/classroom-of-the-elite-S4-E5-720p.mp4?code=1d5e5700627a89b91c87e5d0",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26701/classroom-of-the-elite-S4-E5-720p.mp4?code=1d5e5700627a89b91c87e5d0&dl=1",
                 "server": "Player",
-                "timestamp": 1796526765
+                "timestamp": 1796722740
               }
             },
             "server2": {}
@@ -42359,22 +42384,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26472/classroom-of-the-elite-S4-E6-1080p.mp4?code=dc61041d2f0f8cdb8dc46868",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26472/classroom-of-the-elite-S4-E6-1080p.mp4?code=dc61041d2f0f8cdb8dc46868&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26705/classroom-of-the-elite-S4-E6-1080p.mp4?code=d3f1bbf3cf125b33e8604ae0",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26705/classroom-of-the-elite-S4-E6-1080p.mp4?code=d3f1bbf3cf125b33e8604ae0&dl=1",
                 "server": "Player",
-                "timestamp": 1796572139
+                "timestamp": 1796722745
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26470/classroom-of-the-elite-S4-E6-480p.mp4?code=a0a57244b57b6e7e13e30937",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26470/classroom-of-the-elite-S4-E6-480p.mp4?code=a0a57244b57b6e7e13e30937&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26703/classroom-of-the-elite-S4-E6-480p.mp4?code=7a8464e3c18db10a22d85bab",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26703/classroom-of-the-elite-S4-E6-480p.mp4?code=7a8464e3c18db10a22d85bab&dl=1",
                 "server": "Player",
-                "timestamp": 1796572139
+                "timestamp": 1796722745
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26471/classroom-of-the-elite-S4-E6-720p.mp4?code=902677e04f69230d5abd4867",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26471/classroom-of-the-elite-S4-E6-720p.mp4?code=902677e04f69230d5abd4867&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26704/classroom-of-the-elite-S4-E6-720p.mp4?code=779781a1bda719073d7f721c",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26704/classroom-of-the-elite-S4-E6-720p.mp4?code=779781a1bda719073d7f721c&dl=1",
                 "server": "Player",
-                "timestamp": 1796572139
+                "timestamp": 1796722745
               }
             },
             "server2": {}
@@ -42388,22 +42413,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26496/classroom-of-the-elite-S4-E7-1080p.mp4?code=f8a554671855aca04b8c3afe",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26496/classroom-of-the-elite-S4-E7-1080p.mp4?code=f8a554671855aca04b8c3afe&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26708/classroom-of-the-elite-S4-E7-1080p.mp4?code=3809c80306026651001e031a",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26708/classroom-of-the-elite-S4-E7-1080p.mp4?code=3809c80306026651001e031a&dl=1",
                 "server": "Player",
-                "timestamp": 1796661768
+                "timestamp": 1796722750
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26494/classroom-of-the-elite-S4-E7-480p.mp4?code=ddca40f18b16a0e8efead353",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26494/classroom-of-the-elite-S4-E7-480p.mp4?code=ddca40f18b16a0e8efead353&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26706/classroom-of-the-elite-S4-E7-480p.mp4?code=34f126543753700095573816",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26706/classroom-of-the-elite-S4-E7-480p.mp4?code=34f126543753700095573816&dl=1",
                 "server": "Player",
-                "timestamp": 1796661767
+                "timestamp": 1796722750
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26495/classroom-of-the-elite-S4-E7-720p.mp4?code=ebeb2b211c66f3c592889c26",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26495/classroom-of-the-elite-S4-E7-720p.mp4?code=ebeb2b211c66f3c592889c26&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26707/classroom-of-the-elite-S4-E7-720p.mp4?code=8783e252863c22ad8df4f689",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26707/classroom-of-the-elite-S4-E7-720p.mp4?code=8783e252863c22ad8df4f689&dl=1",
                 "server": "Player",
-                "timestamp": 1796661767
+                "timestamp": 1796722750
               }
             },
             "server2": {}
@@ -102898,22 +102923,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26538/lord-of-mysteries-S1-E1-1080p.mp4?code=3ccc07aecf4c484048a8f26f",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26538/lord-of-mysteries-S1-E1-1080p.mp4?code=3ccc07aecf4c484048a8f26f&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26577/lord-of-mysteries-S1-E1-1080p.mp4?code=6b981d91da7aac0d7e8895fd",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26577/lord-of-mysteries-S1-E1-1080p.mp4?code=6b981d91da7aac0d7e8895fd&dl=1",
                 "server": "Player",
-                "timestamp": 1796699683
+                "timestamp": 1796705519
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26536/lord-of-mysteries-S1-E1-480p.mp4?code=505de0286502d92cdce44c36",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26536/lord-of-mysteries-S1-E1-480p.mp4?code=505de0286502d92cdce44c36&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26575/lord-of-mysteries-S1-E1-480p.mp4?code=778d44558722d72c80a80732",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26575/lord-of-mysteries-S1-E1-480p.mp4?code=778d44558722d72c80a80732&dl=1",
                 "server": "Player",
-                "timestamp": 1796699683
+                "timestamp": 1796705519
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26537/lord-of-mysteries-S1-E1-720p.mp4?code=f91287ebc59113d39b008e49",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26537/lord-of-mysteries-S1-E1-720p.mp4?code=f91287ebc59113d39b008e49&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26576/lord-of-mysteries-S1-E1-720p.mp4?code=306581ec1ab8accfc808d795",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26576/lord-of-mysteries-S1-E1-720p.mp4?code=306581ec1ab8accfc808d795&dl=1",
                 "server": "Player",
-                "timestamp": 1796699683
+                "timestamp": 1796705519
               }
             },
             "server2": {}
@@ -102927,22 +102952,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26541/lord-of-mysteries-S1-E2-1080p.mp4?code=992e358878a95979b5bd4da4",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26541/lord-of-mysteries-S1-E2-1080p.mp4?code=992e358878a95979b5bd4da4&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26580/lord-of-mysteries-S1-E2-1080p.mp4?code=804342c2cef3aa3d063ceb33",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26580/lord-of-mysteries-S1-E2-1080p.mp4?code=804342c2cef3aa3d063ceb33&dl=1",
                 "server": "Player",
-                "timestamp": 1796699687
+                "timestamp": 1796705524
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26539/lord-of-mysteries-S1-E2-480p.mp4?code=bc7b1af99eafaae92de10c90",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26539/lord-of-mysteries-S1-E2-480p.mp4?code=bc7b1af99eafaae92de10c90&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26578/lord-of-mysteries-S1-E2-480p.mp4?code=e09284b5da1b179ab21daff0",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26578/lord-of-mysteries-S1-E2-480p.mp4?code=e09284b5da1b179ab21daff0&dl=1",
                 "server": "Player",
-                "timestamp": 1796699687
+                "timestamp": 1796705524
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26540/lord-of-mysteries-S1-E2-720p.mp4?code=0f7dadfd9c2c767df7675469",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26540/lord-of-mysteries-S1-E2-720p.mp4?code=0f7dadfd9c2c767df7675469&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26579/lord-of-mysteries-S1-E2-720p.mp4?code=6a74ba77fe391c04a5f5e5ff",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26579/lord-of-mysteries-S1-E2-720p.mp4?code=6a74ba77fe391c04a5f5e5ff&dl=1",
                 "server": "Player",
-                "timestamp": 1796699687
+                "timestamp": 1796705524
               }
             },
             "server2": {}
@@ -102956,22 +102981,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26544/lord-of-mysteries-S1-E3-1080p.mp4?code=50f605b1f02b9b4b8cf34616",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26544/lord-of-mysteries-S1-E3-1080p.mp4?code=50f605b1f02b9b4b8cf34616&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26583/lord-of-mysteries-S1-E3-1080p.mp4?code=ae6816a0d827086291c2ee71",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26583/lord-of-mysteries-S1-E3-1080p.mp4?code=ae6816a0d827086291c2ee71&dl=1",
                 "server": "Player",
-                "timestamp": 1796699692
+                "timestamp": 1796705529
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26542/lord-of-mysteries-S1-E3-480p.mp4?code=f19066d9c03b00413dd64b0a",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26542/lord-of-mysteries-S1-E3-480p.mp4?code=f19066d9c03b00413dd64b0a&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26581/lord-of-mysteries-S1-E3-480p.mp4?code=85cb99f367f7d94fc0881522",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26581/lord-of-mysteries-S1-E3-480p.mp4?code=85cb99f367f7d94fc0881522&dl=1",
                 "server": "Player",
-                "timestamp": 1796699691
+                "timestamp": 1796705529
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26543/lord-of-mysteries-S1-E3-720p.mp4?code=9bea3e60188d1475761e3eea",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26543/lord-of-mysteries-S1-E3-720p.mp4?code=9bea3e60188d1475761e3eea&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26582/lord-of-mysteries-S1-E3-720p.mp4?code=d5c9de296668e748b6925fbd",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26582/lord-of-mysteries-S1-E3-720p.mp4?code=d5c9de296668e748b6925fbd&dl=1",
                 "server": "Player",
-                "timestamp": 1796699691
+                "timestamp": 1796705529
               }
             },
             "server2": {}
@@ -102985,22 +103010,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26547/lord-of-mysteries-S1-E4-1080p.mp4?code=c101bce7420f04a6af0ba496",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26547/lord-of-mysteries-S1-E4-1080p.mp4?code=c101bce7420f04a6af0ba496&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26586/lord-of-mysteries-S1-E4-1080p.mp4?code=5003a751dfe37be8afe33de9",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26586/lord-of-mysteries-S1-E4-1080p.mp4?code=5003a751dfe37be8afe33de9&dl=1",
                 "server": "Player",
-                "timestamp": 1796699696
+                "timestamp": 1796705533
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26545/lord-of-mysteries-S1-E4-480p.mp4?code=05bc7aea42533c4179e85793",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26545/lord-of-mysteries-S1-E4-480p.mp4?code=05bc7aea42533c4179e85793&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26584/lord-of-mysteries-S1-E4-480p.mp4?code=1322463a60d2befd4bf6d89d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26584/lord-of-mysteries-S1-E4-480p.mp4?code=1322463a60d2befd4bf6d89d&dl=1",
                 "server": "Player",
-                "timestamp": 1796699696
+                "timestamp": 1796705533
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26546/lord-of-mysteries-S1-E4-720p.mp4?code=b33bb55fbc4ba75aa93c7bf0",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26546/lord-of-mysteries-S1-E4-720p.mp4?code=b33bb55fbc4ba75aa93c7bf0&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26585/lord-of-mysteries-S1-E4-720p.mp4?code=a604fb2cfe37d92ae1f799e0",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26585/lord-of-mysteries-S1-E4-720p.mp4?code=a604fb2cfe37d92ae1f799e0&dl=1",
                 "server": "Player",
-                "timestamp": 1796699696
+                "timestamp": 1796705533
               }
             },
             "server2": {}
@@ -103014,22 +103039,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26550/lord-of-mysteries-S1-E5-1080p.mkv?code=7297af4ea73dd215a69a7248",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26550/lord-of-mysteries-S1-E5-1080p.mkv?code=7297af4ea73dd215a69a7248&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26589/lord-of-mysteries-S1-E5-1080p.mkv?code=0323f06528a95b39d3b85e49",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26589/lord-of-mysteries-S1-E5-1080p.mkv?code=0323f06528a95b39d3b85e49&dl=1",
                 "server": "Player",
-                "timestamp": 1796699700
+                "timestamp": 1796705537
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26548/lord-of-mysteries-S1-E5-480p.mp4?code=5c4c0ddbc242d7b6e9d4f505",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26548/lord-of-mysteries-S1-E5-480p.mp4?code=5c4c0ddbc242d7b6e9d4f505&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26587/lord-of-mysteries-S1-E5-480p.mp4?code=416eb4f08e576e237cfb3721",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26587/lord-of-mysteries-S1-E5-480p.mp4?code=416eb4f08e576e237cfb3721&dl=1",
                 "server": "Player",
-                "timestamp": 1796699700
+                "timestamp": 1796705537
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26549/lord-of-mysteries-S1-E5-720p.mp4?code=b8b324a38c445a82bc27a092",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26549/lord-of-mysteries-S1-E5-720p.mp4?code=b8b324a38c445a82bc27a092&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26588/lord-of-mysteries-S1-E5-720p.mp4?code=be4ea100ba32771644227e57",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26588/lord-of-mysteries-S1-E5-720p.mp4?code=be4ea100ba32771644227e57&dl=1",
                 "server": "Player",
-                "timestamp": 1796699700
+                "timestamp": 1796705537
               }
             },
             "server2": {}
@@ -103043,22 +103068,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26553/lord-of-mysteries-S1-E6-1080p.mkv?code=eb2e1e71e19251164f05157e",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26553/lord-of-mysteries-S1-E6-1080p.mkv?code=eb2e1e71e19251164f05157e&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26592/lord-of-mysteries-S1-E6-1080p.mkv?code=b78789a92b7037fffaa327c3",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26592/lord-of-mysteries-S1-E6-1080p.mkv?code=b78789a92b7037fffaa327c3&dl=1",
                 "server": "Player",
-                "timestamp": 1796699705
+                "timestamp": 1796705542
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26551/lord-of-mysteries-S1-E6-480p.mp4?code=be0419a273c619969f02c926",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26551/lord-of-mysteries-S1-E6-480p.mp4?code=be0419a273c619969f02c926&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26590/lord-of-mysteries-S1-E6-480p.mp4?code=89cff3479b4a0ad830fd7c27",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26590/lord-of-mysteries-S1-E6-480p.mp4?code=89cff3479b4a0ad830fd7c27&dl=1",
                 "server": "Player",
-                "timestamp": 1796699705
+                "timestamp": 1796705541
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26552/lord-of-mysteries-S1-E6-720p.mp4?code=f3c21bf987200cd51011bbd5",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26552/lord-of-mysteries-S1-E6-720p.mp4?code=f3c21bf987200cd51011bbd5&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26591/lord-of-mysteries-S1-E6-720p.mp4?code=f34d1cc087feff55295fc2db",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26591/lord-of-mysteries-S1-E6-720p.mp4?code=f34d1cc087feff55295fc2db&dl=1",
                 "server": "Player",
-                "timestamp": 1796699705
+                "timestamp": 1796705541
               }
             },
             "server2": {}
@@ -103072,22 +103097,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26556/lord-of-mysteries-S1-E7-1080p.mkv?code=4a712ab5b4d10b27b4c40279",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26556/lord-of-mysteries-S1-E7-1080p.mkv?code=4a712ab5b4d10b27b4c40279&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26595/lord-of-mysteries-S1-E7-1080p.mkv?code=1c876eafbf75329cea251d3d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26595/lord-of-mysteries-S1-E7-1080p.mkv?code=1c876eafbf75329cea251d3d&dl=1",
                 "server": "Player",
-                "timestamp": 1796699742
+                "timestamp": 1796705578
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26554/lord-of-mysteries-S1-E7-480p.mp4?code=fd493f1f87f14394b95e071f",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26554/lord-of-mysteries-S1-E7-480p.mp4?code=fd493f1f87f14394b95e071f&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26593/lord-of-mysteries-S1-E7-480p.mp4?code=1038859953cd02e6a23b0a7a",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26593/lord-of-mysteries-S1-E7-480p.mp4?code=1038859953cd02e6a23b0a7a&dl=1",
                 "server": "Player",
-                "timestamp": 1796699742
+                "timestamp": 1796705578
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26555/lord-of-mysteries-S1-E7-720p.mp4?code=0ef497d9ac427e36c53025de",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26555/lord-of-mysteries-S1-E7-720p.mp4?code=0ef497d9ac427e36c53025de&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26594/lord-of-mysteries-S1-E7-720p.mp4?code=41b2eabd7a553842a223aaa1",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26594/lord-of-mysteries-S1-E7-720p.mp4?code=41b2eabd7a553842a223aaa1&dl=1",
                 "server": "Player",
-                "timestamp": 1796699742
+                "timestamp": 1796705578
               }
             },
             "server2": {}
@@ -103101,22 +103126,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26559/lord-of-mysteries-S1-E8-1080p.mkv?code=94ace4e9b28a7d449f0d47c6",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26559/lord-of-mysteries-S1-E8-1080p.mkv?code=94ace4e9b28a7d449f0d47c6&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26598/lord-of-mysteries-S1-E8-1080p.mkv?code=a2f4d58cd3878eae588642db",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26598/lord-of-mysteries-S1-E8-1080p.mkv?code=a2f4d58cd3878eae588642db&dl=1",
                 "server": "Player",
-                "timestamp": 1796699746
+                "timestamp": 1796705582
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26557/lord-of-mysteries-S1-E8-480p.mkv?code=b7e529006fc6941f250f2849",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26557/lord-of-mysteries-S1-E8-480p.mkv?code=b7e529006fc6941f250f2849&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26596/lord-of-mysteries-S1-E8-480p.mkv?code=b3d16716e81c3ba3e066f933",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26596/lord-of-mysteries-S1-E8-480p.mkv?code=b3d16716e81c3ba3e066f933&dl=1",
                 "server": "Player",
-                "timestamp": 1796699746
+                "timestamp": 1796705582
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26558/lord-of-mysteries-S1-E8-720p.mkv?code=67295757d199349cecc24af3",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26558/lord-of-mysteries-S1-E8-720p.mkv?code=67295757d199349cecc24af3&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26597/lord-of-mysteries-S1-E8-720p.mkv?code=c7f91107a4f956557777cb31",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26597/lord-of-mysteries-S1-E8-720p.mkv?code=c7f91107a4f956557777cb31&dl=1",
                 "server": "Player",
-                "timestamp": 1796699746
+                "timestamp": 1796705582
               }
             },
             "server2": {}
@@ -103130,22 +103155,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26562/lord-of-mysteries-S1-E9-1080p.mp4?code=a504296385fd30932954a56d",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26562/lord-of-mysteries-S1-E9-1080p.mp4?code=a504296385fd30932954a56d&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26601/lord-of-mysteries-S1-E9-1080p.mp4?code=84bbf8b95f2cd68e3b4e8687",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26601/lord-of-mysteries-S1-E9-1080p.mp4?code=84bbf8b95f2cd68e3b4e8687&dl=1",
                 "server": "Player",
-                "timestamp": 1796699750
+                "timestamp": 1796705586
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26560/lord-of-mysteries-S1-E9-480p.mp4?code=909253fdd68aa0d2e0911ffd",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26560/lord-of-mysteries-S1-E9-480p.mp4?code=909253fdd68aa0d2e0911ffd&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26599/lord-of-mysteries-S1-E9-480p.mp4?code=c9eaca7b1704958c347e1cb1",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26599/lord-of-mysteries-S1-E9-480p.mp4?code=c9eaca7b1704958c347e1cb1&dl=1",
                 "server": "Player",
-                "timestamp": 1796699750
+                "timestamp": 1796705586
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26561/lord-of-mysteries-S1-E9-720p.mp4?code=00eeff55229acb0c880aa1ef",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26561/lord-of-mysteries-S1-E9-720p.mp4?code=00eeff55229acb0c880aa1ef&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26600/lord-of-mysteries-S1-E9-720p.mp4?code=b216e8cef9f6f09b1e067d17",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26600/lord-of-mysteries-S1-E9-720p.mp4?code=b216e8cef9f6f09b1e067d17&dl=1",
                 "server": "Player",
-                "timestamp": 1796699750
+                "timestamp": 1796705586
               }
             },
             "server2": {}
@@ -103159,22 +103184,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26565/lord-of-mysteries-S1-E10-1080p.mkv?code=8a37847f3b6f31707e8673d1",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26565/lord-of-mysteries-S1-E10-1080p.mkv?code=8a37847f3b6f31707e8673d1&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26604/lord-of-mysteries-S1-E10-1080p.mkv?code=0f2affa11cd59b4aa79c87c3",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26604/lord-of-mysteries-S1-E10-1080p.mkv?code=0f2affa11cd59b4aa79c87c3&dl=1",
                 "server": "Player",
-                "timestamp": 1796699755
+                "timestamp": 1796705590
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26563/lord-of-mysteries-S1-E10-480p.mp4?code=c86ca43c344ddb5388045408",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26563/lord-of-mysteries-S1-E10-480p.mp4?code=c86ca43c344ddb5388045408&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26602/lord-of-mysteries-S1-E10-480p.mp4?code=61030cc96f61f8484530a30a",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26602/lord-of-mysteries-S1-E10-480p.mp4?code=61030cc96f61f8484530a30a&dl=1",
                 "server": "Player",
-                "timestamp": 1796699754
+                "timestamp": 1796705590
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26564/lord-of-mysteries-S1-E10-720p.mp4?code=6b7e4689e12319bcc547897b",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26564/lord-of-mysteries-S1-E10-720p.mp4?code=6b7e4689e12319bcc547897b&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26603/lord-of-mysteries-S1-E10-720p.mp4?code=2b8fef776527903e3cc99723",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26603/lord-of-mysteries-S1-E10-720p.mp4?code=2b8fef776527903e3cc99723&dl=1",
                 "server": "Player",
-                "timestamp": 1796699754
+                "timestamp": 1796705590
               }
             },
             "server2": {}
@@ -103188,22 +103213,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26568/lord-of-mysteries-S1-E11-1080p.mkv?code=f2d016a8011a58a39ec1c142",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26568/lord-of-mysteries-S1-E11-1080p.mkv?code=f2d016a8011a58a39ec1c142&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26607/lord-of-mysteries-S1-E11-1080p.mkv?code=a43963c1bcff8e200226d5dd",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26607/lord-of-mysteries-S1-E11-1080p.mkv?code=a43963c1bcff8e200226d5dd&dl=1",
                 "server": "Player",
-                "timestamp": 1796699759
+                "timestamp": 1796705595
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26566/lord-of-mysteries-S1-E11-480p.mp4?code=8a7075fb97289cf49ee20a3f",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26566/lord-of-mysteries-S1-E11-480p.mp4?code=8a7075fb97289cf49ee20a3f&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26605/lord-of-mysteries-S1-E11-480p.mp4?code=108757f136dbc012e669f78f",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26605/lord-of-mysteries-S1-E11-480p.mp4?code=108757f136dbc012e669f78f&dl=1",
                 "server": "Player",
-                "timestamp": 1796699758
+                "timestamp": 1796705594
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26567/lord-of-mysteries-S1-E11-720p.mp4?code=3636ad8f87bcc1a19373f25c",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26567/lord-of-mysteries-S1-E11-720p.mp4?code=3636ad8f87bcc1a19373f25c&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26606/lord-of-mysteries-S1-E11-720p.mp4?code=2324af6f6b15c1ed47cb5a98",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26606/lord-of-mysteries-S1-E11-720p.mp4?code=2324af6f6b15c1ed47cb5a98&dl=1",
                 "server": "Player",
-                "timestamp": 1796699759
+                "timestamp": 1796705594
               }
             },
             "server2": {}
@@ -103217,22 +103242,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26571/lord-of-mysteries-S1-E12-1080p.mkv?code=47571c92efa1f67c3158400a",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26571/lord-of-mysteries-S1-E12-1080p.mkv?code=47571c92efa1f67c3158400a&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26610/lord-of-mysteries-S1-E12-1080p.mkv?code=6ba2530fd1dcdee823755626",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26610/lord-of-mysteries-S1-E12-1080p.mkv?code=6ba2530fd1dcdee823755626&dl=1",
                 "server": "Player",
-                "timestamp": 1796699763
+                "timestamp": 1796705599
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26569/lord-of-mysteries-S1-E12-480p.mp4?code=acb7e1d8ebaa60b08e3a61ce",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26569/lord-of-mysteries-S1-E12-480p.mp4?code=acb7e1d8ebaa60b08e3a61ce&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26608/lord-of-mysteries-S1-E12-480p.mp4?code=2a36aee42c286605d1820be8",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26608/lord-of-mysteries-S1-E12-480p.mp4?code=2a36aee42c286605d1820be8&dl=1",
                 "server": "Player",
-                "timestamp": 1796699763
+                "timestamp": 1796705599
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26570/lord-of-mysteries-S1-E12-720p.mp4?code=af4326b0041c83de504e5b15",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26570/lord-of-mysteries-S1-E12-720p.mp4?code=af4326b0041c83de504e5b15&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26609/lord-of-mysteries-S1-E12-720p.mp4?code=37145a5004d1c823586c5783",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26609/lord-of-mysteries-S1-E12-720p.mp4?code=37145a5004d1c823586c5783&dl=1",
                 "server": "Player",
-                "timestamp": 1796699763
+                "timestamp": 1796705599
               }
             },
             "server2": {}
@@ -103246,22 +103271,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26574/lord-of-mysteries-S1-E13-1080p.mkv?code=608d8f9631b6f08c793f0752",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26574/lord-of-mysteries-S1-E13-1080p.mkv?code=608d8f9631b6f08c793f0752&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26613/lord-of-mysteries-S1-E13-1080p.mkv?code=8409916234651fe85fef0b7f",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26613/lord-of-mysteries-S1-E13-1080p.mkv?code=8409916234651fe85fef0b7f&dl=1",
                 "server": "Player",
-                "timestamp": 1796699767
+                "timestamp": 1796705603
               },
               "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26572/lord-of-mysteries-S1-E13-480p.mp4?code=f16a2eaf32b05d324db625c5",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26572/lord-of-mysteries-S1-E13-480p.mp4?code=f16a2eaf32b05d324db625c5&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26611/lord-of-mysteries-S1-E13-480p.mp4?code=59c9de218d626454ef236a14",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26611/lord-of-mysteries-S1-E13-480p.mp4?code=59c9de218d626454ef236a14&dl=1",
                 "server": "Player",
-                "timestamp": 1796699767
+                "timestamp": 1796705603
               },
               "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26573/lord-of-mysteries-S1-E13-720p.mkv?code=5f7b587e77f642d5d24d1873",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26573/lord-of-mysteries-S1-E13-720p.mkv?code=5f7b587e77f642d5d24d1873&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26612/lord-of-mysteries-S1-E13-720p.mkv?code=9957e3189b3b0a4303021bca",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26612/lord-of-mysteries-S1-E13-720p.mkv?code=9957e3189b3b0a4303021bca&dl=1",
                 "server": "Player",
-                "timestamp": 1796699767
+                "timestamp": 1796705603
               }
             },
             "server2": {}
@@ -141325,6 +141350,740 @@
                 "timestamp": 1789803444
               }
             }
+          },
+          "audio": {},
+          "subtitles": {}
+        }
+      ]
+    },
+    {
+      "anime_id": "orb-on-the-movement-of-earth",
+      "anime_title": "Orb On The Movement Of Earth",
+      "anime_slug": "orb-on-the-movement-of-earth",
+      "season": 1,
+      "season_key": "S1",
+      "episodes": [
+        {
+          "episode": 1,
+          "episode_key": "E1",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26616/orb-on-the-movement-of-earth-S1-E1-1080p.mp4?code=2d116426410cf785082fbaab",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26616/orb-on-the-movement-of-earth-S1-E1-1080p.mp4?code=2d116426410cf785082fbaab&dl=1",
+                "server": "Player",
+                "timestamp": 1796707296
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26614/orb-on-the-movement-of-earth-S1-E1-480p.mp4?code=2cf46ecd8214eab5072dbad3",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26614/orb-on-the-movement-of-earth-S1-E1-480p.mp4?code=2cf46ecd8214eab5072dbad3&dl=1",
+                "server": "Player",
+                "timestamp": 1796707296
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26615/orb-on-the-movement-of-earth-S1-E1-720p.mp4?code=c5d25194d766b158b07c8b17",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26615/orb-on-the-movement-of-earth-S1-E1-720p.mp4?code=c5d25194d766b158b07c8b17&dl=1",
+                "server": "Player",
+                "timestamp": 1796707296
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 2,
+          "episode_key": "E2",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26619/orb-on-the-movement-of-earth-S1-E2-1080p.mp4?code=63790faed28cfa5551e76432",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26619/orb-on-the-movement-of-earth-S1-E2-1080p.mp4?code=63790faed28cfa5551e76432&dl=1",
+                "server": "Player",
+                "timestamp": 1796707300
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26617/orb-on-the-movement-of-earth-S1-E2-480p.mp4?code=8551cf898c82dd36e5f3b5e4",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26617/orb-on-the-movement-of-earth-S1-E2-480p.mp4?code=8551cf898c82dd36e5f3b5e4&dl=1",
+                "server": "Player",
+                "timestamp": 1796707300
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26618/orb-on-the-movement-of-earth-S1-E2-720p.mp4?code=cd5654ba063da9aaffd2c0af",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26618/orb-on-the-movement-of-earth-S1-E2-720p.mp4?code=cd5654ba063da9aaffd2c0af&dl=1",
+                "server": "Player",
+                "timestamp": 1796707300
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 3,
+          "episode_key": "E3",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26622/orb-on-the-movement-of-earth-S1-E3-1080p.mp4?code=eb5850de79fb30f720f29b67",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26622/orb-on-the-movement-of-earth-S1-E3-1080p.mp4?code=eb5850de79fb30f720f29b67&dl=1",
+                "server": "Player",
+                "timestamp": 1796707304
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26620/orb-on-the-movement-of-earth-S1-E3-480p.mp4?code=e7c0d4503e5344479fa90859",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26620/orb-on-the-movement-of-earth-S1-E3-480p.mp4?code=e7c0d4503e5344479fa90859&dl=1",
+                "server": "Player",
+                "timestamp": 1796707304
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26621/orb-on-the-movement-of-earth-S1-E3-720p.mp4?code=2748166a0d1617a6b76fc6bb",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26621/orb-on-the-movement-of-earth-S1-E3-720p.mp4?code=2748166a0d1617a6b76fc6bb&dl=1",
+                "server": "Player",
+                "timestamp": 1796707304
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 4,
+          "episode_key": "E4",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26625/orb-on-the-movement-of-earth-S1-E4-1080p.mp4?code=ddeadad518b35c80e8b4b185",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26625/orb-on-the-movement-of-earth-S1-E4-1080p.mp4?code=ddeadad518b35c80e8b4b185&dl=1",
+                "server": "Player",
+                "timestamp": 1796707308
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26623/orb-on-the-movement-of-earth-S1-E4-480p.mp4?code=c87b268372cfbae6394d6655",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26623/orb-on-the-movement-of-earth-S1-E4-480p.mp4?code=c87b268372cfbae6394d6655&dl=1",
+                "server": "Player",
+                "timestamp": 1796707308
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26624/orb-on-the-movement-of-earth-S1-E4-720p.mp4?code=2e17a7c3f46d7b4ce0f857ff",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26624/orb-on-the-movement-of-earth-S1-E4-720p.mp4?code=2e17a7c3f46d7b4ce0f857ff&dl=1",
+                "server": "Player",
+                "timestamp": 1796707308
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 5,
+          "episode_key": "E5",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26628/orb-on-the-movement-of-earth-S1-E5-1080p.mp4?code=a70545a9f2c6862429f8caf2",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26628/orb-on-the-movement-of-earth-S1-E5-1080p.mp4?code=a70545a9f2c6862429f8caf2&dl=1",
+                "server": "Player",
+                "timestamp": 1796707313
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26626/orb-on-the-movement-of-earth-S1-E5-480p.mp4?code=8a6374ec3239158dcf3897f8",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26626/orb-on-the-movement-of-earth-S1-E5-480p.mp4?code=8a6374ec3239158dcf3897f8&dl=1",
+                "server": "Player",
+                "timestamp": 1796707312
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26627/orb-on-the-movement-of-earth-S1-E5-720p.mp4?code=35f0c92c945229d33b4e54f6",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26627/orb-on-the-movement-of-earth-S1-E5-720p.mp4?code=35f0c92c945229d33b4e54f6&dl=1",
+                "server": "Player",
+                "timestamp": 1796707312
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 6,
+          "episode_key": "E6",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26631/orb-on-the-movement-of-earth-S1-E6-1080p.mp4?code=834e4dce52b1e37f86fa9006",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26631/orb-on-the-movement-of-earth-S1-E6-1080p.mp4?code=834e4dce52b1e37f86fa9006&dl=1",
+                "server": "Player",
+                "timestamp": 1796707317
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26629/orb-on-the-movement-of-earth-S1-E6-480p.mp4?code=c8ec9a155ed21ff6cc48afca",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26629/orb-on-the-movement-of-earth-S1-E6-480p.mp4?code=c8ec9a155ed21ff6cc48afca&dl=1",
+                "server": "Player",
+                "timestamp": 1796707317
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26630/orb-on-the-movement-of-earth-S1-E6-720p.mp4?code=e50c6db844b9906184d16c6d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26630/orb-on-the-movement-of-earth-S1-E6-720p.mp4?code=e50c6db844b9906184d16c6d&dl=1",
+                "server": "Player",
+                "timestamp": 1796707317
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 7,
+          "episode_key": "E7",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26634/orb-on-the-movement-of-earth-S1-E7-1080p.mp4?code=e43e014adefe2cfa25c2df28",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26634/orb-on-the-movement-of-earth-S1-E7-1080p.mp4?code=e43e014adefe2cfa25c2df28&dl=1",
+                "server": "Player",
+                "timestamp": 1796707355
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26632/orb-on-the-movement-of-earth-S1-E7-480p.mp4?code=caa64bf77bba38b271d00e50",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26632/orb-on-the-movement-of-earth-S1-E7-480p.mp4?code=caa64bf77bba38b271d00e50&dl=1",
+                "server": "Player",
+                "timestamp": 1796707354
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26633/orb-on-the-movement-of-earth-S1-E7-720p.mp4?code=6f837bc2e4bb28b6d09befbf",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26633/orb-on-the-movement-of-earth-S1-E7-720p.mp4?code=6f837bc2e4bb28b6d09befbf&dl=1",
+                "server": "Player",
+                "timestamp": 1796707355
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 8,
+          "episode_key": "E8",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26637/orb-on-the-movement-of-earth-S1-E8-1080p.mp4?code=9ef3272349f3833d9187100a",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26637/orb-on-the-movement-of-earth-S1-E8-1080p.mp4?code=9ef3272349f3833d9187100a&dl=1",
+                "server": "Player",
+                "timestamp": 1796707359
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26635/orb-on-the-movement-of-earth-S1-E8-480p.mp4?code=c4c71017a83960b0ad9f46c7",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26635/orb-on-the-movement-of-earth-S1-E8-480p.mp4?code=c4c71017a83960b0ad9f46c7&dl=1",
+                "server": "Player",
+                "timestamp": 1796707359
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26636/orb-on-the-movement-of-earth-S1-E8-720p.mp4?code=b4397cd19c6add7e168d1591",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26636/orb-on-the-movement-of-earth-S1-E8-720p.mp4?code=b4397cd19c6add7e168d1591&dl=1",
+                "server": "Player",
+                "timestamp": 1796707359
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 9,
+          "episode_key": "E9",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26640/orb-on-the-movement-of-earth-S1-E9-1080p.mp4?code=343bf24b1e2dda2c57af6e7b",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26640/orb-on-the-movement-of-earth-S1-E9-1080p.mp4?code=343bf24b1e2dda2c57af6e7b&dl=1",
+                "server": "Player",
+                "timestamp": 1796707363
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26638/orb-on-the-movement-of-earth-S1-E9-480p.mp4?code=73cf6fdbf9762635b402feab",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26638/orb-on-the-movement-of-earth-S1-E9-480p.mp4?code=73cf6fdbf9762635b402feab&dl=1",
+                "server": "Player",
+                "timestamp": 1796707363
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26639/orb-on-the-movement-of-earth-S1-E9-720p.mp4?code=f530c949f08ee73f22a3c92a",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26639/orb-on-the-movement-of-earth-S1-E9-720p.mp4?code=f530c949f08ee73f22a3c92a&dl=1",
+                "server": "Player",
+                "timestamp": 1796707363
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 10,
+          "episode_key": "E10",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26643/orb-on-the-movement-of-earth-S1-E10-1080p.mp4?code=8c72a6d15a8a6c08fb0f76ed",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26643/orb-on-the-movement-of-earth-S1-E10-1080p.mp4?code=8c72a6d15a8a6c08fb0f76ed&dl=1",
+                "server": "Player",
+                "timestamp": 1796707367
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26641/orb-on-the-movement-of-earth-S1-E10-480p.mp4?code=c6e21c1dcc96a1c6d796135a",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26641/orb-on-the-movement-of-earth-S1-E10-480p.mp4?code=c6e21c1dcc96a1c6d796135a&dl=1",
+                "server": "Player",
+                "timestamp": 1796707367
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26642/orb-on-the-movement-of-earth-S1-E10-720p.mp4?code=457b6e55d4e53140dc1330e0",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26642/orb-on-the-movement-of-earth-S1-E10-720p.mp4?code=457b6e55d4e53140dc1330e0&dl=1",
+                "server": "Player",
+                "timestamp": 1796707367
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 11,
+          "episode_key": "E11",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26646/orb-on-the-movement-of-earth-S1-E11-1080p.mp4?code=3a4596bf72cebc9d231ac1a7",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26646/orb-on-the-movement-of-earth-S1-E11-1080p.mp4?code=3a4596bf72cebc9d231ac1a7&dl=1",
+                "server": "Player",
+                "timestamp": 1796707371
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26644/orb-on-the-movement-of-earth-S1-E11-480p.mp4?code=83a6d0d7ea100ca3e329b2a4",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26644/orb-on-the-movement-of-earth-S1-E11-480p.mp4?code=83a6d0d7ea100ca3e329b2a4&dl=1",
+                "server": "Player",
+                "timestamp": 1796707371
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26645/orb-on-the-movement-of-earth-S1-E11-720p.mp4?code=377b95b78570c7b951d5576e",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26645/orb-on-the-movement-of-earth-S1-E11-720p.mp4?code=377b95b78570c7b951d5576e&dl=1",
+                "server": "Player",
+                "timestamp": 1796707371
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 12,
+          "episode_key": "E12",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26649/orb-on-the-movement-of-earth-S1-E12-1080p.mp4?code=a5365c642d00baa24e7971de",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26649/orb-on-the-movement-of-earth-S1-E12-1080p.mp4?code=a5365c642d00baa24e7971de&dl=1",
+                "server": "Player",
+                "timestamp": 1796707376
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26647/orb-on-the-movement-of-earth-S1-E12-480p.mp4?code=63cc13e4bad4105f99f3e616",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26647/orb-on-the-movement-of-earth-S1-E12-480p.mp4?code=63cc13e4bad4105f99f3e616&dl=1",
+                "server": "Player",
+                "timestamp": 1796707375
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26648/orb-on-the-movement-of-earth-S1-E12-720p.mp4?code=5c768b97bae67b8f4b8d1106",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26648/orb-on-the-movement-of-earth-S1-E12-720p.mp4?code=5c768b97bae67b8f4b8d1106&dl=1",
+                "server": "Player",
+                "timestamp": 1796707375
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 13,
+          "episode_key": "E13",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26652/orb-on-the-movement-of-earth-S1-E13-1080p.mp4?code=e2725df0b052b2001d4dcf2e",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26652/orb-on-the-movement-of-earth-S1-E13-1080p.mp4?code=e2725df0b052b2001d4dcf2e&dl=1",
+                "server": "Player",
+                "timestamp": 1796707380
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26650/orb-on-the-movement-of-earth-S1-E13-480p.mp4?code=e305da7dd6f60738e684f023",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26650/orb-on-the-movement-of-earth-S1-E13-480p.mp4?code=e305da7dd6f60738e684f023&dl=1",
+                "server": "Player",
+                "timestamp": 1796707380
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26651/orb-on-the-movement-of-earth-S1-E13-720p.mp4?code=37b0b584c6274c729d95ecdc",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26651/orb-on-the-movement-of-earth-S1-E13-720p.mp4?code=37b0b584c6274c729d95ecdc&dl=1",
+                "server": "Player",
+                "timestamp": 1796707380
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 14,
+          "episode_key": "E14",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26655/orb-on-the-movement-of-earth-S1-E14-1080p.mp4?code=07a45e8ef6191fdb02c46316",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26655/orb-on-the-movement-of-earth-S1-E14-1080p.mp4?code=07a45e8ef6191fdb02c46316&dl=1",
+                "server": "Player",
+                "timestamp": 1796707418
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26653/orb-on-the-movement-of-earth-S1-E14-480p.mp4?code=bd4809377a03f148f644b736",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26653/orb-on-the-movement-of-earth-S1-E14-480p.mp4?code=bd4809377a03f148f644b736&dl=1",
+                "server": "Player",
+                "timestamp": 1796707417
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26654/orb-on-the-movement-of-earth-S1-E14-720p.mp4?code=d10f982cd12de05f3ea90e47",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26654/orb-on-the-movement-of-earth-S1-E14-720p.mp4?code=d10f982cd12de05f3ea90e47&dl=1",
+                "server": "Player",
+                "timestamp": 1796707417
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 15,
+          "episode_key": "E15",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26658/orb-on-the-movement-of-earth-S1-E15-1080p.mp4?code=37f2e180553798d6b394d6e0",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26658/orb-on-the-movement-of-earth-S1-E15-1080p.mp4?code=37f2e180553798d6b394d6e0&dl=1",
+                "server": "Player",
+                "timestamp": 1796707422
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26656/orb-on-the-movement-of-earth-S1-E15-480p.mp4?code=f8ea50097000f2de8c2121ab",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26656/orb-on-the-movement-of-earth-S1-E15-480p.mp4?code=f8ea50097000f2de8c2121ab&dl=1",
+                "server": "Player",
+                "timestamp": 1796707422
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26657/orb-on-the-movement-of-earth-S1-E15-720p.mp4?code=6a3fda1e041c405a88301646",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26657/orb-on-the-movement-of-earth-S1-E15-720p.mp4?code=6a3fda1e041c405a88301646&dl=1",
+                "server": "Player",
+                "timestamp": 1796707422
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 16,
+          "episode_key": "E16",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26661/orb-on-the-movement-of-earth-S1-E16-1080p.mp4?code=3b39a171b85b33ffa80b81e6",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26661/orb-on-the-movement-of-earth-S1-E16-1080p.mp4?code=3b39a171b85b33ffa80b81e6&dl=1",
+                "server": "Player",
+                "timestamp": 1796707426
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26659/orb-on-the-movement-of-earth-S1-E16-480p.mp4?code=497ee422fc7f817040c4e0b6",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26659/orb-on-the-movement-of-earth-S1-E16-480p.mp4?code=497ee422fc7f817040c4e0b6&dl=1",
+                "server": "Player",
+                "timestamp": 1796707426
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26660/orb-on-the-movement-of-earth-S1-E16-720p.mp4?code=1c6e7f0660b66034c9ec7b64",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26660/orb-on-the-movement-of-earth-S1-E16-720p.mp4?code=1c6e7f0660b66034c9ec7b64&dl=1",
+                "server": "Player",
+                "timestamp": 1796707426
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 17,
+          "episode_key": "E17",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26664/orb-on-the-movement-of-earth-S1-E17-1080p.mkv?code=0991de930dc61415a69f036c",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26664/orb-on-the-movement-of-earth-S1-E17-1080p.mkv?code=0991de930dc61415a69f036c&dl=1",
+                "server": "Player",
+                "timestamp": 1796707430
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26662/orb-on-the-movement-of-earth-S1-E17-480p.mkv?code=a689a621a429c4616decebe7",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26662/orb-on-the-movement-of-earth-S1-E17-480p.mkv?code=a689a621a429c4616decebe7&dl=1",
+                "server": "Player",
+                "timestamp": 1796707430
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26663/orb-on-the-movement-of-earth-S1-E17-720p.mkv?code=317a41ee97e6b75e1690c6f5",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26663/orb-on-the-movement-of-earth-S1-E17-720p.mkv?code=317a41ee97e6b75e1690c6f5&dl=1",
+                "server": "Player",
+                "timestamp": 1796707430
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 18,
+          "episode_key": "E18",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26667/orb-on-the-movement-of-earth-S1-E18-1080p.mkv?code=59589d6fa923870d93c41099",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26667/orb-on-the-movement-of-earth-S1-E18-1080p.mkv?code=59589d6fa923870d93c41099&dl=1",
+                "server": "Player",
+                "timestamp": 1796707434
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26665/orb-on-the-movement-of-earth-S1-E18-480p.mkv?code=7987c7a1c0d6f6cdd4f94f47",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26665/orb-on-the-movement-of-earth-S1-E18-480p.mkv?code=7987c7a1c0d6f6cdd4f94f47&dl=1",
+                "server": "Player",
+                "timestamp": 1796707434
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26666/orb-on-the-movement-of-earth-S1-E18-720p.mkv?code=75febfcfad4e5348c2c5f1b1",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26666/orb-on-the-movement-of-earth-S1-E18-720p.mkv?code=75febfcfad4e5348c2c5f1b1&dl=1",
+                "server": "Player",
+                "timestamp": 1796707434
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 19,
+          "episode_key": "E19",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26670/orb-on-the-movement-of-earth-S1-E19-1080p.mkv?code=3c43962a8a4fb9cc0b8ecc75",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26670/orb-on-the-movement-of-earth-S1-E19-1080p.mkv?code=3c43962a8a4fb9cc0b8ecc75&dl=1",
+                "server": "Player",
+                "timestamp": 1796707439
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26668/orb-on-the-movement-of-earth-S1-E19-480p.mkv?code=30b0ef909973c8229db39bb0",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26668/orb-on-the-movement-of-earth-S1-E19-480p.mkv?code=30b0ef909973c8229db39bb0&dl=1",
+                "server": "Player",
+                "timestamp": 1796707439
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26669/orb-on-the-movement-of-earth-S1-E19-720p.mkv?code=93d1c27646b0d21f27af5818",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26669/orb-on-the-movement-of-earth-S1-E19-720p.mkv?code=93d1c27646b0d21f27af5818&dl=1",
+                "server": "Player",
+                "timestamp": 1796707439
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 20,
+          "episode_key": "E20",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26673/orb-on-the-movement-of-earth-S1-E20-1080p.mkv?code=4e35d0791cc403e3738a0875",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26673/orb-on-the-movement-of-earth-S1-E20-1080p.mkv?code=4e35d0791cc403e3738a0875&dl=1",
+                "server": "Player",
+                "timestamp": 1796707443
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26671/orb-on-the-movement-of-earth-S1-E20-480p.mkv?code=eaff355f6f5d59ac82372db4",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26671/orb-on-the-movement-of-earth-S1-E20-480p.mkv?code=eaff355f6f5d59ac82372db4&dl=1",
+                "server": "Player",
+                "timestamp": 1796707443
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26672/orb-on-the-movement-of-earth-S1-E20-720p.mkv?code=800c7817e40d9742f4965130",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26672/orb-on-the-movement-of-earth-S1-E20-720p.mkv?code=800c7817e40d9742f4965130&dl=1",
+                "server": "Player",
+                "timestamp": 1796707443
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 21,
+          "episode_key": "E21",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26676/orb-on-the-movement-of-earth-S1-E21-1080p.mkv?code=41939929df66452a60551feb",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26676/orb-on-the-movement-of-earth-S1-E21-1080p.mkv?code=41939929df66452a60551feb&dl=1",
+                "server": "Player",
+                "timestamp": 1796707481
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26674/orb-on-the-movement-of-earth-S1-E21-480p.mkv?code=dd85c9dd61cf733828b22995",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26674/orb-on-the-movement-of-earth-S1-E21-480p.mkv?code=dd85c9dd61cf733828b22995&dl=1",
+                "server": "Player",
+                "timestamp": 1796707480
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26675/orb-on-the-movement-of-earth-S1-E21-720p.mkv?code=998d261d473000532c9e955c",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26675/orb-on-the-movement-of-earth-S1-E21-720p.mkv?code=998d261d473000532c9e955c&dl=1",
+                "server": "Player",
+                "timestamp": 1796707480
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 22,
+          "episode_key": "E22",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26679/orb-on-the-movement-of-earth-S1-E22-1080p.mkv?code=2e16fc4218d31915a6add554",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26679/orb-on-the-movement-of-earth-S1-E22-1080p.mkv?code=2e16fc4218d31915a6add554&dl=1",
+                "server": "Player",
+                "timestamp": 1796707486
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26677/orb-on-the-movement-of-earth-S1-E22-480p.mkv?code=1623f26e7f2bb2382be68c71",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26677/orb-on-the-movement-of-earth-S1-E22-480p.mkv?code=1623f26e7f2bb2382be68c71&dl=1",
+                "server": "Player",
+                "timestamp": 1796707485
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26678/orb-on-the-movement-of-earth-S1-E22-720p.mkv?code=9ca82b27a5de39b7b6d14c64",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26678/orb-on-the-movement-of-earth-S1-E22-720p.mkv?code=9ca82b27a5de39b7b6d14c64&dl=1",
+                "server": "Player",
+                "timestamp": 1796707486
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 23,
+          "episode_key": "E23",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26682/orb-on-the-movement-of-earth-S1-E23-1080p.mkv?code=1f3eb5edc1a9dfff97bc736a",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26682/orb-on-the-movement-of-earth-S1-E23-1080p.mkv?code=1f3eb5edc1a9dfff97bc736a&dl=1",
+                "server": "Player",
+                "timestamp": 1796707490
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26680/orb-on-the-movement-of-earth-S1-E23-480p.mkv?code=4bf4a8c71de88bec2aa75d02",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26680/orb-on-the-movement-of-earth-S1-E23-480p.mkv?code=4bf4a8c71de88bec2aa75d02&dl=1",
+                "server": "Player",
+                "timestamp": 1796707490
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26681/orb-on-the-movement-of-earth-S1-E23-720p.mkv?code=7285f572cf4c8dc4b6803f65",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26681/orb-on-the-movement-of-earth-S1-E23-720p.mkv?code=7285f572cf4c8dc4b6803f65&dl=1",
+                "server": "Player",
+                "timestamp": 1796707490
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 24,
+          "episode_key": "E24",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26685/orb-on-the-movement-of-earth-S1-E24-1080p.mkv?code=5fb03b90587e74940c28fdc9",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26685/orb-on-the-movement-of-earth-S1-E24-1080p.mkv?code=5fb03b90587e74940c28fdc9&dl=1",
+                "server": "Player",
+                "timestamp": 1796707494
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26683/orb-on-the-movement-of-earth-S1-E24-480p.mkv?code=bc4623db02abf817f5ad1e55",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26683/orb-on-the-movement-of-earth-S1-E24-480p.mkv?code=bc4623db02abf817f5ad1e55&dl=1",
+                "server": "Player",
+                "timestamp": 1796707494
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26684/orb-on-the-movement-of-earth-S1-E24-720p.mkv?code=3186c00c435090ccb2861a0b",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26684/orb-on-the-movement-of-earth-S1-E24-720p.mkv?code=3186c00c435090ccb2861a0b&dl=1",
+                "server": "Player",
+                "timestamp": 1796707494
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 25,
+          "episode_key": "E25",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26688/orb-on-the-movement-of-earth-S1-E25-1080p.mkv?code=a88de137abde2964853f194e",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26688/orb-on-the-movement-of-earth-S1-E25-1080p.mkv?code=a88de137abde2964853f194e&dl=1",
+                "server": "Player",
+                "timestamp": 1796707498
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26686/orb-on-the-movement-of-earth-S1-E25-480p.mkv?code=091c774d18c978591649dfba",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26686/orb-on-the-movement-of-earth-S1-E25-480p.mkv?code=091c774d18c978591649dfba&dl=1",
+                "server": "Player",
+                "timestamp": 1796707498
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26687/orb-on-the-movement-of-earth-S1-E25-720p.mkv?code=d94668f21395b7df570f5f73",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26687/orb-on-the-movement-of-earth-S1-E25-720p.mkv?code=d94668f21395b7df570f5f73&dl=1",
+                "server": "Player",
+                "timestamp": 1796707498
+              }
+            },
+            "server2": {}
           },
           "audio": {},
           "subtitles": {}
@@ -205207,6 +205966,15 @@
   ],
   "sync_history": [
     {
+      "id": 1796742724009,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 320,
+      "movies": 246,
+      "episodeGroups": 378,
+      "timestamp": "2026-12-08T15:12:04.009Z"
+    },
+    {
       "id": 1796702216979,
       "source": "AnimeVerse",
       "status": "success",
@@ -205531,5 +206299,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-12-08T03:56:56.979Z"
+  "updated_at": "2026-12-08T15:12:04.009Z"
 }
