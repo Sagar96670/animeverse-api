@@ -42381,6 +42381,35 @@
           },
           "audio": {},
           "subtitles": {}
+        },
+        {
+          "episode": 7,
+          "episode_key": "E7",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26496/classroom-of-the-elite-S4-E7-1080p.mp4?code=f8a554671855aca04b8c3afe",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26496/classroom-of-the-elite-S4-E7-1080p.mp4?code=f8a554671855aca04b8c3afe&dl=1",
+                "server": "Player",
+                "timestamp": 1796661768
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26494/classroom-of-the-elite-S4-E7-480p.mp4?code=ddca40f18b16a0e8efead353",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26494/classroom-of-the-elite-S4-E7-480p.mp4?code=ddca40f18b16a0e8efead353&dl=1",
+                "server": "Player",
+                "timestamp": 1796661767
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26495/classroom-of-the-elite-S4-E7-720p.mp4?code=ebeb2b211c66f3c592889c26",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26495/classroom-of-the-elite-S4-E7-720p.mp4?code=ebeb2b211c66f3c592889c26&dl=1",
+                "server": "Player",
+                "timestamp": 1796661767
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
         }
       ]
     },
@@ -102869,22 +102898,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19726/lord-of-mysteries-S1-E1-1080p.mp4?code=08df9bf8ddbfdd164dbb1bf0",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19726/lord-of-mysteries-S1-E1-1080p.mp4?code=08df9bf8ddbfdd164dbb1bf0&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26538/lord-of-mysteries-S1-E1-1080p.mp4?code=3ccc07aecf4c484048a8f26f",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26538/lord-of-mysteries-S1-E1-1080p.mp4?code=3ccc07aecf4c484048a8f26f&dl=1",
                 "server": "Player",
-                "timestamp": 1789015898
+                "timestamp": 1796699683
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19724/lord-of-mysteries-S1-E1-480p.mp4?code=06183098b3144ce4bfbd8b8b",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19724/lord-of-mysteries-S1-E1-480p.mp4?code=06183098b3144ce4bfbd8b8b&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26536/lord-of-mysteries-S1-E1-480p.mp4?code=505de0286502d92cdce44c36",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26536/lord-of-mysteries-S1-E1-480p.mp4?code=505de0286502d92cdce44c36&dl=1",
                 "server": "Player",
-                "timestamp": 1789015898
+                "timestamp": 1796699683
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19725/lord-of-mysteries-S1-E1-720p.mp4?code=4765b664db135d18d59c3ec7",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19725/lord-of-mysteries-S1-E1-720p.mp4?code=4765b664db135d18d59c3ec7&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26537/lord-of-mysteries-S1-E1-720p.mp4?code=f91287ebc59113d39b008e49",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26537/lord-of-mysteries-S1-E1-720p.mp4?code=f91287ebc59113d39b008e49&dl=1",
                 "server": "Player",
-                "timestamp": 1789015898
+                "timestamp": 1796699683
               }
             },
             "server2": {}
@@ -102898,22 +102927,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19729/lord-of-mysteries-S1-E2-1080p.mp4?code=2c7d03b2db03b2ca732ad2dc",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19729/lord-of-mysteries-S1-E2-1080p.mp4?code=2c7d03b2db03b2ca732ad2dc&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26541/lord-of-mysteries-S1-E2-1080p.mp4?code=992e358878a95979b5bd4da4",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26541/lord-of-mysteries-S1-E2-1080p.mp4?code=992e358878a95979b5bd4da4&dl=1",
                 "server": "Player",
-                "timestamp": 1789015904
+                "timestamp": 1796699687
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19727/lord-of-mysteries-S1-E2-480p.mp4?code=422cb6e611c6d1ea39a4f735",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19727/lord-of-mysteries-S1-E2-480p.mp4?code=422cb6e611c6d1ea39a4f735&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26539/lord-of-mysteries-S1-E2-480p.mp4?code=bc7b1af99eafaae92de10c90",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26539/lord-of-mysteries-S1-E2-480p.mp4?code=bc7b1af99eafaae92de10c90&dl=1",
                 "server": "Player",
-                "timestamp": 1789015904
+                "timestamp": 1796699687
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19728/lord-of-mysteries-S1-E2-720p.mp4?code=16536bb40df47834c97154f1",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19728/lord-of-mysteries-S1-E2-720p.mp4?code=16536bb40df47834c97154f1&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26540/lord-of-mysteries-S1-E2-720p.mp4?code=0f7dadfd9c2c767df7675469",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26540/lord-of-mysteries-S1-E2-720p.mp4?code=0f7dadfd9c2c767df7675469&dl=1",
                 "server": "Player",
-                "timestamp": 1789015904
+                "timestamp": 1796699687
               }
             },
             "server2": {}
@@ -102927,22 +102956,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19732/lord-of-mysteries-S1-E3-1080p.mp4?code=530232040b3dad4cb4c60e9a",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19732/lord-of-mysteries-S1-E3-1080p.mp4?code=530232040b3dad4cb4c60e9a&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26544/lord-of-mysteries-S1-E3-1080p.mp4?code=50f605b1f02b9b4b8cf34616",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26544/lord-of-mysteries-S1-E3-1080p.mp4?code=50f605b1f02b9b4b8cf34616&dl=1",
                 "server": "Player",
-                "timestamp": 1789015910
+                "timestamp": 1796699692
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19730/lord-of-mysteries-S1-E3-480p.mp4?code=b08b89ab9f29a74e60fe0796",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19730/lord-of-mysteries-S1-E3-480p.mp4?code=b08b89ab9f29a74e60fe0796&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26542/lord-of-mysteries-S1-E3-480p.mp4?code=f19066d9c03b00413dd64b0a",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26542/lord-of-mysteries-S1-E3-480p.mp4?code=f19066d9c03b00413dd64b0a&dl=1",
                 "server": "Player",
-                "timestamp": 1789015910
+                "timestamp": 1796699691
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19731/lord-of-mysteries-S1-E3-720p.mp4?code=a1e78410546a6b3a899e7393",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19731/lord-of-mysteries-S1-E3-720p.mp4?code=a1e78410546a6b3a899e7393&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26543/lord-of-mysteries-S1-E3-720p.mp4?code=9bea3e60188d1475761e3eea",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26543/lord-of-mysteries-S1-E3-720p.mp4?code=9bea3e60188d1475761e3eea&dl=1",
                 "server": "Player",
-                "timestamp": 1789015910
+                "timestamp": 1796699691
               }
             },
             "server2": {}
@@ -102956,22 +102985,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19735/lord-of-mysteries-S1-E4-1080p.mp4?code=d494879567b1a755455f1f81",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19735/lord-of-mysteries-S1-E4-1080p.mp4?code=d494879567b1a755455f1f81&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26547/lord-of-mysteries-S1-E4-1080p.mp4?code=c101bce7420f04a6af0ba496",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26547/lord-of-mysteries-S1-E4-1080p.mp4?code=c101bce7420f04a6af0ba496&dl=1",
                 "server": "Player",
-                "timestamp": 1789015916
+                "timestamp": 1796699696
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19733/lord-of-mysteries-S1-E4-480p.mp4?code=140071bf46d5ea59bd739d9a",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19733/lord-of-mysteries-S1-E4-480p.mp4?code=140071bf46d5ea59bd739d9a&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26545/lord-of-mysteries-S1-E4-480p.mp4?code=05bc7aea42533c4179e85793",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26545/lord-of-mysteries-S1-E4-480p.mp4?code=05bc7aea42533c4179e85793&dl=1",
                 "server": "Player",
-                "timestamp": 1789015915
+                "timestamp": 1796699696
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19734/lord-of-mysteries-S1-E4-720p.mp4?code=1d4b944904e90ba17a0f2a57",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19734/lord-of-mysteries-S1-E4-720p.mp4?code=1d4b944904e90ba17a0f2a57&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26546/lord-of-mysteries-S1-E4-720p.mp4?code=b33bb55fbc4ba75aa93c7bf0",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26546/lord-of-mysteries-S1-E4-720p.mp4?code=b33bb55fbc4ba75aa93c7bf0&dl=1",
                 "server": "Player",
-                "timestamp": 1789015916
+                "timestamp": 1796699696
               }
             },
             "server2": {}
@@ -102985,22 +103014,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19738/lord-of-mysteries-S1-E5-1080p.mkv?code=2bd930e0dd477f5d7b6317ab",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19738/lord-of-mysteries-S1-E5-1080p.mkv?code=2bd930e0dd477f5d7b6317ab&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26550/lord-of-mysteries-S1-E5-1080p.mkv?code=7297af4ea73dd215a69a7248",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26550/lord-of-mysteries-S1-E5-1080p.mkv?code=7297af4ea73dd215a69a7248&dl=1",
                 "server": "Player",
-                "timestamp": 1789015922
+                "timestamp": 1796699700
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19736/lord-of-mysteries-S1-E5-480p.mp4?code=757a71d62197fa39a58a1916",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19736/lord-of-mysteries-S1-E5-480p.mp4?code=757a71d62197fa39a58a1916&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26548/lord-of-mysteries-S1-E5-480p.mp4?code=5c4c0ddbc242d7b6e9d4f505",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26548/lord-of-mysteries-S1-E5-480p.mp4?code=5c4c0ddbc242d7b6e9d4f505&dl=1",
                 "server": "Player",
-                "timestamp": 1789015921
+                "timestamp": 1796699700
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19737/lord-of-mysteries-S1-E5-720p.mp4?code=abb4f08b75d402477b134c9a",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19737/lord-of-mysteries-S1-E5-720p.mp4?code=abb4f08b75d402477b134c9a&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26549/lord-of-mysteries-S1-E5-720p.mp4?code=b8b324a38c445a82bc27a092",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26549/lord-of-mysteries-S1-E5-720p.mp4?code=b8b324a38c445a82bc27a092&dl=1",
                 "server": "Player",
-                "timestamp": 1789015921
+                "timestamp": 1796699700
               }
             },
             "server2": {}
@@ -103014,22 +103043,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19741/lord-of-mysteries-S1-E6-1080p.mkv?code=108b8b77e9f41ca43cc2fcc2",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19741/lord-of-mysteries-S1-E6-1080p.mkv?code=108b8b77e9f41ca43cc2fcc2&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26553/lord-of-mysteries-S1-E6-1080p.mkv?code=eb2e1e71e19251164f05157e",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26553/lord-of-mysteries-S1-E6-1080p.mkv?code=eb2e1e71e19251164f05157e&dl=1",
                 "server": "Player",
-                "timestamp": 1789015927
+                "timestamp": 1796699705
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19739/lord-of-mysteries-S1-E6-480p.mp4?code=f33db6175145504170a9c6c1",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19739/lord-of-mysteries-S1-E6-480p.mp4?code=f33db6175145504170a9c6c1&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26551/lord-of-mysteries-S1-E6-480p.mp4?code=be0419a273c619969f02c926",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26551/lord-of-mysteries-S1-E6-480p.mp4?code=be0419a273c619969f02c926&dl=1",
                 "server": "Player",
-                "timestamp": 1789015927
+                "timestamp": 1796699705
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19740/lord-of-mysteries-S1-E6-720p.mp4?code=b116bedcf4a09e1d2e337c75",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19740/lord-of-mysteries-S1-E6-720p.mp4?code=b116bedcf4a09e1d2e337c75&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26552/lord-of-mysteries-S1-E6-720p.mp4?code=f3c21bf987200cd51011bbd5",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26552/lord-of-mysteries-S1-E6-720p.mp4?code=f3c21bf987200cd51011bbd5&dl=1",
                 "server": "Player",
-                "timestamp": 1789015927
+                "timestamp": 1796699705
               }
             },
             "server2": {}
@@ -103043,22 +103072,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19744/lord-of-mysteries-S1-E7-1080p.mkv?code=771e921ad38a746bc3712a4f",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19744/lord-of-mysteries-S1-E7-1080p.mkv?code=771e921ad38a746bc3712a4f&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26556/lord-of-mysteries-S1-E7-1080p.mkv?code=4a712ab5b4d10b27b4c40279",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26556/lord-of-mysteries-S1-E7-1080p.mkv?code=4a712ab5b4d10b27b4c40279&dl=1",
                 "server": "Player",
-                "timestamp": 1789015957
+                "timestamp": 1796699742
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19742/lord-of-mysteries-S1-E7-480p.mp4?code=c65b1c431bb0bd827c0abac7",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19742/lord-of-mysteries-S1-E7-480p.mp4?code=c65b1c431bb0bd827c0abac7&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26554/lord-of-mysteries-S1-E7-480p.mp4?code=fd493f1f87f14394b95e071f",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26554/lord-of-mysteries-S1-E7-480p.mp4?code=fd493f1f87f14394b95e071f&dl=1",
                 "server": "Player",
-                "timestamp": 1789015957
+                "timestamp": 1796699742
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19743/lord-of-mysteries-S1-E7-720p.mp4?code=800be2ce0661edb63d35e5ca",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19743/lord-of-mysteries-S1-E7-720p.mp4?code=800be2ce0661edb63d35e5ca&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26555/lord-of-mysteries-S1-E7-720p.mp4?code=0ef497d9ac427e36c53025de",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26555/lord-of-mysteries-S1-E7-720p.mp4?code=0ef497d9ac427e36c53025de&dl=1",
                 "server": "Player",
-                "timestamp": 1789015957
+                "timestamp": 1796699742
               }
             },
             "server2": {}
@@ -103072,22 +103101,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19747/lord-of-mysteries-S1-E8-1080p.mkv?code=8855940c65a9a82fda0aef31",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19747/lord-of-mysteries-S1-E8-1080p.mkv?code=8855940c65a9a82fda0aef31&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26559/lord-of-mysteries-S1-E8-1080p.mkv?code=94ace4e9b28a7d449f0d47c6",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26559/lord-of-mysteries-S1-E8-1080p.mkv?code=94ace4e9b28a7d449f0d47c6&dl=1",
                 "server": "Player",
-                "timestamp": 1789015973
+                "timestamp": 1796699746
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19745/lord-of-mysteries-S1-E8-480p.mkv?code=4977f35e29ebefba12b69283",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19745/lord-of-mysteries-S1-E8-480p.mkv?code=4977f35e29ebefba12b69283&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26557/lord-of-mysteries-S1-E8-480p.mkv?code=b7e529006fc6941f250f2849",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26557/lord-of-mysteries-S1-E8-480p.mkv?code=b7e529006fc6941f250f2849&dl=1",
                 "server": "Player",
-                "timestamp": 1789015973
+                "timestamp": 1796699746
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19746/lord-of-mysteries-S1-E8-720p.mkv?code=04e8f067bc01ca0189c508e5",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19746/lord-of-mysteries-S1-E8-720p.mkv?code=04e8f067bc01ca0189c508e5&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26558/lord-of-mysteries-S1-E8-720p.mkv?code=67295757d199349cecc24af3",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26558/lord-of-mysteries-S1-E8-720p.mkv?code=67295757d199349cecc24af3&dl=1",
                 "server": "Player",
-                "timestamp": 1789015973
+                "timestamp": 1796699746
               }
             },
             "server2": {}
@@ -103101,22 +103130,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19750/lord-of-mysteries-S1-E9-1080p.mp4?code=b627d46c2d94581ba4552b85",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19750/lord-of-mysteries-S1-E9-1080p.mp4?code=b627d46c2d94581ba4552b85&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26562/lord-of-mysteries-S1-E9-1080p.mp4?code=a504296385fd30932954a56d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26562/lord-of-mysteries-S1-E9-1080p.mp4?code=a504296385fd30932954a56d&dl=1",
                 "server": "Player",
-                "timestamp": 1789016010
+                "timestamp": 1796699750
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19748/lord-of-mysteries-S1-E9-480p.mp4?code=6373240484b54edf0c4fe0fc",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19748/lord-of-mysteries-S1-E9-480p.mp4?code=6373240484b54edf0c4fe0fc&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26560/lord-of-mysteries-S1-E9-480p.mp4?code=909253fdd68aa0d2e0911ffd",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26560/lord-of-mysteries-S1-E9-480p.mp4?code=909253fdd68aa0d2e0911ffd&dl=1",
                 "server": "Player",
-                "timestamp": 1789016010
+                "timestamp": 1796699750
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19749/lord-of-mysteries-S1-E9-720p.mp4?code=dfb9828f29d9ddeaf2704320",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19749/lord-of-mysteries-S1-E9-720p.mp4?code=dfb9828f29d9ddeaf2704320&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26561/lord-of-mysteries-S1-E9-720p.mp4?code=00eeff55229acb0c880aa1ef",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26561/lord-of-mysteries-S1-E9-720p.mp4?code=00eeff55229acb0c880aa1ef&dl=1",
                 "server": "Player",
-                "timestamp": 1789016010
+                "timestamp": 1796699750
               }
             },
             "server2": {}
@@ -103130,22 +103159,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19753/lord-of-mysteries-S1-E10-1080p.mkv?code=76fbffce6388f15bd39f23cc",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19753/lord-of-mysteries-S1-E10-1080p.mkv?code=76fbffce6388f15bd39f23cc&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26565/lord-of-mysteries-S1-E10-1080p.mkv?code=8a37847f3b6f31707e8673d1",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26565/lord-of-mysteries-S1-E10-1080p.mkv?code=8a37847f3b6f31707e8673d1&dl=1",
                 "server": "Player",
-                "timestamp": 1789016016
+                "timestamp": 1796699755
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19751/lord-of-mysteries-S1-E10-480p.mp4?code=fcdc1a3df7b69a48994af7f8",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19751/lord-of-mysteries-S1-E10-480p.mp4?code=fcdc1a3df7b69a48994af7f8&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26563/lord-of-mysteries-S1-E10-480p.mp4?code=c86ca43c344ddb5388045408",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26563/lord-of-mysteries-S1-E10-480p.mp4?code=c86ca43c344ddb5388045408&dl=1",
                 "server": "Player",
-                "timestamp": 1789016015
+                "timestamp": 1796699754
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19752/lord-of-mysteries-S1-E10-720p.mp4?code=bb1d21a356c24e86e56ce82b",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19752/lord-of-mysteries-S1-E10-720p.mp4?code=bb1d21a356c24e86e56ce82b&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26564/lord-of-mysteries-S1-E10-720p.mp4?code=6b7e4689e12319bcc547897b",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26564/lord-of-mysteries-S1-E10-720p.mp4?code=6b7e4689e12319bcc547897b&dl=1",
                 "server": "Player",
-                "timestamp": 1789016016
+                "timestamp": 1796699754
               }
             },
             "server2": {}
@@ -103159,22 +103188,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19756/lord-of-mysteries-S1-E11-1080p.mkv?code=df162ad158bca006d5e17de0",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19756/lord-of-mysteries-S1-E11-1080p.mkv?code=df162ad158bca006d5e17de0&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26568/lord-of-mysteries-S1-E11-1080p.mkv?code=f2d016a8011a58a39ec1c142",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26568/lord-of-mysteries-S1-E11-1080p.mkv?code=f2d016a8011a58a39ec1c142&dl=1",
                 "server": "Player",
-                "timestamp": 1789016022
+                "timestamp": 1796699759
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19754/lord-of-mysteries-S1-E11-480p.mp4?code=fb08213b8bc252796c7f0a29",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19754/lord-of-mysteries-S1-E11-480p.mp4?code=fb08213b8bc252796c7f0a29&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26566/lord-of-mysteries-S1-E11-480p.mp4?code=8a7075fb97289cf49ee20a3f",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26566/lord-of-mysteries-S1-E11-480p.mp4?code=8a7075fb97289cf49ee20a3f&dl=1",
                 "server": "Player",
-                "timestamp": 1789016022
+                "timestamp": 1796699758
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19755/lord-of-mysteries-S1-E11-720p.mp4?code=eef9ede28ffde0b55b146437",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19755/lord-of-mysteries-S1-E11-720p.mp4?code=eef9ede28ffde0b55b146437&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26567/lord-of-mysteries-S1-E11-720p.mp4?code=3636ad8f87bcc1a19373f25c",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26567/lord-of-mysteries-S1-E11-720p.mp4?code=3636ad8f87bcc1a19373f25c&dl=1",
                 "server": "Player",
-                "timestamp": 1789016022
+                "timestamp": 1796699759
               }
             },
             "server2": {}
@@ -103188,22 +103217,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19759/lord-of-mysteries-S1-E12-1080p.mkv?code=83a805a9bae9ccebcb0a7f6b",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19759/lord-of-mysteries-S1-E12-1080p.mkv?code=83a805a9bae9ccebcb0a7f6b&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26571/lord-of-mysteries-S1-E12-1080p.mkv?code=47571c92efa1f67c3158400a",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26571/lord-of-mysteries-S1-E12-1080p.mkv?code=47571c92efa1f67c3158400a&dl=1",
                 "server": "Player",
-                "timestamp": 1789016028
+                "timestamp": 1796699763
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19757/lord-of-mysteries-S1-E12-480p.mp4?code=e58f80c6373a99e924cecf0d",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19757/lord-of-mysteries-S1-E12-480p.mp4?code=e58f80c6373a99e924cecf0d&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26569/lord-of-mysteries-S1-E12-480p.mp4?code=acb7e1d8ebaa60b08e3a61ce",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26569/lord-of-mysteries-S1-E12-480p.mp4?code=acb7e1d8ebaa60b08e3a61ce&dl=1",
                 "server": "Player",
-                "timestamp": 1789016027
+                "timestamp": 1796699763
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19758/lord-of-mysteries-S1-E12-720p.mp4?code=b9cdeb28de3a692776bd03c8",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19758/lord-of-mysteries-S1-E12-720p.mp4?code=b9cdeb28de3a692776bd03c8&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26570/lord-of-mysteries-S1-E12-720p.mp4?code=af4326b0041c83de504e5b15",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26570/lord-of-mysteries-S1-E12-720p.mp4?code=af4326b0041c83de504e5b15&dl=1",
                 "server": "Player",
-                "timestamp": 1789016028
+                "timestamp": 1796699763
               }
             },
             "server2": {}
@@ -103217,109 +103246,22 @@
           "sources": {
             "server1": {
               "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19762/lord-of-mysteries-S1-E13-1080p.mkv?code=7eba49caa3269c5525b1d887",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19762/lord-of-mysteries-S1-E13-1080p.mkv?code=7eba49caa3269c5525b1d887&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26574/lord-of-mysteries-S1-E13-1080p.mkv?code=608d8f9631b6f08c793f0752",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26574/lord-of-mysteries-S1-E13-1080p.mkv?code=608d8f9631b6f08c793f0752&dl=1",
                 "server": "Player",
-                "timestamp": 1789016033
+                "timestamp": 1796699767
               },
               "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19760/lord-of-mysteries-S1-E13-480p.mp4?code=8bc237c2107e740b28f83c13",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19760/lord-of-mysteries-S1-E13-480p.mp4?code=8bc237c2107e740b28f83c13&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26572/lord-of-mysteries-S1-E13-480p.mp4?code=f16a2eaf32b05d324db625c5",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26572/lord-of-mysteries-S1-E13-480p.mp4?code=f16a2eaf32b05d324db625c5&dl=1",
                 "server": "Player",
-                "timestamp": 1789016033
+                "timestamp": 1796699767
               },
               "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19761/lord-of-mysteries-S1-E13-720p.mkv?code=8c8245feb2724ee8fe5857c3",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19761/lord-of-mysteries-S1-E13-720p.mkv?code=8c8245feb2724ee8fe5857c3&dl=1",
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26573/lord-of-mysteries-S1-E13-720p.mkv?code=5f7b587e77f642d5d24d1873",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26573/lord-of-mysteries-S1-E13-720p.mkv?code=5f7b587e77f642d5d24d1873&dl=1",
                 "server": "Player",
-                "timestamp": 1789016033
-              }
-            },
-            "server2": {}
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 14,
-          "episode_key": "E14",
-          "sources": {
-            "server1": {
-              "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19765/lord-of-mysteries-S1-E14-1080p.mkv?code=06511270a9ff70adf416a2d0",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19765/lord-of-mysteries-S1-E14-1080p.mkv?code=06511270a9ff70adf416a2d0&dl=1",
-                "server": "Player",
-                "timestamp": 1789016177
-              },
-              "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19763/lord-of-mysteries-S1-E14-480p.mkv?code=ab36b05d8601dc3608d3fab8",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19763/lord-of-mysteries-S1-E14-480p.mkv?code=ab36b05d8601dc3608d3fab8&dl=1",
-                "server": "Player",
-                "timestamp": 1789016176
-              },
-              "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19764/lord-of-mysteries-S1-E14-720p.mkv?code=b90131126bc1a68f9279d3ff",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19764/lord-of-mysteries-S1-E14-720p.mkv?code=b90131126bc1a68f9279d3ff&dl=1",
-                "server": "Player",
-                "timestamp": 1789016176
-              }
-            },
-            "server2": {}
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 15,
-          "episode_key": "E15",
-          "sources": {
-            "server1": {
-              "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19768/lord-of-mysteries-S1-E15-1080p.mkv?code=eb82c311bcaa9ea4c2f11204",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19768/lord-of-mysteries-S1-E15-1080p.mkv?code=eb82c311bcaa9ea4c2f11204&dl=1",
-                "server": "Player",
-                "timestamp": 1789016182
-              },
-              "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19766/lord-of-mysteries-S1-E15-480p.mkv?code=5ab74fef96309db7b3b07dd7",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19766/lord-of-mysteries-S1-E15-480p.mkv?code=5ab74fef96309db7b3b07dd7&dl=1",
-                "server": "Player",
-                "timestamp": 1789016182
-              },
-              "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19767/lord-of-mysteries-S1-E15-720p.mkv?code=fe25e39947559487893b224e",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19767/lord-of-mysteries-S1-E15-720p.mkv?code=fe25e39947559487893b224e&dl=1",
-                "server": "Player",
-                "timestamp": 1789016182
-              }
-            },
-            "server2": {}
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 16,
-          "episode_key": "E16",
-          "sources": {
-            "server1": {
-              "1080p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19771/lord-of-mysteries-S1-E16-1080p.mkv?code=5e3c523fde41676c5eae9cde",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19771/lord-of-mysteries-S1-E16-1080p.mkv?code=5e3c523fde41676c5eae9cde&dl=1",
-                "server": "Player",
-                "timestamp": 1789016188
-              },
-              "480p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19769/lord-of-mysteries-S1-E16-480p.mkv?code=bece065b9c1322cb3a648a94",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19769/lord-of-mysteries-S1-E16-480p.mkv?code=bece065b9c1322cb3a648a94&dl=1",
-                "server": "Player",
-                "timestamp": 1789016188
-              },
-              "720p": {
-                "url": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19770/lord-of-mysteries-S1-E16-720p.mkv?code=ef8ded1ee08292e2264e2895",
-                "download": "https://royal-snowflake-61cf.ayushkum099766.workers.dev/animeverse/dl/19770/lord-of-mysteries-S1-E16-720p.mkv?code=ef8ded1ee08292e2264e2895&dl=1",
-                "server": "Player",
-                "timestamp": 1789016188
+                "timestamp": 1796699767
               }
             },
             "server2": {}
@@ -143980,6 +143922,35 @@
                 "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26276/psyren-S1-E5-720p.mkv?code=318f9572df7d02f6a5cd5fe3&dl=1",
                 "server": "Player",
                 "timestamp": 1796137260
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
+        },
+        {
+          "episode": 6,
+          "episode_key": "E6",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26493/psyren-S1-E6-1080p.mp4?code=00e3f15f69f995c78fce036a",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26493/psyren-S1-E6-1080p.mp4?code=00e3f15f69f995c78fce036a&dl=1",
+                "server": "Player",
+                "timestamp": 1796661712
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26491/psyren-S1-E6-480p.mp4?code=aedbc9f38550fdded395839d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26491/psyren-S1-E6-480p.mp4?code=aedbc9f38550fdded395839d&dl=1",
+                "server": "Player",
+                "timestamp": 1796661712
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26492/psyren-S1-E6-720p.mp4?code=055da258b5ded5a537473260",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26492/psyren-S1-E6-720p.mp4?code=055da258b5ded5a537473260&dl=1",
+                "server": "Player",
+                "timestamp": 1796661712
               }
             },
             "server2": {}
@@ -205236,6 +205207,15 @@
   ],
   "sync_history": [
     {
+      "id": 1796702216979,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 319,
+      "movies": 245,
+      "episodeGroups": 377,
+      "timestamp": "2026-12-08T03:56:56.979Z"
+    },
+    {
       "id": 1796595186740,
       "source": "AnimeVerse",
       "status": "success",
@@ -205551,5 +205531,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-12-06T22:13:06.739Z"
+  "updated_at": "2026-12-08T03:56:56.979Z"
 }
