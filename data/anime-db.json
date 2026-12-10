@@ -42464,6 +42464,35 @@
           },
           "audio": {},
           "subtitles": {}
+        },
+        {
+          "episode": 9,
+          "episode_key": "E9",
+          "sources": {
+            "server1": {
+              "1080p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/27009/classroom-of-the-elite-S4-E9-1080p.mp4?code=94a34f13c5a5801f7bf06d1e",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/27009/classroom-of-the-elite-S4-E9-1080p.mp4?code=94a34f13c5a5801f7bf06d1e&dl=1",
+                "server": "Player",
+                "timestamp": 1796835878
+              },
+              "480p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/27007/classroom-of-the-elite-S4-E9-480p.mp4?code=9365cbe0fe5b8a9017ccc387",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/27007/classroom-of-the-elite-S4-E9-480p.mp4?code=9365cbe0fe5b8a9017ccc387&dl=1",
+                "server": "Player",
+                "timestamp": 1796835878
+              },
+              "720p": {
+                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/27008/classroom-of-the-elite-S4-E9-720p.mp4?code=144d1d1ea7714f135692a35d",
+                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/27008/classroom-of-the-elite-S4-E9-720p.mp4?code=144d1d1ea7714f135692a35d&dl=1",
+                "server": "Player",
+                "timestamp": 1796835878
+              }
+            },
+            "server2": {}
+          },
+          "audio": {},
+          "subtitles": {}
         }
       ]
     },
@@ -206091,6 +206120,15 @@
   ],
   "sync_history": [
     {
+      "id": 1796876613609,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 320,
+      "movies": 246,
+      "episodeGroups": 378,
+      "timestamp": "2026-12-10T04:23:33.609Z"
+    },
+    {
       "id": 1796821783859,
       "source": "AnimeVerse",
       "status": "success",
@@ -206442,5 +206480,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-12-09T13:09:43.858Z"
+  "updated_at": "2026-12-10T04:23:33.609Z"
 }
