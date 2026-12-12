@@ -2112,6 +2112,21 @@
       "category": "latest"
     },
     {
+      "id": "lost-in-starlight",
+      "title": "Lost In Starlight",
+      "slug": "lost-in-starlight",
+      "poster": "https://image.tmdb.org/t/p/w780/scEwqkSld9wCZ4IjM84HDGh6F1G.jpg",
+      "synopsis": "",
+      "genre": "",
+      "rating": "7.4",
+      "year": null,
+      "episode_count": 0,
+      "subDub": "hindi_dub",
+      "addedAt": 1797040659651,
+      "source": "AnimeVerse",
+      "category": "movie"
+    },
+    {
       "id": "love-unseen-beneath-the-clear-sky",
       "title": "Love Unseen Beneath The Clear Sky",
       "slug": "love-unseen-beneath-the-clear-sky",
@@ -5761,6 +5776,16 @@
       "language": null,
       "rating": "7.5",
       "timestamp": 1789015177569,
+      "source": "AnimeVerse"
+    },
+    {
+      "id": "lost-in-starlight",
+      "title": "Lost In Starlight",
+      "poster": "https://image.tmdb.org/t/p/w780/scEwqkSld9wCZ4IjM84HDGh6F1G.jpg",
+      "category": "movie",
+      "language": "hindi_dub",
+      "rating": "7.4",
+      "timestamp": 1797040659651,
       "source": "AnimeVerse"
     },
     {
@@ -206120,6 +206145,15 @@
   ],
   "sync_history": [
     {
+      "id": 1797046457364,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 321,
+      "movies": 247,
+      "episodeGroups": 378,
+      "timestamp": "2026-12-12T03:34:17.364Z"
+    },
+    {
       "id": 1796932731056,
       "source": "AnimeVerse",
       "status": "success",
@@ -206489,5 +206523,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-12-10T19:58:51.056Z"
+  "updated_at": "2026-12-12T03:34:17.364Z"
 }
