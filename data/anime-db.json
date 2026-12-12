@@ -2412,6 +2412,21 @@
       "category": "latest"
     },
     {
+      "id": "orange",
+      "title": "Orange",
+      "slug": "orange",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/549/1372646.jpg",
+      "synopsis": "",
+      "genre": "",
+      "rating": "7.2",
+      "year": null,
+      "episode_count": 0,
+      "subDub": "hindi_dub",
+      "addedAt": 1797051775831,
+      "source": "AnimeVerse",
+      "category": "movie"
+    },
+    {
       "id": "orb-on-the-movement-of-earth",
       "title": "Orb On The Movement Of Earth",
       "slug": "orb-on-the-movement-of-earth",
@@ -3385,6 +3400,21 @@
       "addedAt": 1783765795614,
       "source": "AnimeVerse",
       "category": "latest"
+    },
+    {
+      "id": "tunnel-to-summer-the-exit-of-goodbye",
+      "title": "Tunnel To Summer The Exit Of Goodbye",
+      "slug": "tunnel-to-summer-the-exit-of-goodbye",
+      "poster": "https://image.tmdb.org/t/p/w780/5AGA6pbBKXZTI8k1c6odx30JuQR.jpg",
+      "synopsis": "",
+      "genre": "",
+      "rating": "7.7",
+      "year": null,
+      "episode_count": 0,
+      "subDub": "hindi_dub",
+      "addedAt": 1797052025268,
+      "source": "AnimeVerse",
+      "category": "movie"
     },
     {
       "id": "viral-hit",
@@ -6029,6 +6059,16 @@
       "source": "AnimeVerse"
     },
     {
+      "id": "orange",
+      "title": "Orange",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/549/1372646.jpg",
+      "category": "movie",
+      "language": "hindi_dub",
+      "rating": "7.2",
+      "timestamp": 1797051775831,
+      "source": "AnimeVerse"
+    },
+    {
       "id": "orb-on-the-movement-of-earth",
       "title": "Orb On The Movement Of Earth",
       "poster": "https://image.tmdb.org/t/p/w780/crV1eBtpI5F4nlMwzrBrh4zZuFV.jpg",
@@ -6726,6 +6766,16 @@
       "language": null,
       "rating": "7.5",
       "timestamp": 1783765795614,
+      "source": "AnimeVerse"
+    },
+    {
+      "id": "tunnel-to-summer-the-exit-of-goodbye",
+      "title": "Tunnel To Summer The Exit Of Goodbye",
+      "poster": "https://image.tmdb.org/t/p/w780/5AGA6pbBKXZTI8k1c6odx30JuQR.jpg",
+      "category": "movie",
+      "language": "hindi_dub",
+      "rating": "7.7",
+      "timestamp": 1797052025268,
       "source": "AnimeVerse"
     },
     {
@@ -206145,6 +206195,15 @@
   ],
   "sync_history": [
     {
+      "id": 1797102769416,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 323,
+      "movies": 249,
+      "episodeGroups": 378,
+      "timestamp": "2026-12-12T19:12:49.416Z"
+    },
+    {
       "id": 1797046457364,
       "source": "AnimeVerse",
       "status": "success",
@@ -206523,5 +206582,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-12-12T03:34:17.364Z"
+  "updated_at": "2026-12-12T19:12:49.416Z"
 }
