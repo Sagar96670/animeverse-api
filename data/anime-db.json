@@ -2907,6 +2907,21 @@
       "category": "suggestion"
     },
     {
+      "id": "that-time-i-got-reincarnated-as-a-slime-the-movie-tears-of-the-azure-sea",
+      "title": "That Time I Got Reincarnated as a Slime the Movie Tears of the Azure Sea",
+      "slug": "that-time-i-got-reincarnated-as-a-slime-the-movie-tears-of-the-azure-sea",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYzdlYTUxMTgtNTAyYi00ZjcwLWIzOTctOTU0MTQzNjIwOTYyXkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+      "synopsis": "",
+      "genre": "",
+      "rating": "6.2",
+      "year": null,
+      "episode_count": 0,
+      "subDub": "hindi_dub",
+      "addedAt": 1797183987644,
+      "source": "AnimeVerse",
+      "category": "movie"
+    },
+    {
       "id": "the-100-girlfriends-who-really-really-really-really-really-love-you",
       "title": "The 100 Girlfriends Who Really Really Really Really Really Love You",
       "slug": "the-100-girlfriends-who-really-really-really-really-really-love-you",
@@ -6416,6 +6431,16 @@
       "language": null,
       "rating": 8.13,
       "timestamp": 1781575768357,
+      "source": "AnimeVerse"
+    },
+    {
+      "id": "that-time-i-got-reincarnated-as-a-slime-the-movie-tears-of-the-azure-sea",
+      "title": "That Time I Got Reincarnated as a Slime the Movie Tears of the Azure Sea",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYzdlYTUxMTgtNTAyYi00ZjcwLWIzOTctOTU0MTQzNjIwOTYyXkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+      "category": "movie",
+      "language": "hindi_dub",
+      "rating": "6.2",
+      "timestamp": 1797183987644,
       "source": "AnimeVerse"
     },
     {
@@ -206195,6 +206220,15 @@
   ],
   "sync_history": [
     {
+      "id": 1797206301184,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 324,
+      "movies": 250,
+      "episodeGroups": 378,
+      "timestamp": "2026-12-13T23:58:21.184Z"
+    },
+    {
       "id": 1797102769416,
       "source": "AnimeVerse",
       "status": "success",
@@ -206582,5 +206616,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-12-12T19:12:49.416Z"
+  "updated_at": "2026-12-13T23:58:21.184Z"
 }
