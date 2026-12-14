@@ -1962,6 +1962,21 @@
       "category": "latest"
     },
     {
+      "id": "kiteretsu",
+      "title": "Kiteretsu",
+      "slug": "kiteretsu",
+      "poster": "https://image.tmdb.org/t/p/w780/3UoNmOT7E7o7FcGmzTMmcw1WGGU.jpg",
+      "synopsis": "",
+      "genre": "",
+      "rating": "7.9",
+      "year": null,
+      "episode_count": 0,
+      "subDub": "hindi_dub",
+      "addedAt": 1797240843287,
+      "source": "AnimeVerse",
+      "category": "latest"
+    },
+    {
       "id": "konosuba-gods-blessing-on-this-wonderful-world",
       "title": "KonoSuba Gods Blessing On This Wonderful World",
       "slug": "konosuba-gods-blessing-on-this-wonderful-world",
@@ -5721,6 +5736,16 @@
       "language": null,
       "rating": 6.68,
       "timestamp": 1778246426559,
+      "source": "AnimeVerse"
+    },
+    {
+      "id": "kiteretsu",
+      "title": "Kiteretsu",
+      "poster": "https://image.tmdb.org/t/p/w780/3UoNmOT7E7o7FcGmzTMmcw1WGGU.jpg",
+      "category": "latest",
+      "language": "hindi_dub",
+      "rating": "7.9",
+      "timestamp": 1797240843287,
       "source": "AnimeVerse"
     },
     {
@@ -206220,6 +206245,15 @@
   ],
   "sync_history": [
     {
+      "id": 1797253702761,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 325,
+      "movies": 251,
+      "episodeGroups": 378,
+      "timestamp": "2026-12-14T13:08:22.761Z"
+    },
+    {
       "id": 1797206301184,
       "source": "AnimeVerse",
       "status": "success",
@@ -206616,5 +206650,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-12-13T23:58:21.184Z"
+  "updated_at": "2026-12-14T13:08:22.761Z"
 }
