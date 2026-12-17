@@ -2142,6 +2142,21 @@
       "category": "movie"
     },
     {
+      "id": "love-and-lies",
+      "title": "Love And Lies",
+      "slug": "love-and-lies",
+      "poster": "https://media.kitsu.app/anime/poster_images/13257/large.jpg",
+      "synopsis": "",
+      "genre": "",
+      "rating": "6.5",
+      "year": null,
+      "episode_count": 0,
+      "subDub": "fandub",
+      "addedAt": 1797519471606,
+      "source": "AnimeVerse",
+      "category": "latest"
+    },
+    {
       "id": "love-unseen-beneath-the-clear-sky",
       "title": "Love Unseen Beneath The Clear Sky",
       "slug": "love-unseen-beneath-the-clear-sky",
@@ -5856,6 +5871,16 @@
       "language": "hindi_dub",
       "rating": "7.4",
       "timestamp": 1797040659651,
+      "source": "AnimeVerse"
+    },
+    {
+      "id": "love-and-lies",
+      "title": "Love And Lies",
+      "poster": "https://media.kitsu.app/anime/poster_images/13257/large.jpg",
+      "category": "latest",
+      "language": "fandub",
+      "rating": "6.5",
+      "timestamp": 1797519471606,
       "source": "AnimeVerse"
     },
     {
@@ -61000,439 +61025,6 @@
               }
             },
             "server2": {}
-          },
-          "audio": {},
-          "subtitles": {}
-        }
-      ]
-    },
-    {
-      "anime_id": "dragon-ball-super-beerus-remake",
-      "anime_title": "Dragon Ball Super Beerus Remake",
-      "anime_slug": "dragon-ball-super-beerus-remake",
-      "season": 1,
-      "season_key": "S1",
-      "episodes": [
-        {
-          "episode": 1,
-          "episode_key": "E1",
-          "sources": {
-            "server1": {
-              "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/25769/dragon-ball-super-beerus-remake-S1-E1-1080p.mp4?code=12989f2465df7cb74682d194",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/25769/dragon-ball-super-beerus-remake-S1-E1-1080p.mp4?code=12989f2465df7cb74682d194&dl=1",
-                "server": "Player",
-                "timestamp": 1794662960
-              },
-              "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/25767/dragon-ball-super-beerus-remake-S1-E1-480p.mp4?code=14caddd0f819ad49a707eb16",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/25767/dragon-ball-super-beerus-remake-S1-E1-480p.mp4?code=14caddd0f819ad49a707eb16&dl=1",
-                "server": "Player",
-                "timestamp": 1794662959
-              },
-              "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/25768/dragon-ball-super-beerus-remake-S1-E1-720p.mp4?code=b10c347b42c13d90e0931bbd",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/25768/dragon-ball-super-beerus-remake-S1-E1-720p.mp4?code=b10c347b42c13d90e0931bbd&dl=1",
-                "server": "Player",
-                "timestamp": 1794662960
-              }
-            },
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e01-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e01-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794664232
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e01-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e01-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794664156
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e01-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e01-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794664093
-              }
-            }
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 2,
-          "episode_key": "E2",
-          "sources": {
-            "server1": {
-              "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26145/dragon-ball-super-beerus-remake-S1-E2-1080p.mp4?code=7e140be2d0aca372fc759271",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26145/dragon-ball-super-beerus-remake-S1-E2-1080p.mp4?code=7e140be2d0aca372fc759271&dl=1",
-                "server": "Player",
-                "timestamp": 1795708429
-              },
-              "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26143/dragon-ball-super-beerus-remake-S1-E2-480p.mp4?code=84d1549af4dbc9775a3e715f",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26143/dragon-ball-super-beerus-remake-S1-E2-480p.mp4?code=84d1549af4dbc9775a3e715f&dl=1",
-                "server": "Player",
-                "timestamp": 1795708429
-              },
-              "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26144/dragon-ball-super-beerus-remake-S1-E2-720p.mp4?code=c3ae77d8b42df0cc09e8d5ae",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26144/dragon-ball-super-beerus-remake-S1-E2-720p.mp4?code=c3ae77d8b42df0cc09e8d5ae&dl=1",
-                "server": "Player",
-                "timestamp": 1795708429
-              }
-            },
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e02-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e02-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794664425
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e02-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e02-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794664451
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e02-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e02-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794664419
-              }
-            }
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 3,
-          "episode_key": "E3",
-          "sources": {
-            "server1": {
-              "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26142/dragon-ball-super-beerus-remake-S1-E3-1080p.mp4?code=0cead48f3522c15f9b8d5582",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26142/dragon-ball-super-beerus-remake-S1-E3-1080p.mp4?code=0cead48f3522c15f9b8d5582&dl=1",
-                "server": "Player",
-                "timestamp": 1795708415
-              },
-              "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26140/dragon-ball-super-beerus-remake-S1-E3-480p.mp4?code=8ee97519bdf06df1ec8ab14d",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26140/dragon-ball-super-beerus-remake-S1-E3-480p.mp4?code=8ee97519bdf06df1ec8ab14d&dl=1",
-                "server": "Player",
-                "timestamp": 1795708414
-              },
-              "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26141/dragon-ball-super-beerus-remake-S1-E3-720p.mp4?code=a8135220ab9a8f82722eb3b2",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26141/dragon-ball-super-beerus-remake-S1-E3-720p.mp4?code=a8135220ab9a8f82722eb3b2&dl=1",
-                "server": "Player",
-                "timestamp": 1795708415
-              }
-            },
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e03-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e03-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794664967
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e03-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e03-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794664638
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e03-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e03-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794664909
-              }
-            }
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 4,
-          "episode_key": "E4",
-          "sources": {
-            "server1": {
-              "1080p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26421/dragon-ball-super-beerus-remake-S1-E4-1080p.mkv?code=ad362a67d36139490777d1c7",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26421/dragon-ball-super-beerus-remake-S1-E4-1080p.mkv?code=ad362a67d36139490777d1c7&dl=1",
-                "server": "Player",
-                "timestamp": 1796311557
-              },
-              "480p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26419/dragon-ball-super-beerus-remake-S1-E4-480p.mkv?code=e50cab5f0f14ce17404972e9",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26419/dragon-ball-super-beerus-remake-S1-E4-480p.mkv?code=e50cab5f0f14ce17404972e9&dl=1",
-                "server": "Player",
-                "timestamp": 1796311556
-              },
-              "720p": {
-                "url": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26420/dragon-ball-super-beerus-remake-S1-E4-720p.mkv?code=0aa1279d4ec31cbb117237ee",
-                "download": "https://proud-moon-7329.ayushkum099766.workers.dev/animeverse/dl/26420/dragon-ball-super-beerus-remake-S1-E4-720p.mkv?code=0aa1279d4ec31cbb117237ee&dl=1",
-                "server": "Player",
-                "timestamp": 1796311557
-              }
-            },
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e04-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e04-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794665106
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e04-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e04-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794665097
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e04-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e04-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794665099
-              }
-            }
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 5,
-          "episode_key": "E5",
-          "sources": {
-            "server1": {},
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e05-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e05-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794665436
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e05-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e05-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794665304
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e05-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e05-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794665221
-              }
-            }
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 6,
-          "episode_key": "E6",
-          "sources": {
-            "server1": {},
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e06-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e06-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794665604
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e06-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e06-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794665633
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e06-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e06-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794665596
-              }
-            }
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 7,
-          "episode_key": "E7",
-          "sources": {
-            "server1": {},
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e07-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e07-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794666215
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e07-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e07-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794665847
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e07-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e07-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794666007
-              }
-            }
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 8,
-          "episode_key": "E8",
-          "sources": {
-            "server1": {},
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e08-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e08-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794666788
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e08-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e08-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794666420
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e08-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e08-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794666583
-              }
-            }
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 9,
-          "episode_key": "E9",
-          "sources": {
-            "server1": {},
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e09-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e09-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794667407
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e09-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e09-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794667013
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e09-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e09-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794667186
-              }
-            }
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 10,
-          "episode_key": "E10",
-          "sources": {
-            "server1": {},
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e10-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e10-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794667952
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e10-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e10-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794667892
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e10-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e10-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794667819
-              }
-            }
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 11,
-          "episode_key": "E11",
-          "sources": {
-            "server1": {},
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e11-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e11-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794668526
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e11-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e11-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794668453
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e11-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e11-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794668388
-              }
-            }
-          },
-          "audio": {},
-          "subtitles": {}
-        },
-        {
-          "episode": 12,
-          "episode_key": "E12",
-          "sources": {
-            "server1": {},
-            "server2": {
-              "1080p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e12-1080p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e12-1080p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794668843
-              },
-              "480p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e12-480p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e12-480p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794668623
-              },
-              "720p": {
-                "url": "https://streamer.ayushkum099766.workers.dev/watch/dragon-ball-super-beerus-remake-s01e12-720p.mp4",
-                "download": "https://streamer.ayushkum099766.workers.dev/download/dragon-ball-super-beerus-remake-s01e12-720p.mp4",
-                "server": "Server 2",
-                "timestamp": 1794668624
-              }
-            }
           },
           "audio": {},
           "subtitles": {}
@@ -206245,6 +205837,15 @@
   ],
   "sync_history": [
     {
+      "id": 1797522995570,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 326,
+      "movies": 252,
+      "episodeGroups": 377,
+      "timestamp": "2026-12-17T15:56:35.570Z"
+    },
+    {
       "id": 1797253702761,
       "source": "AnimeVerse",
       "status": "success",
@@ -206650,5 +206251,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-12-14T13:08:22.761Z"
+  "updated_at": "2026-12-17T15:56:35.570Z"
 }
