@@ -2847,6 +2847,21 @@
       "category": "latest"
     },
     {
+      "id": "spongebob-squarepants",
+      "title": "Spongebob Squarepants",
+      "slug": "spongebob-squarepants",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/594/1486607.jpg",
+      "synopsis": "",
+      "genre": "",
+      "rating": "8.0",
+      "year": null,
+      "episode_count": 0,
+      "subDub": "hindi_dub",
+      "addedAt": 1797770818078,
+      "source": "AnimeVerse",
+      "category": "completed"
+    },
+    {
       "id": "steel-ball-run-jojo-s-bizarre-adventure",
       "title": "Steel Ball Run JoJo's Bizarre Adventure",
       "slug": "steel-ball-run-jojo-s-bizarre-adventure",
@@ -6346,6 +6361,16 @@
       "language": "hindi_dub",
       "rating": "6.8",
       "timestamp": 1795840407972,
+      "source": "AnimeVerse"
+    },
+    {
+      "id": "spongebob-squarepants",
+      "title": "Spongebob Squarepants",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/594/1486607.jpg",
+      "category": "completed",
+      "language": "hindi_dub",
+      "rating": "8.0",
+      "timestamp": 1797770818078,
       "source": "AnimeVerse"
     },
     {
@@ -202493,6 +202518,15 @@
   ],
   "sync_history": [
     {
+      "id": 1797774090113,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 322,
+      "movies": 255,
+      "episodeGroups": 364,
+      "timestamp": "2026-12-20T13:41:30.113Z"
+    },
+    {
       "id": 1797751808193,
       "source": "AnimeVerse",
       "status": "success",
@@ -202925,5 +202959,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-12-20T07:30:08.192Z"
+  "updated_at": "2026-12-20T13:41:30.113Z"
 }
