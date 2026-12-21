@@ -1632,21 +1632,6 @@
       "category": "latest"
     },
     {
-      "id": "full-clearing-another-world-under-a-goddess-with-zero-believers",
-      "title": "Full Clearing Another World Under A Goddess With Zero Believers",
-      "slug": "full-clearing-another-world-under-a-goddess-with-zero-believers",
-      "poster": "https://image.tmdb.org/t/p/w780/bD0PjbDtwSyt4CpIxvAQLHmNIKu.jpg",
-      "synopsis": "",
-      "genre": "",
-      "rating": "N/A",
-      "year": null,
-      "episode_count": 0,
-      "subDub": "fandub",
-      "addedAt": 1792078161689,
-      "source": "AnimeVerse",
-      "category": "latest"
-    },
-    {
       "id": "gals-cant-be-kind-to-otaku",
       "title": "Gals Cant Be Kind To Otaku",
       "slug": "gals-cant-be-kind-to-otaku",
@@ -1740,14 +1725,14 @@
       "id": "heaven-official-blessing",
       "title": "Heaven Official Blessing",
       "slug": "heaven-official-blessing",
-      "poster": "https://via.placeholder.com/400x600?text=No+Poster",
+      "poster": "https://image.tmdb.org/t/p/w780/4psWk1qJZKXlH78DjZUnvXCwSAM.jpg",
       "synopsis": "",
       "genre": "",
-      "rating": "7.5",
+      "rating": "8.1",
       "year": null,
       "episode_count": 0,
-      "subDub": null,
-      "addedAt": 1784272174187,
+      "subDub": "hindi_dub",
+      "addedAt": 1797836814320,
       "source": "AnimeVerse",
       "category": "latest"
     },
@@ -1885,6 +1870,21 @@
       "addedAt": 1791716536584,
       "source": "AnimeVerse",
       "category": "latest"
+    },
+    {
+      "id": "i-left-my-a-rank-party-to-help-my-former-students-reach-the-dungeon-depths",
+      "title": "I Left My A-rank Party To Help My Former Students Reach The Dungeon Depths",
+      "slug": "i-left-my-a-rank-party-to-help-my-former-students-reach-the-dungeon-depths",
+      "poster": "https://image.tmdb.org/t/p/w780/I0AU52dvJzQptvbmWfVnVBgm75.jpg",
+      "synopsis": "",
+      "genre": "",
+      "rating": "6.4",
+      "year": null,
+      "episode_count": 0,
+      "subDub": "hindi_dub",
+      "addedAt": 1797861556290,
+      "source": "AnimeVerse",
+      "category": "completed"
     },
     {
       "id": "i-made-friends-with-the-second-prettiest-girl-in-my-class",
@@ -2258,21 +2258,6 @@
       "episode_count": 0,
       "subDub": "hindi_dub",
       "addedAt": 1795875888023,
-      "source": "AnimeVerse",
-      "category": "latest"
-    },
-    {
-      "id": "love-unseen-beneath-the-clear-night-sky",
-      "title": "Love Unseen Beneath the Clear Night Sky",
-      "slug": "love-unseen-beneath-the-clear-night-sky",
-      "poster": "https://image.tmdb.org/t/p/w780/orV0LKMAjKZzY1NJVEIwUFjLvWq.jpg",
-      "synopsis": "",
-      "genre": "",
-      "rating": "8.7",
-      "year": null,
-      "episode_count": 0,
-      "subDub": "fandub",
-      "addedAt": 1791270328702,
       "source": "AnimeVerse",
       "category": "latest"
     },
@@ -4377,6 +4362,21 @@
       "category": "anime"
     },
     {
+      "id": "full-clearing-another-world-under-a-goddess-with-zero-believers",
+      "title": "Full Clearing Another World Under A Goddess With Zero Believers",
+      "slug": "full-clearing-another-world-under-a-goddess-with-zero-believers",
+      "poster": null,
+      "synopsis": "",
+      "genre": "",
+      "rating": null,
+      "year": null,
+      "episode_count": 0,
+      "subDub": null,
+      "addedAt": null,
+      "source": "AnimeVerse",
+      "category": "anime"
+    },
+    {
       "id": "hiyku",
       "title": "Hiyku",
       "slug": "hiyku",
@@ -4410,6 +4410,21 @@
       "id": "konosuba-gods-blessing-on-this-wonderful-world-legend-of-cirmson",
       "title": "Konosuba Gods Blessing On This Wonderful World Legend Of Cirmson",
       "slug": "konosuba-gods-blessing-on-this-wonderful-world-legend-of-cirmson",
+      "poster": null,
+      "synopsis": "",
+      "genre": "",
+      "rating": null,
+      "year": null,
+      "episode_count": 0,
+      "subDub": null,
+      "addedAt": null,
+      "source": "AnimeVerse",
+      "category": "anime"
+    },
+    {
+      "id": "love-unseen-beneath-the-clear-night-sky",
+      "title": "Love Unseen Beneath The Clear Night Sky",
+      "slug": "love-unseen-beneath-the-clear-night-sky",
       "poster": null,
       "synopsis": "",
       "genre": "",
@@ -5564,16 +5579,6 @@
       "source": "AnimeVerse"
     },
     {
-      "id": "full-clearing-another-world-under-a-goddess-with-zero-believers",
-      "title": "Full Clearing Another World Under A Goddess With Zero Believers",
-      "poster": "https://image.tmdb.org/t/p/w780/bD0PjbDtwSyt4CpIxvAQLHmNIKu.jpg",
-      "category": "latest",
-      "language": "fandub",
-      "rating": "N/A",
-      "timestamp": 1792078161689,
-      "source": "AnimeVerse"
-    },
-    {
       "id": "fullmetal-alchemist-brotherhood",
       "title": "Fullmetal Alchemist Brotherhood",
       "poster": null,
@@ -5646,11 +5651,11 @@
     {
       "id": "heaven-official-blessing",
       "title": "Heaven Official Blessing",
-      "poster": "https://via.placeholder.com/400x600?text=No+Poster",
+      "poster": "https://image.tmdb.org/t/p/w780/4psWk1qJZKXlH78DjZUnvXCwSAM.jpg",
       "category": "latest",
-      "language": null,
-      "rating": "7.5",
-      "timestamp": 1784272174187,
+      "language": "hindi_dub",
+      "rating": "8.1",
+      "timestamp": 1797836814320,
       "source": "AnimeVerse"
     },
     {
@@ -5741,6 +5746,16 @@
       "language": "fandub",
       "rating": "7.2",
       "timestamp": 1791716536584,
+      "source": "AnimeVerse"
+    },
+    {
+      "id": "i-left-my-a-rank-party-to-help-my-former-students-reach-the-dungeon-depths",
+      "title": "I Left My A-rank Party To Help My Former Students Reach The Dungeon Depths",
+      "poster": "https://image.tmdb.org/t/p/w780/I0AU52dvJzQptvbmWfVnVBgm75.jpg",
+      "category": "completed",
+      "language": "hindi_dub",
+      "rating": "6.4",
+      "timestamp": 1797861556290,
       "source": "AnimeVerse"
     },
     {
@@ -5991,16 +6006,6 @@
       "language": "hindi_dub",
       "rating": "8.2",
       "timestamp": 1795875888023,
-      "source": "AnimeVerse"
-    },
-    {
-      "id": "love-unseen-beneath-the-clear-night-sky",
-      "title": "Love Unseen Beneath the Clear Night Sky",
-      "poster": "https://image.tmdb.org/t/p/w780/orV0LKMAjKZzY1NJVEIwUFjLvWq.jpg",
-      "category": "latest",
-      "language": "fandub",
-      "rating": "8.7",
-      "timestamp": 1791270328702,
       "source": "AnimeVerse"
     },
     {
@@ -99068,7 +99073,7 @@
     },
     {
       "anime_id": "love-unseen-beneath-the-clear-night-sky",
-      "anime_title": "Love Unseen Beneath the Clear Night Sky",
+      "anime_title": "Love Unseen Beneath The Clear Night Sky",
       "anime_slug": "love-unseen-beneath-the-clear-night-sky",
       "season": 1,
       "season_key": "S1",
@@ -202668,6 +202673,15 @@
   ],
   "sync_history": [
     {
+      "id": 1797870672019,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 329,
+      "movies": 260,
+      "episodeGroups": 364,
+      "timestamp": "2026-12-21T16:31:12.019Z"
+    },
+    {
       "id": 1797835540676,
       "source": "AnimeVerse",
       "status": "success",
@@ -203118,5 +203132,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-12-21T06:45:40.676Z"
+  "updated_at": "2026-12-21T16:31:12.019Z"
 }
