@@ -972,6 +972,21 @@
       "category": "latest"
     },
     {
+      "id": "ben-10",
+      "title": "Ben 10",
+      "slug": "ben-10",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/6/16288.jpg",
+      "synopsis": "",
+      "genre": "",
+      "rating": "6.6",
+      "year": null,
+      "episode_count": 0,
+      "subDub": "hindi_dub",
+      "addedAt": 1797835312977,
+      "source": "AnimeVerse",
+      "category": "latest"
+    },
+    {
       "id": "black-clover-season-2",
       "title": "Black Clover Season 2",
       "slug": "black-clover-season-2",
@@ -1435,6 +1450,66 @@
       "addedAt": null,
       "source": "AnimeVerse",
       "category": "latest"
+    },
+    {
+      "id": "evangelion-1-0-you-are-not-alone",
+      "title": "Evangelion 1․0 You Are (Not) Alone",
+      "slug": "evangelion-1-0-you-are-not-alone",
+      "poster": "https://image.tmdb.org/t/p/w780/pETU4GurpeEjBOM8oytMH0yNBHx.jpg",
+      "synopsis": "",
+      "genre": "",
+      "rating": "7.6",
+      "year": null,
+      "episode_count": 0,
+      "subDub": "hindi_dub",
+      "addedAt": 1797829384606,
+      "source": "AnimeVerse",
+      "category": "movie"
+    },
+    {
+      "id": "evangelion-2-0-you-can-not-advance",
+      "title": "Evangelion 2․0 You Can (Not) Advance",
+      "slug": "evangelion-2-0-you-can-not-advance",
+      "poster": "https://image.tmdb.org/t/p/w780/7VLYN2CfJpB6PrcuzDKKqdGSUi6.jpg",
+      "synopsis": "",
+      "genre": "",
+      "rating": "7.8",
+      "year": null,
+      "episode_count": 0,
+      "subDub": "hindi_dub",
+      "addedAt": 1797829475312,
+      "source": "AnimeVerse",
+      "category": "movie"
+    },
+    {
+      "id": "evangelion-3-0-you-can-not-redo",
+      "title": "Evangelion 3․0 You Can (Not) Redo",
+      "slug": "evangelion-3-0-you-can-not-redo",
+      "poster": "https://image.tmdb.org/t/p/w780/d0s1xvykzl0kz7fP5S2ROYqphdz.jpg",
+      "synopsis": "",
+      "genre": "",
+      "rating": "7.2",
+      "year": null,
+      "episode_count": 0,
+      "subDub": "hindi_dub",
+      "addedAt": 1797829514748,
+      "source": "AnimeVerse",
+      "category": "movie"
+    },
+    {
+      "id": "evangelion-3-0-1-0-thrice-upon-a-time",
+      "title": "Evangelion: 3․0+1․0 Thrice Upon A Time",
+      "slug": "evangelion-3-0-1-0-thrice-upon-a-time",
+      "poster": "https://image.tmdb.org/t/p/w780/md5wZRRj8biHrGtyitgBZo7674t.jpg",
+      "synopsis": "",
+      "genre": "",
+      "rating": "8.2",
+      "year": null,
+      "episode_count": 0,
+      "subDub": "hindi_dub",
+      "addedAt": 1797831611480,
+      "source": "AnimeVerse",
+      "category": "movie"
     },
     {
       "id": "even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance",
@@ -3085,6 +3160,21 @@
       "addedAt": 1786151689550,
       "source": "AnimeVerse",
       "category": "latest"
+    },
+    {
+      "id": "the-eminence-in-shadow",
+      "title": "The Eminence In Shadow",
+      "slug": "the-eminence-in-shadow",
+      "poster": "https://image.tmdb.org/t/p/w780/7JKYmtLydAwo9ZsEmAknZiO4U8g.jpg",
+      "synopsis": "",
+      "genre": "",
+      "rating": "8.0",
+      "year": null,
+      "episode_count": 0,
+      "subDub": "fandub",
+      "addedAt": 1797817280722,
+      "source": "AnimeVerse",
+      "category": "completed"
     },
     {
       "id": "the-exiled-heavy-knight-knows-how-to-game-the-system",
@@ -4974,6 +5064,16 @@
       "source": "AnimeVerse"
     },
     {
+      "id": "ben-10",
+      "title": "Ben 10",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/6/16288.jpg",
+      "category": "latest",
+      "language": "hindi_dub",
+      "rating": "6.6",
+      "timestamp": 1797835312977,
+      "source": "AnimeVerse"
+    },
+    {
       "id": "beyblade",
       "title": "Beyblade",
       "poster": "https://via.placeholder.com/400x600?text=No+Poster",
@@ -5341,6 +5441,46 @@
       "language": null,
       "rating": "8.0",
       "timestamp": null,
+      "source": "AnimeVerse"
+    },
+    {
+      "id": "evangelion-1-0-you-are-not-alone",
+      "title": "Evangelion 1․0 You Are (Not) Alone",
+      "poster": "https://image.tmdb.org/t/p/w780/pETU4GurpeEjBOM8oytMH0yNBHx.jpg",
+      "category": "movie",
+      "language": "hindi_dub",
+      "rating": "7.6",
+      "timestamp": 1797829384606,
+      "source": "AnimeVerse"
+    },
+    {
+      "id": "evangelion-2-0-you-can-not-advance",
+      "title": "Evangelion 2․0 You Can (Not) Advance",
+      "poster": "https://image.tmdb.org/t/p/w780/7VLYN2CfJpB6PrcuzDKKqdGSUi6.jpg",
+      "category": "movie",
+      "language": "hindi_dub",
+      "rating": "7.8",
+      "timestamp": 1797829475312,
+      "source": "AnimeVerse"
+    },
+    {
+      "id": "evangelion-3-0-you-can-not-redo",
+      "title": "Evangelion 3․0 You Can (Not) Redo",
+      "poster": "https://image.tmdb.org/t/p/w780/d0s1xvykzl0kz7fP5S2ROYqphdz.jpg",
+      "category": "movie",
+      "language": "hindi_dub",
+      "rating": "7.2",
+      "timestamp": 1797829514748,
+      "source": "AnimeVerse"
+    },
+    {
+      "id": "evangelion-3-0-1-0-thrice-upon-a-time",
+      "title": "Evangelion: 3․0+1․0 Thrice Upon A Time",
+      "poster": "https://image.tmdb.org/t/p/w780/md5wZRRj8biHrGtyitgBZo7674t.jpg",
+      "category": "movie",
+      "language": "hindi_dub",
+      "rating": "8.2",
+      "timestamp": 1797831611480,
       "source": "AnimeVerse"
     },
     {
@@ -6531,6 +6671,16 @@
       "language": null,
       "rating": "7.5",
       "timestamp": 1786151689550,
+      "source": "AnimeVerse"
+    },
+    {
+      "id": "the-eminence-in-shadow",
+      "title": "The Eminence In Shadow",
+      "poster": "https://image.tmdb.org/t/p/w780/7JKYmtLydAwo9ZsEmAknZiO4U8g.jpg",
+      "category": "completed",
+      "language": "fandub",
+      "rating": "8.0",
+      "timestamp": 1797817280722,
       "source": "AnimeVerse"
     },
     {
@@ -202518,6 +202668,15 @@
   ],
   "sync_history": [
     {
+      "id": 1797835540676,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 328,
+      "movies": 261,
+      "episodeGroups": 364,
+      "timestamp": "2026-12-21T06:45:40.676Z"
+    },
+    {
       "id": 1797774090113,
       "source": "AnimeVerse",
       "status": "success",
@@ -202959,5 +203118,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-12-20T13:41:30.113Z"
+  "updated_at": "2026-12-21T06:45:40.676Z"
 }
