@@ -987,6 +987,36 @@
       "category": "latest"
     },
     {
+      "id": "ben-10-destroy-all-aliens",
+      "title": "Ben 10: Destroy All Aliens",
+      "slug": "ben-10-destroy-all-aliens",
+      "poster": "https://image.tmdb.org/t/p/w780/fE9MXUsbNzG14e6rHcOTNVJi2r0.jpg",
+      "synopsis": "",
+      "genre": "",
+      "rating": "6.7",
+      "year": null,
+      "episode_count": 0,
+      "subDub": "hindi_dub",
+      "addedAt": 1797952718327,
+      "source": "AnimeVerse",
+      "category": "movie"
+    },
+    {
+      "id": "ben-10-secret-of-the-omnitrix",
+      "title": "Ben 10 Secret of the Omnitrix",
+      "slug": "ben-10-secret-of-the-omnitrix",
+      "poster": "https://image.tmdb.org/t/p/w780/vPND6Qff1KVYAtjaQuZtij8wtAj.jpg",
+      "synopsis": "",
+      "genre": "",
+      "rating": "7.5",
+      "year": null,
+      "episode_count": 0,
+      "subDub": "hindi_dub",
+      "addedAt": 1797952305804,
+      "source": "AnimeVerse",
+      "category": "latest"
+    },
+    {
       "id": "black-clover-season-2",
       "title": "Black Clover Season 2",
       "slug": "black-clover-season-2",
@@ -2970,16 +3000,16 @@
       "id": "swapped",
       "title": "Swapped",
       "slug": "swapped",
-      "poster": "https://cdn.myanimelist.net/images/anime/1221/100550l.jpg",
+      "poster": "https://image.tmdb.org/t/p/w780/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg",
       "synopsis": "",
       "genre": "",
-      "rating": 8.17,
+      "rating": "8.8",
       "year": null,
       "episode_count": 0,
-      "subDub": null,
-      "addedAt": 1782917789974,
+      "subDub": "hindi_dub",
+      "addedAt": 1797948545840,
       "source": "AnimeVerse",
-      "category": "latest"
+      "category": "movie"
     },
     {
       "id": "sword-of-the-demon-hunter",
@@ -3895,6 +3925,21 @@
       "addedAt": null,
       "source": "AnimeVerse",
       "category": "popular"
+    },
+    {
+      "id": "lupin-the-3rd-part-iv",
+      "title": "lupin The 3rd Part Iv",
+      "slug": "lupin-the-3rd-part-iv",
+      "poster": "https://image.tmdb.org/t/p/w780/khfsxY7EyQsdEHzlnkn42CIjZI.jpg",
+      "synopsis": "",
+      "genre": "",
+      "rating": "8.0",
+      "year": null,
+      "episode_count": 0,
+      "subDub": "hindi_dub",
+      "addedAt": 1797953134009,
+      "source": "AnimeVerse",
+      "category": "latest"
     },
     {
       "id": "mf-ghost",
@@ -5116,6 +5161,26 @@
       "language": "hindi_dub",
       "rating": "6.6",
       "timestamp": 1797835312977,
+      "source": "AnimeVerse"
+    },
+    {
+      "id": "ben-10-destroy-all-aliens",
+      "title": "Ben 10: Destroy All Aliens",
+      "poster": "https://image.tmdb.org/t/p/w780/fE9MXUsbNzG14e6rHcOTNVJi2r0.jpg",
+      "category": "movie",
+      "language": "hindi_dub",
+      "rating": "6.7",
+      "timestamp": 1797952718327,
+      "source": "AnimeVerse"
+    },
+    {
+      "id": "ben-10-secret-of-the-omnitrix",
+      "title": "Ben 10 Secret of the Omnitrix",
+      "poster": "https://image.tmdb.org/t/p/w780/vPND6Qff1KVYAtjaQuZtij8wtAj.jpg",
+      "category": "latest",
+      "language": "hindi_dub",
+      "rating": "7.5",
+      "timestamp": 1797952305804,
       "source": "AnimeVerse"
     },
     {
@@ -6581,11 +6646,11 @@
     {
       "id": "swapped",
       "title": "Swapped",
-      "poster": "https://cdn.myanimelist.net/images/anime/1221/100550l.jpg",
-      "category": "latest",
-      "language": null,
-      "rating": 8.17,
-      "timestamp": 1782917789974,
+      "poster": "https://image.tmdb.org/t/p/w780/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg",
+      "category": "movie",
+      "language": "hindi_dub",
+      "rating": "8.8",
+      "timestamp": 1797948545840,
       "source": "AnimeVerse"
     },
     {
@@ -7306,6 +7371,16 @@
       "language": null,
       "rating": "8.7",
       "timestamp": null,
+      "source": "AnimeVerse"
+    },
+    {
+      "id": "lupin-the-3rd-part-iv",
+      "title": "lupin The 3rd Part Iv",
+      "poster": "https://image.tmdb.org/t/p/w780/khfsxY7EyQsdEHzlnkn42CIjZI.jpg",
+      "category": "latest",
+      "language": "hindi_dub",
+      "rating": "8.0",
+      "timestamp": 1797953134009,
       "source": "AnimeVerse"
     },
     {
@@ -202723,6 +202798,15 @@
   ],
   "sync_history": [
     {
+      "id": 1797964753736,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 334,
+      "movies": 265,
+      "episodeGroups": 364,
+      "timestamp": "2026-12-22T18:39:13.736Z"
+    },
+    {
       "id": 1797940516849,
       "source": "AnimeVerse",
       "status": "success",
@@ -203191,5 +203275,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-12-22T11:55:16.849Z"
+  "updated_at": "2026-12-22T18:39:13.736Z"
 }
