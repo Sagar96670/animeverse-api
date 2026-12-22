@@ -2562,6 +2562,21 @@
       "category": "latest"
     },
     {
+      "id": "pleasant-goat-and-big-big-wolf-bright-new-dawn",
+      "title": "Pleasant Goat And Big Big Wolf Bright New Dawn",
+      "slug": "pleasant-goat-and-big-big-wolf-bright-new-dawn",
+      "poster": "https://image.tmdb.org/t/p/w780/tvooHfa3uBh89NNpJKb96ntNoRl.jpg",
+      "synopsis": "",
+      "genre": "",
+      "rating": "8.2",
+      "year": null,
+      "episode_count": 0,
+      "subDub": "hindi_dub",
+      "addedAt": 1797939319492,
+      "source": "AnimeVerse",
+      "category": "movie"
+    },
+    {
       "id": "powerpuff-girl",
       "title": "Powerpuff Girl",
       "slug": "powerpuff-girl",
@@ -3100,6 +3115,21 @@
       "addedAt": null,
       "source": "AnimeVerse",
       "category": "latest"
+    },
+    {
+      "id": "the-cat-in-the-hat",
+      "title": "The Cat In The Hat",
+      "slug": "the-cat-in-the-hat",
+      "poster": "https://image.tmdb.org/t/p/w780/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "synopsis": "",
+      "genre": "",
+      "rating": "7.1",
+      "year": null,
+      "episode_count": 0,
+      "subDub": "hindi_dub",
+      "addedAt": 1797936844887,
+      "source": "AnimeVerse",
+      "category": "movie"
     },
     {
       "id": "the-detective-is-already-dead",
@@ -6269,6 +6299,16 @@
       "source": "AnimeVerse"
     },
     {
+      "id": "pleasant-goat-and-big-big-wolf-bright-new-dawn",
+      "title": "Pleasant Goat And Big Big Wolf Bright New Dawn",
+      "poster": "https://image.tmdb.org/t/p/w780/tvooHfa3uBh89NNpJKb96ntNoRl.jpg",
+      "category": "movie",
+      "language": "hindi_dub",
+      "rating": "8.2",
+      "timestamp": 1797939319492,
+      "source": "AnimeVerse"
+    },
+    {
       "id": "powerpuff-girl",
       "title": "Powerpuff Girl",
       "poster": "https://static.tvmaze.com/uploads/images/original_untouched/60/151357.jpg",
@@ -6646,6 +6686,16 @@
       "language": null,
       "rating": null,
       "timestamp": null,
+      "source": "AnimeVerse"
+    },
+    {
+      "id": "the-cat-in-the-hat",
+      "title": "The Cat In The Hat",
+      "poster": "https://image.tmdb.org/t/p/w780/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "category": "movie",
+      "language": "hindi_dub",
+      "rating": "7.1",
+      "timestamp": 1797936844887,
       "source": "AnimeVerse"
     },
     {
@@ -202673,6 +202723,15 @@
   ],
   "sync_history": [
     {
+      "id": 1797940516849,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 331,
+      "movies": 262,
+      "episodeGroups": 364,
+      "timestamp": "2026-12-22T11:55:16.849Z"
+    },
+    {
       "id": 1797870672019,
       "source": "AnimeVerse",
       "status": "success",
@@ -203132,5 +203191,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-12-21T16:31:12.019Z"
+  "updated_at": "2026-12-22T11:55:16.849Z"
 }
