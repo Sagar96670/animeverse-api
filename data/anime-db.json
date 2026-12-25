@@ -5084,6 +5084,16 @@
       "source": "AnimeVerse"
     },
     {
+      "id": "assassination-classroom",
+      "title": "Assassination Classroom",
+      "poster": "https://image.tmdb.org/t/p/w780/qf0l0nQ2t06Es3cSXflqx6l6vsJ.jpg",
+      "category": "completed",
+      "language": "hindi_dub",
+      "rating": "8.4",
+      "timestamp": 1798163277227,
+      "source": "AnimeVerse"
+    },
+    {
       "id": "astro-boy",
       "title": "Astro Boy",
       "poster": "https://m.media-amazon.com/images/M/MV5BMTI5NTEwNTcxMl5BMl5BanBnXkFtZTcwMDEyMTE4Mg@@._V1_SX300.jpg",
@@ -202798,6 +202808,15 @@
   ],
   "sync_history": [
     {
+      "id": 1798172191211,
+      "source": "AnimeVerse",
+      "status": "success",
+      "anime": 334,
+      "movies": 266,
+      "episodeGroups": 364,
+      "timestamp": "2026-12-25T04:16:31.211Z"
+    },
+    {
       "id": 1797964753736,
       "source": "AnimeVerse",
       "status": "success",
@@ -203275,5 +203294,5 @@
       "timestamp": "2026-11-20T14:44:51.720Z"
     }
   ],
-  "updated_at": "2026-12-22T18:39:13.736Z"
+  "updated_at": "2026-12-25T04:16:31.211Z"
 }
